@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barranquilla y Soledad 2015–2023 · Geografía electoral</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<style>
+:root{
+  --bg:#faf5e5;--bg-alt:#f3ecd6;--fg:#1b1e23;--muted:#6b6d70;--faint:#a9a59a;--focus:#3b5fc0;--title:#003057;--line:#e2d9bd;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Times New Roman",serif;
+  --sans:-apple-system,BlinkMacSystemFont,"avenir next",avenir,helvetica,"helvetica neue",ubuntu,roboto,noto,"segoe ui",arial,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.55 var(--serif)}
+a{color:var(--focus);text-decoration:none}a:hover{text-decoration:underline}
+#sidebar{position:fixed;top:0;left:0;bottom:0;width:250px;background:var(--bg);border-right:1px solid var(--line);padding:0 0 24px;overflow:auto;z-index:10;transition:transform .2s}
+#sidebar .brand{background:var(--bg-alt);padding:14px 16px 12px 18px;border-left:3px solid var(--focus);font-weight:700;color:var(--title);font-size:16px;line-height:1.2}
+#sidebar .brand small{display:block;font-weight:400;font-style:italic;color:var(--muted);font-size:13px;margin-top:4px}
+#sidebar nav{margin-top:10px}
+#sidebar nav a{display:block;padding:7px 16px 7px 18px;color:var(--muted);font-size:14.5px;line-height:1.3;border-left:3px solid transparent}
+#sidebar nav a:hover{color:var(--fg);text-decoration:none}
+#sidebar nav a.active{color:var(--focus);border-left-color:var(--focus);background:linear-gradient(90deg,rgba(59,95,192,.06),transparent)}
+#sidebar nav .sec{font-family:var(--sans);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);padding:14px 18px 4px}
+#toggle{display:none;position:fixed;top:10px;left:10px;z-index:20;background:var(--bg-alt);border:1px solid var(--line);border-radius:6px;padding:4px 10px;font:14px var(--sans);cursor:pointer}
+main{margin-left:250px;padding:34px 48px 30px;max-width:1260px}
+h1{font-size:34px;line-height:1.15;color:var(--title);margin:6px 0 4px;font-weight:700}
+h1+.sub{font-style:italic;font-size:19px;color:#2b2b2b;margin:0 0 14px}
+h2{font-size:23px;color:var(--title);margin:34px 0 4px}
+h3{font-size:18px;color:var(--title);margin:24px 0 4px}
+p,.lead{max-width:720px}
+.lead{margin:0 0 10px}
+.muted{color:var(--muted)}
+.small{font-size:14px}
+.controls{display:flex;flex-wrap:wrap;gap:8px 22px;margin:16px 0 8px;font-family:var(--sans);font-size:13px;align-items:center}
+.controls label{display:flex;align-items:center;gap:8px;color:var(--fg)}
+.controls label span{color:var(--muted)}
+select,input[type=range]{font:13px var(--sans);background:#fffdf6;border:1px solid #d4c9a6;border-radius:4px;padding:3px 6px;color:var(--fg)}
+.seg{display:inline-flex;border:1px solid #d4c9a6;border-radius:5px;overflow:hidden}
+.seg button{font:13px var(--sans);background:#fffdf6;border:0;border-right:1px solid #d4c9a6;padding:4px 10px;cursor:pointer;color:var(--fg)}
+.seg button:last-child{border-right:0}.seg button.on{background:var(--focus);color:#fff}
+.chart{margin:8px 0 6px;position:relative}
+.chart svg{display:block;overflow:visible;font-family:var(--sans)}
+.axis text{font-size:10.5px;fill:var(--muted)}.axis path.domain{stroke:#cfc6a8}.axis .tick line{stroke:#e6ddc4}
+.grid line{stroke:#ebe3c9}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font:12.5px var(--sans);margin:6px 0}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:18px 0 6px}
+.kpi{background:#fffdf6;border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.kpi b{display:block;font-size:28px;color:var(--title);line-height:1.1}
+.kpi span{font-size:13.5px;color:var(--muted);font-family:var(--sans)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:14px;margin:14px 0}
+.card{background:#fffdf6;border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.card h4{margin:0 0 6px;font-size:17px;color:var(--title)}
+.card p{margin:0;font-size:15px;color:#33332f}
+.card a.go{display:inline-block;margin-top:8px;font:13px var(--sans)}
+.pager{display:flex;justify-content:space-between;gap:14px;margin:48px 0 16px}
+.pager a{flex:0 1 320px;border:1px solid #d4c9a6;border-radius:8px;padding:10px 14px;font-size:15px;line-height:1.3}
+.pager a small{display:block;font:12px var(--sans);color:var(--muted)}
+.pager a.next{text-align:right;margin-left:auto}
+footer{font:12px var(--sans);color:var(--muted);border-top:1px solid var(--line);padding-top:10px;margin-top:10px;max-width:900px}
+#tip{position:fixed;pointer-events:none;background:#fffdf6;border:1px solid #cdbf95;border-radius:6px;padding:8px 10px;font:12.5px/1.4 var(--sans);box-shadow:0 4px 14px rgba(0,0,0,.08);opacity:0;transition:opacity .08s;max-width:300px;z-index:50}
+#tip b{color:var(--title)}
+table.t{border-collapse:collapse;font:12.5px var(--sans);width:100%}
+table.t th{text-align:left;border-bottom:1px solid #cfc6a8;padding:5px 8px;color:var(--muted);font-weight:600;cursor:pointer;white-space:nowrap;position:sticky;top:0;background:var(--bg)}
+table.t td{border-bottom:1px solid #ebe3c9;padding:4px 8px;white-space:nowrap}
+table.t td.n{text-align:right;font-variant-numeric:tabular-nums}
+.tw{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:6px;margin:10px 0}
+.note{font:13px/1.5 var(--sans);color:var(--muted);max-width:760px;border-left:3px solid var(--line);padding:4px 12px;margin:10px 0}
+.flex{display:flex;flex-wrap:wrap;gap:18px}
+.mm{flex:1 1 300px;min-width:280px}
+.mm h4{font:600 13px var(--sans);margin:4px 0;color:var(--fg)}
+.swatch{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px}
+@media (max-width:900px){#sidebar{transform:translateX(-100%)}#sidebar.open{transform:none}#toggle{display:block}main{margin-left:0;padding:50px 18px 30px}}
+</style>
+</head>
+<body>
+<button id="toggle" aria-label="Menú">☰ Menú</button>
+<aside id="sidebar">
+  <div class="brand">Barranquilla y Soledad 2015–2023<small>Geografía electoral × Censo 2018</small></div>
+  <nav id="nav"></nav>
+</aside>
+<main id="main"></main>
+<div id="tip"></div>
+<script src="app.js"></script>
+</body>
+</html>
