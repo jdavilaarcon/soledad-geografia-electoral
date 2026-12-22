@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soledad territorial 2007–2023</title>
+<meta name="claude:search" content="Atlas electoral y sociodemográfico de Soledad (Atlántico) para las elecciones de Alcaldía y Concejo de 2007 a 2023. Mapa interactivo por seis zonas propias, zona registral, sector y sección urbana del DANE, barrio, manzana y puesto de votación, con resultados, participación, los 19 concejales más votados por territorio, censo 2018, índice de pobreza multidimensional y votante mediano. Incluye informe escrito, análisis de bisagras y focalización, importancia de los puestos y descriptivos adicionales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#120d0b);--ink:light-dark(#111,#f3efec);--mut:light-dark(#5c5653,#b9b0ab);--line:light-dark(#e4e0dd,#2e2724);--soft:light-dark(#f6f3f1,#1c1512);--acc:#ff4a1c;--acc2:light-dark(#c2330f,#ff7a52)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1.05;margin:0 0 .4em}
+h1{font-size:clamp(34px,5vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:22px}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+.wrap{max-width:1320px;margin:0 auto}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+a{color:var(--acc2)}
+small,.mut{color:var(--mut)}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mut);font-size:13px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+button,select{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.yrs{display:flex;gap:4px;flex-wrap:wrap}
+.sent{background:var(--soft);border-left:4px solid var(--acc);padding:10px 12px;border-radius:6px;margin:8px 0;font-size:15px}
+.ok{color:var(--acc2);font-weight:700}
+.heat td{text-align:right;font-variant-numeric:tabular-nums}.heat td:first-child{text-align:left}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+header.top{background:var(--acc);color:#fff}
+header.top .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end}
+header.top p{max-width:62ch;font-size:17px;margin:.2em 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
+.kpi{background:rgba(0,0,0,.16);border-radius:10px;padding:12px}
+.kpi b{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:22px;line-height:1.05;overflow-wrap:anywhere;margin:2px 0}
+.kpi span{font-size:13px;display:block}
+nav.sec{position:sticky;top:0;z-index:1000;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.sec .scroll{display:flex;gap:4px;padding:8px max(4vw,16px);white-space:nowrap}
+nav.sec a{flex:none;text-decoration:none;color:var(--ink);padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+nav.sec a:hover{background:var(--soft)}
+@media(max-width:900px){header.top .wrap{grid-template-columns:1fr}}
+</style>
+<header class="top band">
+ <div class="wrap">
+  <div>
+   <h1>Soledad se decide en el Suroriente y en el Sur: 2007–2023, de la zona a la manzana</h1>
+   <p>Resultados de Alcaldía y Concejo en 2007, 2011, 2015, 2019 y 2023 por zona, zona registral, sector y sección urbana del DANE, barrio, manzana y puesto de votación, con el censo 2018, el índice de pobreza multidimensional y el votante mediano. Suroriente y Sur reúnen la mitad de los inscritos, y en 2019 el Suroriente solo le dio a Ucrós más votos netos que toda su ventaja.</p>
+  </div>
+  <div class="kpis" id="kpis"></div>
+ </div>
+</header>
+<nav class="sec"><div class="scroll">
+ <a href="#mapa">Mapa interactivo</a><a href="#zonas">Las seis zonas</a><a href="#informe">Informe</a><a href="#bisagras">¿Quién decidió la Alcaldía?</a><a href="#mediano">Votante mediano y barrios</a><a href="#otros">Otros análisis</a><a href="#metodo">Metodología</a>
+</div></nav>
+
+<style>
+#mapa .grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:18px;align-items:start}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px;align-items:end}
+.ctrl label{font-size:13px;color:var(--mut);display:flex;flex-direction:column;gap:2px}
+#map{height:min(74vh,660px);border-radius:12px;border:1px solid var(--line);background:var(--soft)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;margin-top:8px}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:4px}
+#det{border:1px solid var(--line);border-radius:12px;padding:16px;max-height:calc(74vh + 160px);overflow:auto}
+.crumb{font-size:14px;margin-bottom:6px}.crumb a{cursor:pointer;text-decoration:underline}
+.mini{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
+.mini div{background:var(--soft);border-radius:8px;padding:8px}.mini b{display:block;font-size:20px;font-family:"Sofia Sans Condensed",sans-serif}.mini span{font-size:12px;color:var(--mut)}
+.bars .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 5.2em;gap:8px;align-items:center;font-size:14px;margin:3px 0}
+.bars .t{height:16px;background:var(--soft);border-radius:3px;overflow:hidden}.bars .t i{display:block;height:100%}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:14px 0 6px}
+.tabs button{min-height:40px;font-size:14px}
+.pul tr{cursor:pointer}.pul tr:hover td{background:var(--soft)}
+@media(max-width:1000px){#mapa .grid{grid-template-columns:1fr}#det{max-height:none}#map{height:60vh}}
+@media(max-width:500px){.mini{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="mapa" class="band"><div class="wrap">
+ <h2>Explorador territorial</h2>
+ <p class="mut" style="margin-top:0">Elige año, nivel y variable. Filtra por zona, sector, sección y barrio, o toca un polígono, una manzana o un puesto en el mapa. El panel muestra resultados, el Concejo (19 más votados), el censo 2018 con el IPM, el votante mediano, el electorado inscrito, los puestos y las manzanas de cada barrio.</p>
+ <div class="ctrl">
+  <div class="yrs" id="yrs"></div>
+  <label>Nivel<select id="lev"><option value="zp" selected>Zona</option><option value="zr">Zona registral</option><option value="st">Sector urbano (DANE)</option><option value="sc">Sección urbana (DANE)</option><option value="bar">Barrio</option><option value="inf">Área de influencia del puesto</option></select></label>
+  <label>Variable del mapa<select id="var"></select></label>
+ </div>
+ <div class="ctrl">
+  <label>Zona<select id="fz"></select></label>
+  <label>Sector<select id="fst"></select></label>
+  <label>Sección<select id="fsc"></select></label>
+  <label>Barrio<select id="fb"></select></label>
+  <label>Puestos<select id="pp"><option value="vot" selected>Tamaño por votantes</option><option value="pot">Tamaño por censo electoral</option><option value="pa">Tamaño por participación</option><option value="0">Ocultar</option></select></label>
+  <label>Manzanas<select id="mzs"><option value="0" selected>Ocultar</option><option value="1">Mostrar</option></select></label>
+ </div>
+ <div class="grid">
+  <div><div id="map" role="region" aria-label="Mapa de Soledad"></div><div class="legend" id="leg"></div>
+   <p class="mut" style="font-size:13px" id="pnote"></p></div>
+  <div id="det"><p>Cargando datos…</p></div>
+ </div>
+</div></section>
+
+<style>
+#zonas{background:var(--soft)}
+#zonas .head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.zcards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin:14px 0 20px}
+.zc{background:var(--bg);border-radius:12px;padding:12px;font-size:14px;border-top:6px solid var(--c)}
+.zc b{display:block;font-family:"Sofia Sans Condensed",sans-serif;font-size:24px;line-height:1.05}
+@media(max-width:1100px){.zcards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.zcards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="zonas" class="band"><div class="wrap">
+ <div class="head"><h2>Las seis zonas: puestos, habilitados y quién gana</h2><div class="yrs" id="zyrs"></div></div>
+ <div class="zcards" id="zcards"></div>
+ <div class="scroll"><table class="stack" id="zt"></table></div>
+ <h3 style="margin-top:22px">Puestos y habilitados por año</h3>
+ <div class="scroll"><table class="heat" id="zt2"></table></div>
+ <p class="mut" style="font-size:13px">Zonas construidas con los barrios marcados en el proyecto de QGIS "zonas soledad". Los resultados de cada zona son los de los puestos ubicados en ella; los residentes y el votante mediano, los de sus manzanas censales.</p>
+</div></section>
+
+<style>
+#informe .cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 40px}
+#informe p{max-width:70ch}
+.yrrow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin:16px 0 24px}
+.yrcard{background:var(--soft);border-radius:12px;padding:14px;font-size:14px}
+@media(max-width:1100px){.yrrow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:900px){#informe .cols{grid-template-columns:1fr}.yrrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="informe" class="band"><div class="wrap">
+ <h2>Informe: quien gana el Suroriente o el Sur gana Soledad</h2>
+ <div class="yrrow" id="yrrow"></div>
+ <div class="cols">
+ <div>
+ <h3>Conclusión principal</h3>
+ <p>Soledad es casi toda de estrato 1 y 2 (el 97 % de las viviendas), así que su voto no se ordena por estrato como el de Bogotá, sino por zonas. Dos zonas pesan la mitad del electorado: en 2023 el Sur tenía 84.372 habilitados y el Suroriente 81.724, el 50 % del censo electoral. El Suroriente (casco antiguo, Barrio Centro, San Antonio, El Carnero) tiene 1,96 inscritos por cada adulto que vive allí; el Norte, con 142.501 residentes, apenas 0,44. Quien gana con amplitud en el Suroriente o en el Sur gana la Alcaldía: el Suroriente fue bisagra en 2019 y aportó el 81 % de la ventaja en 2011, y el Sur y el Norte decidieron 2015. 2007, 2011 y 2023 no tuvieron bisagra por zona: el ganador sacó entre 16 y 21 puntos de ventaja.</p>
+ <h3>2007 y 2011: victorias amplias</h3>
+ <p>En 2007 José Alberto Zapata (La U) ganó con 53,1 % frente a 32,3 % de Enrique Chapman: 20.267 votos de ventaja (20,7 puntos de los válidos). Ganó las cinco zonas que tenían puesto (el Suroccidente no tenía ninguno), y el Sur le aportó el 42 % de su ventaja. En 2011 Franco Castellanos (Liberal) ganó con 52,1 % frente a 34,5 % de Cristian Sanjuan (Cambio Radical): 21.220 votos (17,6 puntos). El Suroriente le dio el 61,5 % de sus votos y el 81 % de su ventaja (+17.169). Sanjuan ganó por poco el Noroccidente y el Suroccidente.</p>
+ <h3>2015: el Sur y el Norte bastan</h3>
+ <p>Joao Herrera (Cambio Radical) ganó con 46,3 % frente a 36,1 % de Rodolfo Ucrós (Conservador): 14.746 votos de ventaja (10,2 puntos). Ganó cinco de las seis zonas; Ucrós solo ganó el Suroriente (−3.152). El Sur (+7.315), el Norte (+5.033) y el Nororiente (+2.698) bastaron para cubrir la ventaja. Por tipología, el Medio muy denso le dio a Herrera el 61 % de su ventaja.</p>
+ <h3>2019: el Suroriente fue bisagra por sí solo</h3>
+ <p>Rodolfo Ucrós ganó con 32,6 % frente a 27,7 % de William Torres (Cambio Radical) y 22,6 % de Beatriz Barraza (MAIS): 8.756 votos de ventaja (5,0 puntos). En el Suroriente sacó el 50 % de los votos y 13.846 votos netos sobre Torres, el 158 % de su ventaja: es la única <b>bisagra individual</b> del periodo, porque ganando allí ganó la elección. Torres ganó el Sur (−4.803 para Ucrós) y el Norte (−2.989), y Barraza el Noroccidente. Fue también la elección más vulnerable a la focalización: un traslado de 9,6 puntos solo en el Sur, o de 9,8 solo en el Suroriente, habría volteado el resultado. Los cinco barrios del conjunto decisivo (Barrio Centro, San Antonio, Juan Domínguez Romero, El Carnero y Cruz de Mayo) están todos en el Suroriente. El voto de Ucrós crece con el IPM del área de cada puesto (r = 0,52) y el de Barraza cae con él (r = −0,66).</p>
+ <h3>2023: sin bisagra</h3>
+ <p>Alcira Sandoval (Estamos con Alcira) ganó con 44,5 % frente a 28,4 % de Joao Herrera y 13,8 % de Elvira Gutiérrez: 30.924 votos de ventaja (16,2 puntos). Ganó las seis zonas, los 40 barrios con puesto y los 49 puestos. Su mayor aporte salió del Suroriente (+9.482, 31 % de la ventaja). Ninguna zona habría podido voltear la elección por sí sola: habría hecho falta un traslado de al menos 31 puntos en el Sur o en el Suroriente. El mapa de Gutiérrez reproduce casi exactamente el de Ucrós en 2019 (r = 0,84 entre manzanas) y el de Herrera repite el suyo de 2015 (0,63) y el de Torres en 2019 (0,61).</p>
+ </div>
+ <div>
+ <h3>Participación: votan más los barrios más pobres</h3>
+ <p>La participación en Alcaldía pasó de 51,9 % en 2007 a 62,2 % en 2015 y 62,9 % en 2023, sobre un censo electoral que creció de 212.267 a 331.112 habilitados. En 2023 fue más alta en el Suroccidente (66,5 %) y el Sur (65,1 %) y más baja en el Nororiente (57,9 %). A diferencia de Bogotá, la participación de cada puesto se correlaciona positivamente con el IPM de su área en todas las elecciones (entre 0,38 y 0,51). Es un patrón compatible con movilización territorial, aunque los datos agregados no permiten probar su causa.</p>
+ <h3>Los puestos que importan</h3>
+ <p>En 2023, 16 de los 49 puestos reunían el 52 % del censo electoral, y los cinco más grandes, el 20 %. Los mayores son la I.E. Bicentenario (Sur, 15.299 habilitados), la I.E. José Castillo Bolívar (Suroccidente, 14.768) y el Colegio Metropolitano Soledad 2000 (Sur, 12.822). La participación por puesto fue de 42,4 % en la I.E. Francisco de Paula Santander (8.179 habilitados) a 86,4 % en la Policarpa Salavarrieta (1.058). El mapa permite dimensionar cada puesto por votantes, por censo electoral o por participación.</p>
+ <h3>Concejo: 19 curules cada vez más caras</h3>
+ <p>Desde 2019 el Concejo tiene 18 curules por cifra repartidora y la de oposición para el segundo en la Alcaldía (Torres en 2019, Herrera en 2023). La cifra repartidora subió de 3.921 votos en 2007 a 7.243 en 2023. Cambio Radical fue la primera fuerza en 2011 y 2015 (5 curules) y el Partido Liberal en 2023 (6). Para cada territorio y cada puesto, el explorador muestra los 19 candidatos más votados (tantos como curules) y marca a los que fueron elegidos.</p>
+ <h3>Quién vive en cada zona (censo 2018 e IPM)</h3>
+ <p>El censo 2018 contó 534.786 personas en las manzanas urbanas de Soledad. El Norte (142.501) y el Sur (135.559) son las zonas más pobladas; el Suroccidente (40.162), la menor. El IPM promedio es más alto en el Suroriente (26,9 %), el Suroccidente (26,2 %) y el Sur (23,2 %), y más bajo en el Noroccidente (12,1 %) y el Nororiente (12,8 %). Las manzanas se pueden consultar una por una en el mapa.</p>
+ <h3>El votante mediano por zona</h3>
+ <p>El adulto mediano de Soledad es una mujer de 38 años, de estrato 1 y bachiller. Por zonas cambia la edad y el estrato. En el Nororiente tiene 42 años y vive en estrato 2, y en el Suroriente 41 años, en estrato 1. En el Suroccidente tiene 36 años y el 96 % de los adultos vive en estrato 1, y en el Sur 37 años. El Suroriente tiene la menor proporción de adultos ocupados (46 %); el Norte, la mayor de nacidos en otro país (6 %). El electorado inscrito es más viejo que los residentes: edad mediana de 43 años en 2023.</p>
+ <h3>Qué miran los analistas</h3>
+ <p>La prensa lee las alcaldías de Soledad como una disputa entre casas políticas. Según <a href="https://www.lasillavacia.com/silla-nacional/caribe/por-esto-hay-ruido-de-fraude-en-soledad/">La Silla Vacía</a>, en 2019 Ucrós ganó con el respaldo de una amplia coalición frente al candidato de la casa Char (Torres), en medio de denuncias de compra de votos. En 2023, <a href="https://cambiocolombia.com/pais/articulo/2023/10/candidata-de-eduardo-pulgar-gano-en-soledad-una-derrota-para-el-clan-char29102023">Cambio</a> describió el triunfo de Sandoval como una derrota del clan Char, cuya ficha era Herrera. Antes de esa elección, el CNE <a href="https://www.elheraldo.co/atlantico/2023/09/22/elecciones-2023-cne-anula-la-inscripcion-de-mas-de-8-mil-cedulas-en-soledad-1035495/">dejó sin efecto 8.195 cédulas</a> inscritas de forma irregular. Los datos agregan que la base de Cambio Radical es estable entre 2015 y 2023, y que el Suroriente concentra muchos más inscritos que residentes.</p>
+ </div></div>
+</div></section>
+
+<style>
+#bisagras{background:var(--soft)}
+#bisagras .head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.netbar{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:14px}
+.netbar .neg{display:flex;justify-content:flex-end;border-right:1px solid var(--mut)}.netbar i{display:block;height:100%}
+</style>
+<section id="bisagras" class="band"><div class="wrap">
+ <div class="head"><h2>¿Quién decidió la Alcaldía?</h2><div class="yrs" id="byrs"></div></div>
+ <div class="sent" id="bsum"></div>
+ <p class="mut" style="font-size:14px">Aporte neto = votos del ganador menos votos del segundo en el territorio. <b>Bisagra individual</b>: territorio cuyo aporte supera por sí solo la ventaja municipal; ganar allí bastó. <b>Decisivo</b>: parte del menor grupo de territorios que, sumados, superan la ventaja. <b>Traslado para voltear</b>: puntos de los votos válidos del territorio que tendrían que pasar del ganador al segundo, solo en ese territorio, para empatar la elección; <b>Focal</b> marca los que lo lograrían con 15 puntos o menos. <b>Reñido</b>: menos de 5 puntos entre los dos.</p>
+ <h3>Las seis zonas</h3>
+ <div class="scroll"><table class="stack" id="bt-zp"></table></div>
+ <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-top:24px"><h3 style="margin:0">Otras unidades</h3><div class="yrs" id="blev"></div></div>
+ <div class="scroll" style="margin-top:8px"><table class="stack" id="bt-x"></table></div>
+</div></section>
+
+<section id="mediano" class="band"><div class="wrap">
+ <h2>Votante mediano y perfil de cada barrio</h2>
+ <p style="max-width:75ch">Arriba, el adulto mediano de cada unidad según los microdatos del censo 2018. Abajo, cada barrio caracterizado con el censo y el IPM, dentro de su zona y su sector.</p>
+ <div class="ctrl">
+  <label>Unidad<select id="mu"><option value="zp">Zonas</option><option value="st">Sectores urbanos (DANE)</option><option value="sc">Secciones urbanas (DANE)</option><option value="zr">Zonas registrales</option></select></label>
+  <label>Zona<select id="mz"></select></label>
+  <label>Sector (barrios)<select id="ms"></select></label>
+ </div>
+ <h3>Votante mediano (microdatos CNPV 2018)</h3>
+ <div class="scroll"><table id="mt" class="stack"></table></div>
+ <p class="mut" style="font-size:13px">Personas de 18 años o más censadas en manzanas urbanas (los 18 y 19 años se estiman como dos quintos del grupo de 15 a 19). Describe a residentes, no a inscritos ni a quienes votaron. "Llegó del exterior": vivía en otro país cinco años antes del censo. Sectores y secciones se asignan a la zona donde vive la mayoría de su población.</p>
+ <h3 style="margin-top:22px">Perfil de los barrios (censo 2018 e IPM)</h3>
+ <div class="scroll"><table id="bt" class="stack"></table></div>
+</div></section>
+
+<style>
+#otros{background:var(--soft)}
+#otros .g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+#otros .g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+@media(max-width:1000px){#otros .g3,#otros .g2{grid-template-columns:1fr}}
+</style>
+<section id="otros" class="band"><div class="wrap">
+ <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center"><h2>Otros análisis del municipio</h2><div class="yrs" id="oyrs"></div></div>
+ <h3 style="margin-top:10px">Importancia de los puestos</h3>
+ <p class="mut" style="font-size:14px;margin-top:0">Puestos ordenados por censo electoral. Participación relativa = participación del puesto menos la del municipio. La columna de votos muestra el peso real del puesto en la elección.</p>
+ <div class="scroll" style="max-height:520px;overflow:auto"><table class="stack heat" id="oimp"></table></div>
+ <div class="g2" style="margin-top:22px">
+  <div><h3>Voto por pobreza multidimensional</h3><p class="mut" style="font-size:14px;margin-top:0">% de votos válidos de los cuatro primeros, con los puestos agrupados en quintiles según el IPM de su área de influencia.</p><div class="scroll"><table class="heat" id="og"></table></div><p id="oc" style="font-size:14px"></p></div>
+  <div><h3>Voto por tipología de territorio</h3><p class="mut" style="font-size:14px;margin-top:0">Puestos agrupados según la tipología ("Tres Soledades") del barrio donde están.</p><div class="scroll"><table class="heat" id="ot"></table></div></div>
+ </div>
+ <div class="ctrl" style="margin-top:22px"><label>Unidad para participación e inscritos<select id="ou"><option value="zp">Zonas</option><option value="st">Sectores urbanos (DANE)</option><option value="zr">Zonas registrales</option></select></label></div>
+ <div class="g2">
+  <div><h3>Participación, 2007–2023</h3><p class="mut" style="font-size:14px;margin-top:0">Unidades de hoy aplicadas a todos los años según la ubicación del puesto.</p><div class="scroll" style="max-height:560px;overflow:auto"><table class="heat" id="op"></table></div></div>
+  <div><h3>Inscritos por adulto residente</h3><p class="mut" style="font-size:14px;margin-top:0">Inscritos en los puestos de la unidad sobre adultos censados en ella (2018). Por encima de 1, la unidad atrae electores que viven en otra parte: no prueba trashumancia, pero señala dónde mirar.</p><div class="scroll" style="max-height:560px;overflow:auto"><table class="heat" id="oi"></table></div></div>
+ </div>
+ <div class="g3" style="margin-top:22px">
+  <div><h3>Fragmentación</h3><div id="of"></div></div>
+  <div><h3>Voto en blanco, nulo y no marcado</h3><div id="ob"></div></div>
+  <div><h3>Curules del Concejo</h3><div id="os"></div></div>
+ </div>
+ <h3 style="margin-top:22px">Concejales electos: dónde está su voto</h3>
+ <p class="mut" style="font-size:14px;margin-top:0">D = índice de disimilitud entre la distribución del voto del concejal por zona y la del censo electoral (0 = vota igual que el municipio; 1 = todo en otro lugar). Dispersa &lt; 0,20 ≤ intermedia &lt; 0,35 ≤ concentrada.</p>
+ <div class="scroll"><table class="stack" id="oconc"></table></div>
+ <h3 style="margin-top:22px">Persistencia territorial: qué candidaturas comparten mapa</h3>
+ <p class="mut" style="font-size:14px;margin-top:0">Correlación entre manzanas, ponderada por población, del % de cada candidato (tres primeros de cada año) en el puesto más cercano. Se muestran los 16 pares más fuertes.</p>
+ <div class="scroll"><table class="stack" id="opers"></table></div>
+</div></section>
+
+<style>#metodo li{max-width:80ch;font-size:15px}</style>
+<section id="metodo" class="band"><div class="wrap">
+ <h2>Metodología y limitaciones</h2>
+ <ul>
+  <li><b>Resultados:</b> resultados por mesa de la Registraduría agregados por puesto (base de 2007, Estadisticas.db de 2011 y los MMV de 2015, 2019 y 2023). Votos totales de Alcaldía: 110.108 (2007), 135.351 (2011), 162.778 (2015), 192.205 (2019) y 208.310 (2023). Votos válidos = candidatos + blanco. Participación = votos totales de Alcaldía sobre el censo electoral del puesto.</li>
+  <li><b>Zonas:</b> seis zonas (Norte, Noroccidente, Nororiente, Suroriente, Sur y Suroccidente) armadas con los barrios marcados en cada capa del proyecto de QGIS "zonas soledad", y su polígono es la unión de esos barrios. Las tres "Zona Industrial" se repartieron con la capa Nororiente dibujada: el polígono que cae dentro de ella va al Nororiente y los otros dos al Suroriente. De los dos "Nueva Esperanza", cada uno se asignó a la zona de la que está pegado (el otro queda a más de 400 m). Rigoberta Menchú, El Recuerdo y "Barrio 22", que no estaban en ninguna capa, toman la zona de sus vecinos. Las seis zonas quedan continuas. La ficha de cada barrio dice cómo se asignó.</li>
+  <li><b>Sectores y secciones urbanas:</b> códigos del Marco Geoestadístico del DANE en cada manzana (40 sectores y 284 secciones urbanas); su polígono es la unión de sus manzanas. Cada puesto toma el sector y la sección de la manzana más cercana. El filtro de zona sobre sectores y secciones usa la zona donde vive la mayoría de su población.</li>
+  <li><b>Zonas registrales:</b> las 13 zonas de 2023; cada barrio toma la zona registral donde vive la mayoría de su población. La zona registral de un puesto puede diferir de la geográfica: la ficha muestra las dos.</li>
+  <li><b>Manzanas:</b> 5.964 manzanas urbanas del MGN integrado con el CNPV 2018, como capa de consulta: población, viviendas, edad mediana, estrato, educación superior, internet e IPM. Cada manzana se asigna a su barrio por un punto interior.</li>
+  <li><b>Concejo:</b> cifra repartidora recalculada con umbral del 50 % del cuociente, que reproduce a los elegidos oficiales. Desde 2019, 18 curules más la de oposición. Para cada territorio se listan los 19 candidatos más votados.</li>
+  <li><b>Puestos:</b> todos tienen coordenadas y caen dentro de un barrio. El área de influencia son las manzanas cuyo puesto más cercano, ese año, es ese puesto. En el mapa, el tamaño por votantes o por censo electoral es proporcional a la raíz del valor; por participación, va del puesto que menos participa al que más, en el año elegido.</li>
+  <li><b>Censo, IPM y votante mediano:</b> MGN-CNPV 2018 por manzana (conteos censados, sin ajuste de omisión), capa VULNRB_IPMxMZ del DANE y microdatos de personas y viviendas del CNPV 2018 unidos a cada manzana. Solo adultos para el votante mediano. Ocupado = trabajó, ayudó sin pago o tenía trabajo la semana anterior.</li>
+  <li><b>Inferencia:</b> todo es ecológico (territorios, no personas). Los resultados de un territorio son los de los puestos ubicados en él, que reciben votantes de otros lugares.</li>
+ </ul>
+</div></section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>n==null||isNaN(n)?'–':Math.round(n).toLocaleString('es-CO');
+const f1=(n,d=1)=>n==null||isNaN(n)?'–':Number(n).toLocaleString('es-CO',{minimumFractionDigits:d,maximumFractionDigits:d});
+const pc=(n,d=1)=>n==null||isNaN(n)?'–':f1(n,d)+' %';
+let D,GEO,MZ=null,MZL=null,map,geoL,puL,mzL;
+const S={y:'2019',lev:'zp',v:'win',zp:'',st:'',sc:'',b:'',zr:'',p:null,mz:null,pp:'vot',mzs:'0',by:'2019',bl:'bar',zy:'2023',oy:'2023'};
+const SPECIAL={B:1,N:1,M:1};
+const CCOL=[[/zapata/i,'#00a3ad'],[/chapman/i,'#8c564b'],[/castellanos/i,'#f28c00'],[/sanjuan/i,'#13315c'],[/herrera iranzo/i,'#c8102e'],[/ucr[oó]s/i,'#0057b8'],[/torres arcila/i,'#e0548a'],[/barraza/i,'#2e9e44'],[/sandoval/i,'#7a4ea3'],[/guti[eé]rrez/i,'#5a9e2e'],[/navarro/i,'#b0122a'],[/g[oó]mez [aá]lvarez/i,'#f2b400'],[/tovar/i,'#d62728'],[/gualdr/i,'#6b4c9a'],[/blanco/i,'#bdb8b4']];
+const ccol=n=>{for(const [r,c] of CCOL) if(r.test(n)) return c; return '#9a928d'};
+const ZCOL=['#2a78d6','#00a3ad','#7a4ea3','#c8102e','#f28c00','#5a9e2e'];
+const TCOL={1:'#9e3e15',2:'#eda100',3:'#2a78d6'},TN={1:'Popular joven',2:'Medio muy denso',3:'Consolidado'};
+const SEQ=['#fff1ec','#ffc3ad','#ff8c66','#ff4a1c','#a8260a'];
+const DIV=['#2b6cb0','#90b8e0','#ece8e5','#ffa58a','#d9380f'];
+const LEVN={zp:'Zona',zr:'Zona registral',st:'Sector urbano',sc:'Sección urbana',bar:'Barrio',inf:'Área de influencia',pu:'Puesto'};
+const SN={'José Joao Herrera Iranzo':'Joao Herrera'};
+const sn=n=>{if(SN[n])return SN[n];const w=String(n).split(' ');return w.length<=2?n:w.length==3?w[0]+' '+w[1]:w[0]+' '+w[w.length-2]};
+const byId=a=>Object.fromEntries(a.map(x=>[x.id,x]));
+let UD={},PUY={};
+const zpN=i=>D.zpn[i-1]||'–';
+function alcList(el,y){const C=D.cand[y].alc;return (el?.alc||[]).map(([i,v])=>({c:C[i],v}))}
+function validOf(list){return list.filter(x=>!(x.c.c==='N'||x.c.c==='M')).reduce((s,x)=>s+x.v,0)}
+function winner(el,y){return alcList(el,y).filter(x=>!SPECIAL[x.c.c])[0]}
+function topCands(y){return D.city[y].alc.map(([i])=>D.cand[y].alc[i]).filter(c=>!SPECIAL[c.c]).slice(0,4)}
+function U(lev,id){if(lev==='inf'||lev==='pu')return PUY[S.y][id];if(lev==='zr'&&id==90)return D.esp;return UD[lev]?.[id]}
+function uName(lev,id){const u=U(lev,id);return u?.n||'–'}
+function elOf(lev,u,y){return (lev==='inf'||lev==='pu')?u:u?.el?.[y]}
+
+const VARS=()=>{const tc=topCands(S.y);return [
+ ['win','Ganador de la Alcaldía'],['part','Participación (%)'],['bis','Ventaja 1.º vs 2.º (pp)'],
+ ...tc.map((c,k)=>['sh'+k,'% '+sn(c.n)]),['zon','Zona'],['ti','Tipología del territorio'],
+ ['c:ipm','Censo: IPM promedio (%)'],['c:pct_vuln_alta','Censo: % población en vulnerabilidad media-alta'],['c:estrato_prom','Censo: estrato promedio'],['c:edad_mediana','Censo: edad mediana'],['c:pct_ed_superior','Censo: % educación superior'],['c:pct_60m','Censo: % 60 años o más'],['c:dens_km2','Censo: densidad (hab/km²)'],['c:pct_internet','Censo: % viviendas con internet'],
+ ['m:edad_med','Votante mediano: edad de los adultos'],['m:pct_ocupado','Votante mediano: % adultos ocupados'],['m:pct_superior','Votante mediano: % adultos con educación superior'],['m:pct_ext','Votante mediano: % nacidos en otro país'],['m:pct_hogar','Votante mediano: % en oficios del hogar']]};
+const MZV={'c:ipm':'ipm','c:estrato_prom':'estrato','c:edad_mediana':'edad_med','c:pct_ed_superior':'pct_sup','c:pct_internet':'pct_inet','c:pct_60m':'pct_60m'};
+
+function value(lev,id){
+ const y=S.y,v=S.v,u=U(lev,id); if(!u)return null;
+ if(v==='zon'){const z=lev==='zp'?u.id:u.zp;return z?zpN(z):null}
+ if(v==='ti'){return u.ti?TN[u.ti]:null}
+ if(v.startsWith('c:'))return u.c?.[v.slice(2)];
+ if(v.startsWith('m:'))return lev==='inf'?null:u.mv?.[v.slice(2)];
+ const el=elOf(lev,u,y); if(!el)return null;
+ if(v==='part')return el.pa;
+ const L=alcList(el,y),val=validOf(L);
+ if(v==='win'){const w=winner(el,y);return w?w.c.n:null}
+ if(v==='bis'){const b=D.bis[y],w=L.find(x=>x.c.c===b.W)?.v||0,r=L.find(x=>x.c.c===b.R)?.v||0;return val?100*(w-r)/val:null}
+ if(v.startsWith('sh')){const c=topCands(y)[+v.slice(2)];const x=L.find(t=>t.c.c===c.c);return val?100*(x?.v||0)/val:null}
+}
+let BRK=[];
+function breaks(vals){const s=vals.filter(x=>x!=null&&!isNaN(x)).sort((a,b)=>a-b);if(!s.length)return[];return [.2,.4,.6,.8].map(q=>s[Math.floor(q*(s.length-1))])}
+function colorFor(x,brk=BRK){
+ if(x==null)return null;
+ if(S.v==='win')return ccol(x);
+ if(S.v==='zon')return ZCOL[D.zpn.indexOf(x)];
+ if(S.v==='ti')return TCOL[{'Popular joven':1,'Medio muy denso':2,'Consolidado':3}[x]];
+ if(S.v==='bis'){const t=[-10,-3,3,10];let k=0;while(k<4&&x>t[k])k++;return DIV[k]}
+ let k=0;while(k<4&&x>brk[k])k++;return SEQ[k];
+}
+// filtros: cada unidad responde a los filtros que tiene
+function inScope(lev,u){
+ if(!u)return false;const id=u.id;
+ if(S.zp){if(lev==='zp'){if(id!=S.zp)return false}else if(u.zp!=null&&u.zp!=S.zp)return false}
+ const fine=S.b&&(lev==='inf'||lev==='mz');
+ if(S.st&&!fine){if(lev==='st'){if(id!=S.st)return false}else if(['sc','bar','inf','mz'].includes(lev)&&u.st!=S.st)return false}
+ if(S.sc&&!fine){if(lev==='sc'){if(id!=S.sc)return false}else if(['inf','mz'].includes(lev)&&u.sc!=S.sc)return false}
+ if(S.b){if(lev==='bar'){if(id!=S.b)return false}else if(['inf','mz'].includes(lev)&&u.b!=S.b)return false}
+ if(S.zr){if(lev==='zr'){if(id!=S.zr)return false}else if(['bar','inf'].includes(lev)&&u.zo!=S.zr)return false}
+ return true;
+}
+function feats(){return (S.lev==='inf'?GEO.inf[S.y]:GEO[S.lev]).features}
+function selOf(lev,id){return (lev==='zp'&&+S.zp===id)||(lev==='st'&&+S.st===id)||(lev==='sc'&&+S.sc===id)||(lev==='bar'&&+S.b===id)||(lev==='zr'&&+S.zr===id)||(lev==='inf'&&S.p===id)}
+function pick(lev,id){const u=U(lev,id);S.p=null;S.mz=null;
+ if(lev==='zp'){S.zp=String(id);S.st=S.sc=S.b=S.zr=''}
+ else if(lev==='zr'){S.zr=String(id);S.zp=S.st=S.sc=S.b=''}
+ else if(lev==='st'){S.st=String(id);S.zp=String(u.zp);S.sc=S.b=S.zr=''}
+ else if(lev==='sc'){S.sc=String(id);S.st=String(u.st);S.zp=String(u.zp);S.b=S.zr=''}
+ else if(lev==='bar'){S.b=String(id);S.zp=String(u.zp);S.st=String(u.st);S.sc=S.zr=''}
+ else{S.p=id}
+ syncFilters();update(false)}
+function drawMap(){
+ if(!map)return;
+ if(geoL)map.removeLayer(geoL);
+ const lev=S.lev,fs=feats().filter(f=>inScope(lev,U(lev,f.properties.id)));
+ BRK=breaks(fs.map(f=>value(lev,f.properties.id)));
+ const mzColor=S.mzs==='1'&&MZ&&MZV[S.v];
+ geoL=L.geoJSON({type:'FeatureCollection',features:fs},{style:f=>{const id=f.properties.id,c=colorFor(value(lev,id));const sel=selOf(lev,id);return {color:sel?'#111':(S.mzs==='1'?'#333':'#fff'),weight:sel?3:(S.mzs==='1'?1.2:(lev==='zp'?1.6:.7)),fillColor:c||'#d9d4d0',fillOpacity:mzColor?0:(c?(S.mzs==='1'?.45:.78):.35)}},
+  onEachFeature:(f,ly)=>{const id=f.properties.id,u=U(lev,id);const x=value(lev,id);
+   ly.bindTooltip(esc(u?.n)+(x==null?'':': '+(typeof x==='string'?esc(x):f1(x,S.v.includes('dens')?0:(S.v.includes('estrato')?2:1)))),{sticky:true});
+   ly.on('click',()=>pick(lev,id))}}).addTo(map);
+ drawMz();drawPu();legend();
+}
+function mzRow(i){const r=MZ.rows[i],o={i};MZ.cols.forEach((c,k)=>o[c]=r[k]);return o}
+function drawMz(){
+ if(mzL){map.removeLayer(mzL);mzL=null}
+ if(S.mzs!=='1')return;
+ if(!MZ){loadMz().then(()=>drawMap());return}
+ const key=MZV[S.v];
+ const fs=MZ.geo.features.filter(f=>inScope('mz',MZL[f.properties.i]));
+ const brk=key?breaks(fs.map(f=>MZL[f.properties.i][key])):[];
+ mzL=L.geoJSON({type:'FeatureCollection',features:fs},{style:f=>{const o=MZL[f.properties.i];const c=key?colorFor(o[key],brk):null;const sel=S.mz===f.properties.i;return {color:sel?'#111':'#6b625e',weight:sel?2.5:.4,fillColor:c||'#fff',fillOpacity:c?.85:.05}},
+  onEachFeature:(f,ly)=>{const o=MZL[f.properties.i];ly.bindTooltip('Manzana '+esc(o.cod.slice(-6))+' · '+fmt(o.pob)+' personas'+(o.ipm!=null?' · IPM '+f1(o.ipm):''),{sticky:true});ly.on('click',e=>{L.DomEvent.stopPropagation(e);S.mz=f.properties.i;S.p=null;renderDet();drawMz();drawPu()})}}).addTo(map);
+ if(key){BRK=brk}
+}
+function prad(p,P){
+ if(S.pp==='pa'){const a=P.map(q=>q.pa),mn=Math.min(...a),mx=Math.max(...a);return 3+12*(mx>mn?(p.pa-mn)/(mx-mn):.5)}
+ const k=S.pp==='pot'?'pot':'vot',mx=Math.max(...P.map(q=>q[k]),1);return 3+12*Math.sqrt(p[k]/mx)}
+function drawPu(){
+ if(puL)map.removeLayer(puL);puL=L.layerGroup();
+ const notes={vot:'tamaño según votantes',pot:'tamaño según censo electoral (habilitados)',pa:'tamaño según participación: del puesto que menos participa (pequeño) al que más (grande)'};
+ $('pnote').textContent=S.pp==='0'?'Puestos ocultos.':'Círculos: puestos de votación del año elegido, coloreados por el ganador de la Alcaldía, con '+notes[S.pp]+'. El resultado de un territorio corresponde a los puestos ubicados en él, que reciben votantes de otros barrios.';
+ if(S.pp!=='0'){const all=D.pu[S.y].filter(p=>p.lat&&!p.esp),P=all.filter(p=>inScope('inf',p));
+  for(const p of P.slice().sort((a,b)=>prad(b,all)-prad(a,all))){const w=winner(p,S.y);const m=L.circleMarker([p.lat,p.lon],{radius:prad(p,all),color:S.p===p.id?'#fff':'#111',weight:S.p===p.id?3:.8,fillColor:w?ccol(w.c.n):'#999',fillOpacity:.92});
+   m.bindTooltip(esc(p.n)+' · '+fmt(p.pot)+' habilitados · part. '+pc(p.pa));m.on('click',e=>{L.DomEvent.stopPropagation(e);S.p=p.id;S.mz=null;renderDet();drawPu()});puL.addLayer(m)}}
+ puL.addTo(map);
+}
+function legend(){
+ const lg=$('leg');
+ if(S.v==='win'){const seen={};for(const f of feats()){const x=value(S.lev,f.properties.id);if(x)seen[x]=1}
+  lg.innerHTML=Object.keys(seen).map(n=>`<span><i style="background:${ccol(n)}"></i>${esc(n)}</span>`).join('');return}
+ if(S.v==='zon'){lg.innerHTML=D.zpn.map((n,k)=>`<span><i style="background:${ZCOL[k]}"></i>${esc(n)}</span>`).join('');return}
+ if(S.v==='ti'){lg.innerHTML=[1,2,3].map(k=>`<span><i style="background:${TCOL[k]}"></i>${TN[k]}</span>`).join('')+(['zp','zr','st','sc'].includes(S.lev)?'<span class="mut">Disponible por barrio y área de influencia</span>':'');return}
+ if(S.v==='bis'){const b=D.bis[S.y],C=D.cand[S.y].alc,wn=sn(C.find(c=>c.c===b.W).n),rn=sn(C.find(c=>c.c===b.R).n);
+  lg.innerHTML=['> 10 pp '+rn,'3–10 '+rn,'±3 pp','3–10 '+wn,'> 10 pp '+wn].map((t,k)=>`<span><i style="background:${DIV[k]}"></i>${esc(t)}</span>`).join('');return}
+ const d=S.v.includes('dens')?0:(S.v.includes('estrato')?2:1);
+ const b=[null,...BRK,null];lg.innerHTML=(S.mzs==='1'&&MZV[S.v]?'<span><b>Manzanas:</b></span>':'')+SEQ.map((c,k)=>`<span><i style="background:${c}"></i>${k==0?'≤ '+f1(b[1],d):k==4?'> '+f1(b[4],d):f1(b[k],d)+'–'+f1(b[k+1],d)}</span>`).join('')+'<span><i style="background:#d9d4d0"></i>sin dato</span>';
+}
+function fitScope(){if(!map||!geoL)return;try{const b=geoL.getBounds();if(b.isValid())map.fitBounds(b,{padding:[10,10],maxZoom:17})}catch(e){}}
+function syncFilters(){
+ const opt=(a,lab)=>a.map(u=>`<option value="${u.id}">${esc(lab?lab(u):u.n)}</option>`).join('');
+ $('fz').innerHTML='<option value="">Todo el municipio</option>'+opt(D.U.zp);$('fz').value=S.zp;
+ const st=D.U.st.filter(u=>!S.zp||u.zp==S.zp);$('fst').innerHTML='<option value="">Todos</option>'+opt(st);$('fst').value=S.st;
+ const sc=D.U.sc.filter(u=>(!S.zp||u.zp==S.zp)&&(!S.st||u.st==S.st));$('fsc').innerHTML='<option value="">Todas</option>'+opt(sc);$('fsc').value=S.sc;
+ const bs=D.U.bar.filter(u=>(!S.zp||u.zp==S.zp)&&(!S.st||u.st==S.st)).sort((a,b)=>a.n.localeCompare(b.n));$('fb').innerHTML='<option value="">Todos</option>'+opt(bs);$('fb').value=S.b;
+}
+function bars(list,total){const mx=Math.max(...list.map(x=>x.v),1);return '<div class="bars">'+list.map(x=>`<div class="r"><span>${esc(x.c.n)}<br><small>${esc(x.c.p)}</small></span><div class="t"><i style="width:${100*x.v/mx}%;background:${ccol(x.c.n)}"></i></div><span style="text-align:right">${SPECIAL[x.c.c]&&x.c.c!=='B'?'':pc(100*x.v/total)}<br><small>${fmt(x.v)}</small></span></div>`).join('')+'</div><p class="mut" style="font-size:13px">% sobre votos válidos (candidatos + blanco).</p>'}
+function conTable(con,y,tot){
+ const C=D.cand[y].con,P=D.cand[y].par,op=D.cand[y].op;
+ if(!con?.length)return '<p class="mut">Sin datos de Concejo.</p>';
+ const ne=con.filter(([i])=>C[i].e).length;
+ return `<p style="margin:4px 0">De los 19 más votados aquí, <b>${ne}</b> obtuvieron curul.</p><div class="scroll"><table class="stack"><thead><tr><th>#</th><th>Candidato</th><th>Partido</th><th class="n">Votos</th><th class="n">% del territorio</th><th>Curul</th></tr></thead><tbody>${con.map(([i,v],k)=>{const c=C[i];return `<tr><td>${k+1}</td><td>${esc(c.n)}</td><td>${esc(P[c.p]?.n||'')}</td><td class="n">${fmt(v)}</td><td class="n">${tot?pc(100*v/tot):'–'}</td><td>${c.e?'<span class="ok">Sí</span>':'No'}</td></tr>`}).join('')}</tbody></table></div><p class="mut" style="font-size:13px">% sobre los votos por partidos y candidatos del territorio.${op?' Curul de oposición: '+esc(op)+' (segundo en la Alcaldía).':''}</p>`;
+}
+function rowbars(a,scale=1.6){return '<div class="bars">'+a.map(([t,v])=>`<div class="r"><span>${t}</span><div class="t"><i style="width:${Math.min(100,(v||0)*scale)}%;background:var(--acc)"></i></div><span style="text-align:right">${pc(v)}</span></div>`).join('')+'</div>'}
+function censo(c,title){
+ if(!c||!c.pob)return '<p class="mut">Sin manzanas censales en este territorio.</p>';
+ const ed=[['0–9',c.pct_e0_9],['10–19',c.pct_e10_19],['20–29',c.pct_e20_29],['30–39',c.pct_e30_39],['40–49',c.pct_e40_49],['50–59',c.pct_e50_59],['60+',c.pct_60m]];
+ const es=[['Estrato 1',c.pct_estrato1],['Estrato 2',c.pct_estrato2],['Estrato 3',c.pct_estrato3],['Estrato 4–6',(c.pct_estrato4||0)+(c.pct_estrato5||0)+(c.pct_estrato6||0)]];
+ const tv=c.pct_apto>c.pct_casa?'apartamento':'casa';
+ return `<div class="sent">Perfil mediano ${esc(title)}: residente de <b>${f1(c.edad_mediana)} años</b> (edad mediana), en vivienda de <b>estrato ${esc(c.estrato_mediano)}</b> (promedio ${f1(c.estrato_prom,2)}), que vive en <b>${tv}</b> y cuyo nivel educativo mediano es <b>${esc(c.educ_mediana)}</b>. IPM promedio de sus manzanas: <b>${pc(c.ipm)}</b>.</div>
+ <div class="mini"><div><b>${fmt(c.pob)}</b><span>personas</span></div><div><b>${fmt(c.viviendas)}</b><span>viviendas</span></div><div><b>${f1(c.pers_hogar,2)}</b><span>personas por hogar</span></div><div><b>${fmt(c.dens_km2)}</b><span>hab/km²</span></div><div><b>${pc(c.ipm)}</b><span>IPM promedio</span></div><div><b>${pc(c.pct_vuln_alta)}</b><span>población en vulnerabilidad media-alta</span></div><div><b>${pc(c.pct_ed_superior)}</b><span>educación superior</span></div><div><b>${pc(c.pct_internet)}</b><span>viviendas con internet</span></div><div><b>${pc(c.pct_alcant)}</b><span>con alcantarillado</span></div><div><b>${pc(c.pct_gas)}</b><span>con gas natural</span></div><div><b>${pc(c.pct_mujeres)}</b><span>mujeres</span></div><div><b>${fmt(c.n_mz)}</b><span>manzanas</span></div></div>
+ <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px"><div><small>Edad</small>${rowbars(ed,2.5)}</div><div><small>Estrato (viviendas)</small>${rowbars(es,1)}</div></div>`;
+}
+const mvSent=m=>`${m.pct_mujer>=50?'mujer':'hombre'} de ${f1(m.edad_med,0)} años, de estrato ${esc(m.estrato_med)}, con nivel educativo ${esc(m.educ_med).toLowerCase()}, ${m.pct_ocupado>=50?'ocupada/o':'fuera del empleo'}`;
+function mvBlock(m){
+ if(!m)return '<p class="mut">Sin adultos censados en este territorio.</p>';
+ const c=D.citymv;
+ const R=[['Adultos censados',x=>fmt(x.n)],['% mujeres',x=>pc(x.pct_mujer)],['Edad mediana',x=>f1(x.edad_med,0)],['Estrato mediano',x=>esc(x.estrato_med)],['% en estrato 1',x=>pc(x.pct_e1)],['Nivel educativo mediano',x=>esc(x.educ_med)],['% con educación superior',x=>pc(x.pct_superior)],['% universitaria o posgrado',x=>pc(x.pct_univ)],['% ocupados',x=>pc(x.pct_ocupado)],['% busca trabajo',x=>pc(x.pct_busca)],['% oficios del hogar',x=>pc(x.pct_hogar)],['% estudia',x=>pc(x.pct_estudia)],['% pensionado o renta',x=>pc(x.pct_pension)],['% nacido en Soledad',x=>pc(x.pct_local)],['% nacido en otro municipio',x=>pc(x.pct_otm)],['% nacido en otro país',x=>pc(x.pct_ext)],['% llegó del exterior en 5 años',x=>pc(x.pct_l5)],['% vivienda con internet',x=>pc(x.pct_inet)]];
+ return `<div class="sent">Votante mediano: <b>${mvSent(m)}</b>, ${m.pct_local>=50?'nacida/o en Soledad':'nacida/o fuera de Soledad'}.</div>
+ <div class="scroll"><table><thead><tr><th>Indicador</th><th class="n">Territorio</th><th class="n">Soledad</th></tr></thead><tbody>${R.map(([t,f])=>`<tr><td>${t}</td><td class="n">${f(m)}</td><td class="n">${f(c)}</td></tr>`).join('')}</tbody></table></div>`;
+}
+function eeBlock(el,mv,y){
+ if(!el?.ee)return `<p class="mut">La edad del electorado inscrito está disponible para 2019 y 2023.</p>`;
+ const e=el.ee,c=D.city[y].ee;
+ return `<div class="sent">El electorado inscrito ${y} tiene una edad mediana de <b>${f1(e.edad_med)} años</b>${mv?`, frente a ${f1(mv.edad_med,0)} de los adultos residentes`:''}.</div><div class="scroll"><table><thead><tr><th>Inscritos ${y}</th><th class="n">Territorio</th><th class="n">Soledad</th></tr></thead><tbody>
+ <tr><td>Edad mediana</td><td class="n">${f1(e.edad_med)}</td><td class="n">${f1(c.edad_med)}</td></tr><tr><td>% 18 a 25 años</td><td class="n">${pc(e.p1825)}</td><td class="n">${pc(c.p1825)}</td></tr><tr><td>% 60 años o más</td><td class="n">${pc(e.p60)}</td><td class="n">${pc(c.p60)}</td></tr><tr><td>% mujeres</td><td class="n">${pc(e.pmuj)}</td><td class="n">${pc(c.pmuj)}</td></tr><tr><td>Inscritos</td><td class="n">${fmt(el.pot)}</td><td class="n">${fmt(D.city[y].pot)}</td></tr></tbody></table></div>`;
+}
+function puestosTable(list,y){
+ if(!list.length)return '<p class="mut">No hay puestos ubicados en este territorio ese año.</p>';
+ const tot=D.city[y].pot;
+ return `<div class="scroll"><table class="stack pul"><thead><tr><th>Puesto</th><th>Ganador Alcaldía</th><th class="n">% ganador</th><th class="n">Habilitados</th><th class="n">% del municipio</th><th class="n">Participación</th></tr></thead><tbody>${list.slice().sort((a,b)=>b.pot-a.pot).map(p=>{const L=alcList(p,y),v=validOf(L),w=winner(p,y);return `<tr data-p="${esc(p.id)}"><td>${esc(p.n)}<br><small>${esc(UD.bar[p.b]?.n||'')} · ${esc(zpN(p.zp))}</small></td><td><i style="display:inline-block;width:10px;height:10px;border-radius:50%;background:${w?ccol(w.c.n):'#999'}"></i> ${esc(w?.c.n||'')}</td><td class="n">${w&&v?pc(100*w.v/v):'–'}</td><td class="n">${fmt(p.pot)}</td><td class="n">${pc(100*p.pot/tot)}</td><td class="n">${pc(p.pa)}</td></tr>`}).join('')}</tbody></table></div>`;
+}
+function mzTable(bid){
+ if(!MZ){loadMz().then(renderDet);return '<p>Cargando manzanas…</p>'}
+ const rows=MZL.filter(o=>o.b==bid);
+ if(!rows.length)return '<p class="mut">Este barrio no tiene manzanas censales.</p>';
+ return `<p style="margin:4px 0">${rows.length} manzanas · ${fmt(rows.reduce((s,o)=>s+o.pob,0))} personas. Toca una fila para verla en el mapa.</p><div class="scroll"><table class="stack pul"><thead><tr><th>Manzana</th><th>Sección</th><th class="n">Personas</th><th class="n">Viviendas</th><th class="n">Edad med.</th><th class="n">Estrato</th><th class="n">IPM</th><th>Vulnerabilidad</th></tr></thead><tbody>${rows.sort((a,b)=>a.cod.localeCompare(b.cod)).map(o=>`<tr data-m="${o.i}"><td>${esc(o.cod.slice(-6))}</td><td>${esc(UD.sc[o.sc]?.n.replace('Sección ',''))}</td><td class="n">${fmt(o.pob)}</td><td class="n">${fmt(o.viv)}</td><td class="n">${f1(o.edad_med)}</td><td class="n">${f1(o.estrato,2)}</td><td class="n">${f1(o.ipm)}</td><td>${esc(o.label||'–')}</td></tr>`).join('')}</tbody></table></div>`;
+}
+let DT='res';
+function tabsHtml(keys){const T={res:'Resultados',con:'Concejo (19)',cen:'Censo 2018 e IPM',mv:'Votante mediano',ee:'Electorado',pue:'Puestos',mz:'Manzanas',imp:'Importancia'};if(!keys.includes(DT))DT='res';return `<div class="tabs">${keys.map(k=>`<button data-t="${k}" class="${DT===k?'on':''}">${T[k]}</button>`).join('')}</div><div id="tb"></div>`}
+function crumbs(){
+ const c=['<a data-c="city">Soledad</a>'];
+ if(S.zr)c.push(`<a data-c="zr">${esc(uName('zr',+S.zr))}</a>`);
+ if(S.zp)c.push(`<a data-c="zp">${esc(zpN(+S.zp))}</a>`);
+ if(S.st)c.push(`<a data-c="st">${esc(uName('st',+S.st))}</a>`);
+ if(S.sc)c.push(`<a data-c="sc">${esc(uName('sc',+S.sc).replace('Sección','Secc.'))}</a>`);
+ if(S.b)c.push(`<a data-c="b">${esc(uName('bar',+S.b))}</a>`);
+ return c;
+}
+function impBlock(p,y){
+ const P=D.pu[y].filter(q=>!q.esp),n=P.length,rp=1+P.filter(q=>q.pot>p.pot).length,ra=1+P.filter(q=>q.pa>p.pa).length,rv=1+P.filter(q=>q.vot>p.vot).length,cp=D.city[y].pa;
+ return `<div class="sent">Es el puesto <b>${rp} de ${n}</b> por censo electoral, con el <b>${pc(100*p.pot/D.city[y].pot)}</b> de los habilitados del municipio; el <b>${rv}</b> por votantes y el <b>${ra}</b> por participación (${p.pa>=cp?'+':''}${f1(p.pa-cp)} pp frente al municipio).</div>
+ <div class="mini"><div><b>${fmt(p.pot)}</b><span>habilitados</span></div><div><b>${pc(100*p.pot/D.city[y].pot)}</b><span>del censo municipal</span></div><div><b>${pc(100*p.vot/D.city[y].vot)}</b><span>de los votantes</span></div><div><b>${f1(p.pa-cp)}</b><span>pp de participación relativa</span></div></div>`;
+}
+function renderDet(){
+ const y=S.y,det=$('det'),cr=crumbs();
+ if(S.mz!=null&&MZ){const o=MZL[S.mz];cr.push('Manzana '+esc(o.cod.slice(-6)));
+  det.innerHTML=`<div class="crumb">${cr.join(' › ')}</div><h3>Manzana ${esc(o.cod)}</h3><p class="mut" style="margin:0;font-size:13px">${esc(UD.bar[o.b]?.n)} · ${esc(zpN(o.zp))} · ${esc(UD.st[o.st]?.n)} · ${esc(UD.sc[o.sc]?.n)} · zona registral ${esc(o.zr)} · tipología ${esc(o.tipo)}</p>
+  <div class="mini"><div><b>${fmt(o.pob)}</b><span>personas</span></div><div><b>${fmt(o.viv)}</b><span>viviendas</span></div><div><b>${fmt(o.hog)}</b><span>hogares</span></div><div><b>${f1(o.edad_med)}</b><span>edad mediana</span></div><div><b>${f1(o.estrato,2)}</b><span>estrato promedio</span></div><div><b>${pc(o.pct_sup)}</b><span>educación superior</span></div><div><b>${pc(o.pct_inet)}</b><span>viviendas con internet</span></div><div><b>${pc(o.pct_60m)}</b><span>60 años o más</span></div></div>
+  <div class="sent">IPM de la manzana: <b>${pc(o.ipm)}</b> · ${esc(o.label||'sin clasificación')}.</div><p><button id="back">Volver al barrio</button></p>`;
+  $('back').onclick=()=>{S.mz=null;renderDet();drawMz()};bindCrumbs();return}
+ if(S.p){const p=PUY[y][S.p];if(!p){S.p=null;return renderDet()}
+  cr.push(esc(p.n));
+  const L=alcList(p,y),v=validOf(L);
+  det.innerHTML=`<div class="crumb">${cr.join(' › ')}</div><h3>Puesto ${esc(p.n)} · ${y}</h3><p class="mut" style="margin:0;font-size:13px">Zona registral ${esc(p.z)}${p.esp?'':' · '+esc(zpN(p.zp))+' · '+esc(UD.st[p.st]?.n)+' · '+esc(UD.sc[p.sc]?.n)+' · barrio '+esc(UD.bar[p.b]?.n)}</p>
+  <div class="mini"><div><b>${fmt(p.pot)}</b><span>censo electoral</span></div><div><b>${fmt(p.vot)}</b><span>votantes</span></div><div><b>${pc(p.pa)}</b><span>participación</span></div><div><b>${fmt(p.c?.pob)}</b><span>residentes en su área</span></div></div>
+  ${tabsHtml(['res','imp','con','cen','ee'])}<p><button id="back">Volver al territorio</button></p>`;
+  const body={res:()=>`<p>Ganó <b>${esc(winner(p,y)?.c.n)}</b> con ${pc(100*(winner(p,y)?.v||0)/v)} de los votos válidos.</p>`+bars(L,v),imp:()=>impBlock(p,y),con:()=>conTable(p.con,y,p.vc),cen:()=>censo(p.c,'del área de influencia del puesto'),ee:()=>eeBlock(p,null,y)};
+  $('tb').innerHTML=body[DT]();bindTabs();$('back').onclick=()=>{S.p=null;renderDet();drawPu()};bindCrumbs();return}
+ let lev,u,plist;
+ if(S.b){lev='bar';u=UD.bar[S.b];plist=D.pu[y].filter(p=>p.b==S.b)}
+ else if(S.sc){lev='sc';u=UD.sc[S.sc];plist=D.pu[y].filter(p=>p.sc==S.sc)}
+ else if(S.st){lev='st';u=UD.st[S.st];plist=D.pu[y].filter(p=>p.st==S.st)}
+ else if(S.zr){lev='zr';u=U('zr',+S.zr);plist=D.pu[y].filter(p=>+S.zr==90?p.esp:p.zo==S.zr)}
+ else if(S.zp){lev='zp';u=UD.zp[S.zp];plist=D.pu[y].filter(p=>p.zp==S.zp)}
+ else{lev='city';u={n:'Soledad',c:D.cityc,mv:D.citymv,el:D.city};plist=D.pu[y].filter(p=>!p.esp)}
+ const el=u.el?.[y],L=alcList(el,y),v=validOf(L),w=winner(el,y);
+ const title=lev==='city'?'de Soledad':(lev==='bar'?'del barrio ':'de ')+u.n;
+ const sub=lev==='bar'?`${esc(zpN(u.zp))} · ${esc(UD.st[u.st]?.n)} · zona registral ${esc(u.zo)} · tipología ${esc(TN[u.ti])} · ${u.nmz} manzanas · zona asignada por: ${esc(u.zm)}`:lev==='sc'?`${esc(UD.st[u.st]?.n)} · ${esc(zpN(u.zp))}`:(lev==='st'||lev==='zr')&&u.zp?`Zona principal: ${esc(zpN(u.zp))}`:lev==='zp'?`${u.nb} barrios`:'';
+ det.innerHTML=`<div class="crumb">${cr.join(' › ')}</div><h3>${esc(lev==='city'?'Soledad':(lev==='bar'?'Barrio ':'')+u.n)} · ${y}</h3>`+(sub?`<p class="mut" style="margin:0;font-size:13px">${sub}</p>`:'')+
+  (el?`<div class="mini"><div><b>${fmt(el.pot)}</b><span>censo electoral</span></div><div><b>${fmt(el.vot)}</b><span>votantes</span></div><div><b>${pc(el.pa)}</b><span>participación</span></div><div><b>${fmt(el.np)}</b><span>puestos</span></div></div>`:'<p class="mut">No hay puestos de votación ubicados en este territorio en '+y+'.</p>')+
+  tabsHtml(lev==='bar'?['res','con','cen','mv','ee','pue','mz']:['res','con','cen','mv','ee','pue']);
+ const body={res:()=>el?`<p>Ganó <b>${esc(w?.c.n)}</b> con ${pc(100*(w?.v||0)/v)} de los votos válidos.</p>`+bars(L,v):'<p class="mut">Sin resultados en este territorio.</p>',
+  con:()=>el?conTable(el.con,y,el.vc):'<p class="mut">Sin resultados en este territorio.</p>',cen:()=>censo(u.c,title),mv:()=>mvBlock(u.mv),ee:()=>eeBlock(el,u.mv,y),
+  pue:()=>puestosTable(plist,y),mz:()=>mzTable(u.id)};
+ $('tb').innerHTML=(body[DT]||body.res)();
+ bindTabs();bindCrumbs();
+}
+function bindTabs(){const det=$('det');det.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{DT=b.dataset.t;renderDet()});det.querySelectorAll('tr[data-p]').forEach(r=>r.onclick=()=>{S.p=r.dataset.p;renderDet();drawPu()});det.querySelectorAll('tr[data-m]').forEach(r=>r.onclick=()=>{S.mz=+r.dataset.m;if(S.mzs!=='1'){S.mzs='1';$('mzs').value='1'}renderDet();drawMap()})}
+function bindCrumbs(){$('det').querySelectorAll('[data-c]').forEach(a=>a.onclick=()=>{const k=a.dataset.c;S.p=null;S.mz=null;const order=['zr','zp','st','sc','b'];if(k==='city'){order.forEach(x=>S[x]='')}else{order.slice(order.indexOf(k)+1).forEach(x=>S[x]='')}syncFilters();update(true)})}
+function update(fit){drawMap();if(fit)fitScope();renderDet()}
+function yrBtns(elId,key,cb){$(elId).innerHTML=D.years.map(y=>`<button data-y="${y}" class="${S[key]==y?'on':''}">${y}</button>`).join('');$(elId).querySelectorAll('button').forEach(b=>b.onclick=()=>{S[key]=b.dataset.y;yrBtns(elId,key,cb);cb()})}
+function fillVars(){const cur=S.v,V=VARS();$('var').innerHTML=V.map(([k,t])=>`<option value="${k}">${esc(t)}</option>`).join('');if(V.some(v=>v[0]===cur))$('var').value=cur;else{S.v='win';$('var').value='win'}}
+async function getJSON(u,label){const r=await fetch(u);const rd=r.body.getReader();let n=0,ch=[];for(;;){const {done,value}=await rd.read();if(done)break;ch.push(value);n+=value.length;if(label)label(n)}return JSON.parse(new TextDecoder().decode(await new Blob(ch).arrayBuffer()))}
+let mzP=null;
+function loadMz(){if(!mzP)mzP=getJSON('mz.json',n=>{$('pnote').textContent='Cargando manzanas… '+(n/1e6).toFixed(1)+' MB'}).then(j=>{MZ=j;MZL=j.rows.map((r,i)=>{const o={i};j.cols.forEach((c,k)=>o[c]=r[k]);return o})});return mzP}
+
+// ---------- secciones fijas
+function kpis(){
+ $('kpis').innerHTML=D.years.map(y=>{const b=D.bis[y],C=D.cand[y].alc,w=C.find(c=>c.c===b.W);return `<div class="kpi"><span>${y}</span><b>${esc(sn(w.n))}</b><span>ventaja ${f1(100*b.M/b.valid)} pp · part. ${pc(D.city[y].pa)}</span></div>`}).join('');
+ $('yrrow').innerHTML=D.years.map(y=>{const c=D.city[y],L=alcList(c,y),v=validOf(L),t=L.filter(x=>!SPECIAL[x.c.c]).slice(0,3);return `<div class="yrcard"><small>${y} · participación ${pc(c.pa)}</small>${t.map((x,k)=>`<div style="display:flex;justify-content:space-between;gap:8px;${k?'':'font-weight:700'}"><span><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${ccol(x.c.n)}"></i> ${esc(sn(x.c.n))}</span><span>${pc(100*x.v/v)}</span></div>`).join('')}<small>${fmt(c.pot)} habilitados · ${fmt(c.np)} puestos</small></div>`}).join('');
+}
+function zonas(){
+ const y=S.zy,b=D.bis[y],C=D.cand[y].alc,ct=D.city[y],rows=Object.fromEntries(b.lv.zp.rows.map(r=>[r[0],r]));
+ $('zcards').innerHTML=D.U.zp.map((u,k)=>{const el=u.el[y],w=el&&winner(el,y),v=el&&validOf(alcList(el,y));return `<div class="zc" style="--c:${ZCOL[k]}"><small>${esc(u.n)}</small><b>${el?fmt(el.np)+' puestos':'Sin puestos'}</b><div>${el?fmt(el.pot)+' habilitados ('+pc(100*el.pot/ct.pot)+')':''}</div><div>${el?'Participación '+pc(el.pa):''}</div><div>${w?'Ganó '+esc(sn(w.c.n))+' ('+pc(100*w.v/v)+')':''}</div></div>`}).join('');
+ $('zt').innerHTML=`<thead><tr><th>Zona</th><th class="n">Barrios</th><th class="n">Residentes 2018</th><th class="n">Puestos</th><th class="n">Habilitados</th><th class="n">% del censo electoral</th><th class="n">Inscritos por adulto</th><th class="n">Participación</th><th>Ganador</th><th class="n">Aporte neto al ganador</th><th class="n">IPM</th><th>Votante mediano</th></tr></thead><tbody>${D.U.zp.map(u=>{const el=u.el[y],w=el&&winner(el,y),v=el&&validOf(alcList(el,y)),r=rows[u.id];return `<tr><td><b>${esc(u.n)}</b></td><td class="n">${u.nb}</td><td class="n">${fmt(u.c.pob)}</td><td class="n">${el?el.np:0}</td><td class="n">${el?fmt(el.pot):'–'}</td><td class="n">${el?pc(100*el.pot/ct.pot):'–'}</td><td class="n">${el?f1(el.pot/u.mv.n,2):'–'}</td><td class="n">${el?pc(el.pa):'–'}</td><td>${w?esc(sn(w.c.n))+' ('+pc(100*w.v/v)+')':'–'}</td><td class="n">${r?fmt(r[3])+' ('+pc(r[5])+')':'–'}</td><td class="n">${f1(u.c.ipm)}</td><td>${esc(mvSent(u.mv))}</td></tr>`}).join('')}<tr><td><b>Soledad</b></td><td class="n">${D.U.bar.length}</td><td class="n">${fmt(D.cityc.pob)}</td><td class="n">${D.pu[y].filter(p=>!p.esp).length}${D.esp.el[y]?' + '+D.esp.el[y].np+' esp.':''}</td><td class="n">${fmt(ct.pot)}</td><td class="n">100 %</td><td class="n">${f1(ct.pot/D.citymv.n,2)}</td><td class="n">${pc(ct.pa)}</td><td>${esc(sn(C.find(c=>c.c===b.W).n))}</td><td class="n">${fmt(b.M)}</td><td class="n">${f1(D.cityc.ipm)}</td><td>${esc(mvSent(D.citymv))}</td></tr></tbody>`;
+ $('zt2').innerHTML=`<thead><tr><th>Zona</th>${D.years.map(yy=>`<th class="n">${yy}</th>`).join('')}</tr></thead><tbody>${D.U.zp.map(u=>`<tr><td>${esc(u.n)}</td>${D.years.map(yy=>{const e=u.el[yy];return `<td>${e?e.np+' · '+fmt(e.pot):'–'}</td>`}).join('')}</tr>`).join('')}<tr><td>Puestos especiales (zona 90)</td>${D.years.map(yy=>{const e=D.esp.el[yy];return `<td>${e?e.np+' · '+fmt(e.pot):'–'}</td>`}).join('')}</tr><tr><td><b>Soledad</b></td>${D.years.map(yy=>`<td><b>${D.city[yy].np} · ${fmt(D.city[yy].pot)}</b></td>`).join('')}</tr></tbody>`;
+}
+const BLEV=[['zr','Zonas registrales'],['st','Sectores DANE'],['sc','Secciones DANE'],['bar','Barrios'],['pu','Puestos']];
+function bisagras(){
+ const y=S.by,b=D.bis[y],C=D.cand[y].alc,wn=C.find(c=>c.c===b.W).n,rn=C.find(c=>c.c===b.R).n,lv=b.lv,close=b.M/b.valid<0.12;
+ const zr=lv.zp.rows,zw=zr.filter(r=>r[3]>0).length,solo=zr.filter(r=>r[5]>100),focal=zr.filter(r=>r[8]!=null&&r[8]<=15),dec=zr.filter(r=>r[6]);
+ $('bsum').innerHTML=`<b>${y}:</b> ${esc(wn)} superó a ${esc(rn)} por <b>${fmt(b.M)} votos</b> (${f1(100*b.M/b.valid)} pp de los válidos); a ${esc(sn(rn))} le habría bastado un traslado uniforme de ${f1(b.sw,2)} pp en todo el municipio. Ganó en ${zw} de ${zr.length} zonas, ${lv.bar.npos} de ${lv.bar.n} barrios con puesto y ${lv.pu.npos} de ${lv.pu.n} puestos. `+
+  (solo.length?`<b>Bisagra individual: ${esc(solo.map(r=>zpN(r[0])).join(', '))}</b>, cuyo aporte (${solo.map(r=>pc(r[5],0)).join(', ')} de la ventaja) bastó por sí solo. `:'')+
+  (zw===zr.length?'Ganó en todas las zonas: <b>ninguna fue bisagra</b>. ':close&&dec.length&&!solo.length?`Conjunto decisivo de zonas: <b>${esc(dec.map(r=>zpN(r[0])).join(', '))}</b>. `:'')+
+  (focal.length?`Zonas focales, que habrían volteado la elección solas con un traslado de 15 puntos o menos: <b>${focal.map(r=>esc(zpN(r[0]))+' ('+f1(r[8])+' pp)').join(', ')}</b>.`:`Ninguna zona habría volteado la elección sola con menos de ${f1(Math.min(...zr.map(r=>r[8]??999)))} puntos de traslado.`);
+ const nb=(n,mx)=>{const w=Math.min(100,100*Math.abs(n)/mx);return `<div class="netbar"><div class="neg">${n<0?`<i style="width:${w}%;background:${ccol(rn)}"></i>`:''}</div><div>${n>0?`<i style="width:${w}%;background:${ccol(wn)}"></i>`:''}</div></div>`};
+ const tbl=(rows,nameF,lab)=>{const mx=Math.max(...rows.map(r=>Math.abs(r[3])),1);return `<thead><tr><th>${lab}</th><th class="n">${esc(sn(wn))}</th><th class="n">${esc(sn(rn))}</th><th class="n">Aporte neto</th><th style="min-width:110px">← ${esc(sn(rn))} · ${esc(sn(wn))} →</th><th class="n">Dif. pp</th><th class="n">% de la ventaja</th><th class="n">% de los válidos</th><th class="n">Traslado para voltear (pp)</th><th>Clave</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(nameF(r[0]))}</td><td class="n">${fmt(r[1])}</td><td class="n">${fmt(r[2])}</td><td class="n">${fmt(r[3])}</td><td>${nb(r[3],mx)}</td><td class="n">${f1(r[4])}</td><td class="n">${f1(r[5])}</td><td class="n">${f1(r[9])}</td><td class="n">${r[8]!=null&&r[8]<=100?f1(r[8]):'> 100'}</td><td>${r[5]>100?'<span class="ok">Bisagra individual</span> ':''}${r[6]&&close&&r[5]<=100?'<span class="ok">Decisivo</span> ':''}${r[8]!=null&&r[8]<=15?'Focal ':''}${r[7]?'Reñido':''}</td></tr>`).join('')}</tbody>`};
+ $('bt-zp').innerHTML=tbl(zr,zpN,'Zona');
+ $('blev').innerHTML=BLEV.map(([k,t])=>`<button data-l="${k}" class="${S.bl===k?'on':''}">${t}</button>`).join('');
+ $('blev').querySelectorAll('button').forEach(x=>x.onclick=()=>{S.bl=x.dataset.l;bisagras()});
+ const L=lv[S.bl],two=(r,n)=>r.length<=2*n?r:[...r.slice(0,n),...r.slice(-n)];
+ const nm={zr:i=>uName('zr',i),st:i=>uName('st',i)+' · '+zpN(UD.st[i]?.zp),sc:i=>uName('sc',i)+' · '+zpN(UD.sc[i]?.zp),bar:i=>uName('bar',i)+' · '+zpN(UD.bar[i]?.zp),pu:i=>(PUY[y][i]?.n||'')+' · '+zpN(PUY[y][i]?.zp)}[S.bl];
+ $('bt-x').innerHTML=tbl(['bar','pu','sc'].includes(S.bl)?two(L.rows,12):L.rows,nm,({zr:'Zona registral',st:'Sector',sc:'Sección',bar:'Barrio',pu:'Puesto'})[S.bl])+(['bar','pu','sc'].includes(S.bl)&&L.rows.length>24?`<caption style="caption-side:bottom;text-align:left" class="mut">Se muestran los 12 de mayor aporte a cada lado, de ${L.rows.length}.</caption>`:'');
+}
+function mediano(){
+ if(!$('mz').options.length)$('mz').innerHTML='<option value="">Todas</option>'+D.U.zp.map(z=>`<option value="${z.id}">${esc(z.n)}</option>`).join('');
+ const z=$('mz').value,uk=$('mu').value;
+ const ss=D.U.st.filter(s=>!z||s.zp==z);const cur=$('ms').value;$('ms').innerHTML='<option value="">Todos</option>'+ss.map(s=>`<option value="${s.id}">${esc(s.n)}</option>`).join('');$('ms').value=ss.some(s=>s.id==cur)?cur:'';
+ const row=(lab,lab2,m,c,bold)=>{if(!m)return '';return `<tr${bold?' style="font-weight:600"':''}><td>${esc(lab)}</td><td>${esc(lab2)}</td><td>${esc(mvSent(m))}</td><td class="n">${f1(m.edad_med,0)}</td><td class="n">${pc(m.pct_mujer)}</td><td class="n">${pc(m.pct_e1)}</td><td class="n">${pc(m.pct_superior)}</td><td class="n">${pc(m.pct_ocupado)}</td><td class="n">${pc(m.pct_hogar)}</td><td class="n">${pc(m.pct_ext)}</td><td class="n">${pc(m.pct_l5)}</td><td class="n">${f1(c?.ipm)}</td><td class="n">${fmt(m.n)}</td></tr>`};
+ let rows=row('Soledad','Todo el municipio',D.citymv,D.cityc,true);
+ const us=D.U[uk].filter(u=>!z||(uk==='zp'?u.id==z:u.zp==z));
+ rows+=us.map(u=>row(uk==='zp'?u.n:zpN(u.zp),uk==='zp'?u.nb+' barrios':u.n,u.mv,u.c,uk==='zp')).join('');
+ $('mt').innerHTML=`<thead><tr><th>Zona</th><th>${uk==='zp'?'Barrios':'Unidad'}</th><th>Votante mediano</th><th class="n">Edad</th><th class="n">% mujeres</th><th class="n">% estrato 1</th><th class="n">% superior</th><th class="n">% ocupados</th><th class="n">% hogar</th><th class="n">% nacidos fuera del país</th><th class="n">% llegó del exterior</th><th class="n">IPM</th><th class="n">Adultos</th></tr></thead><tbody>${rows}</tbody>`;
+ const s=$('ms').value;const bs=D.U.bar.filter(b=>(!z||b.zp==z)&&(!s||b.st==s)&&b.c&&b.c.pob>0).sort((a,b)=>a.zp-b.zp||a.st-b.st||a.n.localeCompare(b.n));
+ $('bt').innerHTML=`<thead><tr><th>Zona</th><th>Sector</th><th>Barrio</th><th class="n">Personas</th><th class="n">Manzanas</th><th class="n">Edad mediana</th><th class="n">Estrato prom.</th><th class="n">IPM</th><th class="n">% vuln. media-alta</th><th class="n">% superior</th><th class="n">% 60+</th><th class="n">% internet</th><th>Votante mediano</th></tr></thead><tbody>${bs.map(b=>`<tr><td>${esc(zpN(b.zp))}</td><td>${esc(UD.st[b.st]?.n)}</td><td>${esc(b.n)}</td><td class="n">${fmt(b.c.pob)}</td><td class="n">${b.nmz}</td><td class="n">${f1(b.c.edad_mediana)}</td><td class="n">${f1(b.c.estrato_prom,2)}</td><td class="n">${f1(b.c.ipm)}</td><td class="n">${pc(b.c.pct_vuln_alta)}</td><td class="n">${pc(b.c.pct_ed_superior)}</td><td class="n">${pc(b.c.pct_60m)}</td><td class="n">${pc(b.c.pct_internet)}</td><td>${b.mv?esc(mvSent(b.mv)):'–'}</td></tr>`).join('')}</tbody>`;
+ BEXP=bs;
+}
+let BEXP=[];
+function otros(){
+ const y=S.oy,ex=D.ex[y],C=D.cand[y].alc,ou=$('ou').value;
+ const cn=ex.grad.c.map(c=>C.find(x=>x.c===c).n);
+ const heat=(v,mx)=>`background:color-mix(in srgb,var(--acc) ${Math.max(0,Math.min(80,Math.round(80*v/mx)))}%,transparent)`;
+ const P=D.pu[y].filter(p=>!p.esp).sort((a,b)=>b.pot-a.pot),ct=D.city[y];let cum=0;const mxp=P[0].pot;
+ $('oimp').innerHTML=`<thead><tr><th>#</th><th>Puesto</th><th>Zona</th><th class="n">Habilitados</th><th class="n">% del censo</th><th class="n">% acumulado</th><th class="n">Votantes</th><th class="n">Participación</th><th class="n">Part. relativa (pp)</th><th>Ganador</th></tr></thead><tbody>${P.map((p,k)=>{cum+=p.pot;const w=winner(p,y);return `<tr><td>${k+1}</td><td style="text-align:left">${esc(p.n)}</td><td style="text-align:left">${esc(zpN(p.zp))}</td><td style="${heat(p.pot,mxp)}">${fmt(p.pot)}</td><td>${pc(100*p.pot/ct.pot)}</td><td>${pc(100*cum/ct.pot,0)}</td><td>${fmt(p.vot)}</td><td>${pc(p.pa)}</td><td style="${p.pa-ct.pa>0?heat(p.pa-ct.pa,15):''}">${f1(p.pa-ct.pa)}</td><td style="text-align:left">${esc(sn(w?.c.n||''))}</td></tr>`}).join('')}</tbody>`;
+ const mx=Math.max(...ex.grad.rows.flatMap(r=>r.slice(1,1+cn.length)));
+ $('og').innerHTML=`<thead><tr><th>Quintil de IPM</th>${cn.map(n=>`<th class="n">${esc(sn(n))}</th>`).join('')}<th class="n">Particip.</th><th class="n">Votantes</th><th class="n">Puestos</th></tr></thead><tbody>${ex.grad.rows.map(r=>`<tr><td>${esc(r[0])}</td>${r.slice(1,1+cn.length).map(v=>`<td style="${heat(v,mx)}">${f1(v)}</td>`).join('')}<td>${f1(r[1+cn.length])}</td><td>${fmt(r[2+cn.length])}</td><td>${r[3+cn.length]}</td></tr>`).join('')}</tbody>`;
+ $('oc').innerHTML='Correlación entre puestos del % de cada candidato con el IPM de su área: '+ex.grad.c.map((c,k)=>`${esc(sn(cn[k]))} <b>${f1(ex.ce[c],2)}</b>`).join(' · ')+`. Participación vs. IPM: <b>${f1(ex.cpe,2)}</b>.`;
+ const T=D.tip[y],tc=ex.grad.c,sh=(t,c)=>{const L=alcList(T[t],y),v=validOf(L);return 100*(L.find(x=>x.c.c===c)?.v||0)/v},tmx=Math.max(...[1,2,3].flatMap(t=>tc.map(c=>sh(t,c))));
+ $('ot').innerHTML=`<thead><tr><th>Tipología</th>${cn.map(n=>`<th class="n">${esc(sn(n))}</th>`).join('')}<th class="n">Particip.</th><th class="n">Inscritos</th></tr></thead><tbody>${[1,2,3].map(t=>`<tr><td><i style="display:inline-block;width:10px;height:10px;border-radius:2px;background:${TCOL[t]}"></i> ${TN[t]}</td>${tc.map(c=>`<td style="${heat(sh(t,c),tmx)}">${f1(sh(t,c))}</td>`).join('')}<td>${f1(T[t].pa)}</td><td>${fmt(T[t].pot)}</td></tr>`).join('')}</tbody>`;
+ const units=D.U[ou].slice();const ids=[...units.map(u=>u.id),...(ou==='zr'?[90]:[])];const nmu=i=>ou==='zr'&&i==90?'Puestos especiales (zona 90)':uName(ou,i)+(ou==='st'?' · '+zpN(UD.st[i]?.zp):'');
+ $('op').innerHTML=`<thead><tr><th>${ou==='zp'?'Zona':ou==='st'?'Sector':'Zona registral'}</th>${D.years.map(yy=>`<th class="n">${yy}</th>`).join('')}</tr></thead><tbody>${ids.filter(i=>D.years.some(yy=>D.ex[yy].part[ou][i])).map(i=>`<tr><td>${esc(nmu(i))}</td>${D.years.map(yy=>{const p=D.ex[yy].part[ou][i];return `<td style="${p?heat(Math.max(0,p[2]-45),30):''}">${p?f1(p[2]):'–'}</td>`}).join('')}</tr>`).join('')}<tr><td><b>Soledad</b></td>${D.years.map(yy=>`<td><b>${f1(D.city[yy].pa)}</b></td>`).join('')}</tr></tbody>`;
+ const I=ex.ins[ou];$('oi').innerHTML=`<thead><tr><th>${y}</th><th class="n">Inscritos</th><th class="n">Adultos censados</th><th class="n">Inscritos por adulto</th></tr></thead><tbody>${units.filter(u=>I[u.id]).map(u=>{const r=I[u.id];return `<tr><td>${esc(nmu(u.id))}</td><td>${fmt(r[0])}</td><td>${fmt(r[1])}</td><td style="${heat(Math.min(r[2],3),3)}">${f1(r[2],2)}</td></tr>`}).join('')}<tr><td><b>Soledad</b></td><td><b>${fmt(ct.pot)}</b></td><td><b>${fmt(D.citymv.n)}</b></td><td><b>${f1(ct.pot/D.citymv.n,2)}</b></td></tr></tbody>`;
+ $('of').innerHTML='<div class="bars">'+D.years.map(yy=>`<div class="r"><span>${yy} Alcaldía</span><div class="t"><i style="width:${100*D.ex[yy].nepa/10}%;background:var(--ink)"></i></div><span>${f1(D.ex[yy].nepa,2)}</span></div><div class="r"><span>${yy} Concejo</span><div class="t"><i style="width:${100*D.ex[yy].nepc/10}%;background:var(--acc)"></i></div><span>${f1(D.ex[yy].nepc,2)}</span></div>`).join('')+'</div><p class="mut" style="font-size:13px">Número efectivo de partidos (Laakso-Taagepera) sobre votos de candidatos y listas.</p>';
+ $('ob').innerHTML='<div class="bars">'+D.years.map(yy=>{const b=D.ex[yy].bl;return `<div class="r"><span>${yy}</span><div class="t" style="display:flex"><i style="width:${4*100*b.blanco/b.tot}%;background:#9a928d"></i><i style="width:${4*100*b.nulo/b.tot}%;background:var(--acc)"></i><i style="width:${4*100*b.nomarc/b.tot}%;background:var(--ink)"></i></div><span>${pc(100*(b.blanco+b.nulo+b.nomarc)/b.tot)}</span></div>`}).join('')+'</div><p class="mut" style="font-size:13px">Gris: blanco · rojo: nulo · negro: no marcado (escala ×4). Blanco: '+D.years.map(yy=>yy+' '+pc(100*D.ex[yy].bl.blanco/D.ex[yy].bl.tot)).join(' · ')+'.</p>';
+ const PA=D.cand[y].par;const ps=Object.values(PA).filter(p=>p.s>0).sort((a,b)=>b.s-a.s);const cd=D.cand[y];
+ $('os').innerHTML=`<p style="margin-top:0">${y}: ${ps.reduce((a,b)=>a+b.s,0)} curules por cifra repartidora${cd.op?' + curul de oposición ('+esc(sn(cd.op))+')':''}. Cifra repartidora ${fmt(cd.cifra)} votos; umbral ${fmt(cd.umbral)}.</p><div class="bars">`+ps.map(p=>`<div class="r"><span>${esc(p.n)}</span><div class="t"><i style="width:${100*p.s/7}%;background:var(--acc)"></i></div><span>${p.s}</span></div>`).join('')+'</div>';
+ $('oconc').innerHTML=`<thead><tr><th>Concejal electo ${y}</th><th>Partido</th><th class="n">Votos</th><th class="n">D</th><th>Concentración</th><th>Zona principal</th><th>Sector principal</th><th>Puesto principal</th><th class="n">% en 3 puestos</th></tr></thead><tbody>${ex.conc.map(r=>`<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td class="n">${fmt(r[2])}</td><td class="n">${f1(r[3],2)}</td><td>${esc(r[10])}</td><td>${esc(r[4])} (${pc(r[5])})</td><td>${esc(r[6])} (${pc(r[7])})</td><td>${esc(r[8])}</td><td class="n">${pc(r[9])}</td></tr>`).join('')}</tbody>`;
+ $('opers').innerHTML=`<thead><tr><th>Candidatura A</th><th>Candidatura B</th><th class="n">Correlación</th><th>Lectura</th></tr></thead><tbody>${D.pers.slice(0,16).map(r=>`<tr><td>${esc(r[1])} <small>(${r[0]}, ${esc(r[2])})</small></td><td>${esc(r[4])} <small>(${r[3]}, ${esc(r[5])})</small></td><td class="n"><b>${f1(r[6],2)}</b></td><td>${r[6]>0?'Mismo territorio':'Territorios opuestos'}</td></tr>`).join('')}</tbody>`;
+}
+addEventListener('claude:export',e=>{e.detail.setRows('#bt',BEXP.map(b=>({Zona:zpN(b.zp),Sector:UD.st[b.st]?.n,Barrio:b.n,Personas:b.c.pob,Manzanas:b.nmz,'Edad mediana':b.c.edad_mediana,'Estrato promedio':b.c.estrato_prom,IPM:b.c.ipm,'% vulnerabilidad media-alta':b.c.pct_vuln_alta,'% superior':b.c.pct_ed_superior,'% 60+':b.c.pct_60m,'% internet':b.c.pct_internet,'Votante mediano':b.mv?mvSent(b.mv):''})))});
+
+function start(){
+ for(const k of Object.keys(D.U))UD[k]=byId(D.U[k]);
+ for(const y of D.years)PUY[y]=Object.fromEntries(D.pu[y].map(p=>[p.id,p]));
+ $('lev').value=S.lev;$('pp').value=S.pp;$('mzs').value=S.mzs;
+ kpis();fillVars();syncFilters();
+ yrBtns('yrs','y',()=>{S.p=null;fillVars();update(false)});yrBtns('byrs','by',bisagras);yrBtns('oyrs','oy',otros);yrBtns('zyrs','zy',zonas);
+ $('lev').onchange=e=>{S.lev=e.target.value;update(false)};
+ $('var').onchange=e=>{S.v=e.target.value;update(false)};
+ $('pp').onchange=e=>{S.pp=e.target.value;drawPu()};
+ $('mzs').onchange=e=>{S.mzs=e.target.value;if(S.mzs!=='1')S.mz=null;drawMap();renderDet()};
+ const clr=()=>{S.p=null;S.mz=null;S.zr=''};
+ $('fz').onchange=e=>{clr();S.zp=e.target.value;S.st=S.sc=S.b='';syncFilters();update(true)};
+ $('fst').onchange=e=>{clr();S.st=e.target.value;S.sc=S.b='';if(S.st)S.zp=String(UD.st[S.st].zp);if(S.st&&['zp','zr','st'].includes(S.lev)){S.lev='sc';$('lev').value='sc'}syncFilters();update(true)};
+ $('fsc').onchange=e=>{clr();S.sc=e.target.value;S.b='';if(S.sc){const u=UD.sc[S.sc];S.st=String(u.st);S.zp=String(u.zp)}syncFilters();update(true)};
+ $('fb').onchange=e=>{clr();S.b=e.target.value;S.sc='';if(S.b){const b=UD.bar[S.b];S.zp=String(b.zp);S.st=String(b.st);if(S.lev!=='inf'){S.lev='bar';$('lev').value='bar'}}syncFilters();update(true)};
+ $('mz').onchange=mediano;$('ms').onchange=mediano;$('mu').onchange=mediano;$('ou').onchange=otros;
+ zonas();bisagras();mediano();otros();
+ if(window.L){map=L.map('map',{preferCanvas:true,zoomSnap:.5}).setView([10.91,-74.785],13);drawMap();fitScope()}
+ else $('map').innerHTML='<p style="padding:16px">No se pudo cargar la librería del mapa. Las tablas y el panel siguen disponibles.</p>';
+ renderDet();
+}
+const H=window.claude?.hot;
+function boot(sv){if(sv&&sv.S)Object.assign(S,sv.S,{p:null,mz:null});if(sv&&sv.DT)DT=sv.DT;start();H?.snapshot?.(()=>({S,DT}))}
+const go=()=>H?.ready?H.ready(boot):boot(H?.data??{});
+async function load(){
+ try{
+  const prog=n=>{$('det').innerHTML='<p>Cargando datos… '+(n/1e6).toFixed(1)+' MB</p>'};
+  GEO=await getJSON('geo.json',prog);D=await getJSON('data.json',prog);go();
+ }catch(e){$('det').innerHTML='<p>No se pudieron cargar los datos ('+esc(e.message)+').</p>'}
+}
+load();
+}
+</script>
+</body>
+</html>

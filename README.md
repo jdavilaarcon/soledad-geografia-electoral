@@ -4,6 +4,8 @@ Análisis de las elecciones territoriales de 2015, 2019 y 2023 en Barranquilla y
 
 **Ver la visualización interactiva:** abre `index.html` publicado con GitHub Pages.
 
+> **Nuevo: [Soledad territorial 2007–2023](territorial-2007-2023/).** Cinco elecciones de Alcaldía y Concejo por zona, sector y sección urbana del DANE, barrio, manzana y puesto, con censo 2018, IPM, votante mediano, bisagras y focalización. Explorador en `territorial-2007-2023/index.html`.
+
 ## Qué contiene
 
 | Ruta | Contenido |

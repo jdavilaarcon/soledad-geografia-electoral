@@ -1,0 +1,640 @@
+anio,nivel,id,unidad,ganador,segundo,votos_ganador,votos_segundo,aporte_neto,dif_pp,pct_de_la_ventaja,pct_de_los_validos,traslado_para_voltear_pp,decisivo,bisagra_individual,renido
+2007,zona,5,Sur,José Alberto Zapata Guerrero,Enrique Chapman Baca,13179,4740,8439,38.9,41.6,22.2,46.8,1,0,0
+2007,zona,4,Suroriente,José Alberto Zapata Guerrero,Enrique Chapman Baca,22140,17324,4816,10.8,23.8,45.5,22.8,1,0,0
+2007,zona,2,Noroccidente,José Alberto Zapata Guerrero,Enrique Chapman Baca,4515,1259,3256,43.9,16.1,7.6,136.5,1,0,0
+2007,zona,1,Norte,José Alberto Zapata Guerrero,Enrique Chapman Baca,8514,5292,3222,19.3,15.9,17.1,60.7,1,0,0
+2007,zona,3,Nororiente,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,1,0,0
+2007,zona_registral,10,Zona registral 10,José Alberto Zapata Guerrero,Enrique Chapman Baca,7348,2300,5048,44.5,24.9,11.6,89.3,1,0,0
+2007,zona_registral,5,Zona registral 5,José Alberto Zapata Guerrero,Enrique Chapman Baca,8514,5292,3222,19.3,15.9,17.1,60.7,1,0,0
+2007,zona_registral,1,Zona registral 1,José Alberto Zapata Guerrero,Enrique Chapman Baca,13319,10164,3155,11.9,15.6,27.2,38.1,1,0,0
+2007,zona_registral,7,Zona registral 7,José Alberto Zapata Guerrero,Enrique Chapman Baca,3380,946,2434,44.0,12.0,5.7,183.0,1,0,0
+2007,zona_registral,11,Zona registral 11,José Alberto Zapata Guerrero,Enrique Chapman Baca,5974,4286,1688,14.6,8.3,11.8,87.7,1,0,0
+2007,zona_registral,2,Zona registral 2,José Alberto Zapata Guerrero,Enrique Chapman Baca,4650,3008,1642,19.0,8.1,8.8,117.3,1,0,0
+2007,zona_registral,9,Zona registral 9,José Alberto Zapata Guerrero,Enrique Chapman Baca,2976,1363,1613,28.3,8.0,5.8,177.8,1,0,0
+2007,zona_registral,6,Zona registral 6,José Alberto Zapata Guerrero,Enrique Chapman Baca,1135,313,822,43.5,4.1,1.9,536.7,1,0,0
+2007,zona_registral,4,Zona registral 4,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,1,0,0
+2007,zona_registral,3,Zona registral 3,José Alberto Zapata Guerrero,Enrique Chapman Baca,1052,943,109,4.8,0.5,2.3,442.9,1,0,1
+2007,sector_urbano,4,Sector 04,José Alberto Zapata Guerrero,Enrique Chapman Baca,12920,8906,4014,16.2,19.8,25.4,40.8,1,0,0
+2007,sector_urbano,16,Sector 16,José Alberto Zapata Guerrero,Enrique Chapman Baca,5727,1715,4012,45.5,19.8,9.0,115.0,1,0,0
+2007,sector_urbano,13,Sector 13,José Alberto Zapata Guerrero,Enrique Chapman Baca,8514,5292,3222,19.3,15.9,17.1,60.7,1,0,0
+2007,sector_urbano,34,Sector 34,José Alberto Zapata Guerrero,Enrique Chapman Baca,3380,946,2434,44.0,12.0,5.7,183.0,1,0,0
+2007,sector_urbano,22,Sector 22,José Alberto Zapata Guerrero,Enrique Chapman Baca,2855,1077,1778,38.5,8.8,4.7,219.3,1,0,0
+2007,sector_urbano,38,Sector 38,José Alberto Zapata Guerrero,Enrique Chapman Baca,2976,1363,1613,28.3,8.0,5.8,177.8,1,0,0
+2007,sector_urbano,1,Sector 01,José Alberto Zapata Guerrero,Enrique Chapman Baca,1621,585,1036,40.8,5.1,2.6,399.4,1,0,0
+2007,sector_urbano,17,Sector 17,José Alberto Zapata Guerrero,Enrique Chapman Baca,1135,313,822,43.5,4.1,1.9,536.7,1,0,0
+2007,sector_urbano,3,Sector 03,José Alberto Zapata Guerrero,Enrique Chapman Baca,5049,4266,783,7.5,3.9,10.7,97.1,1,0,0
+2007,sector_urbano,8,Sector 08,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,1,0,0
+2007,sector_urbano,6,Sector 06,José Alberto Zapata Guerrero,Enrique Chapman Baca,1052,943,109,4.8,0.5,2.3,442.9,0,0,1
+2007,sector_urbano,2,Sector 02,José Alberto Zapata Guerrero,Enrique Chapman Baca,3119,3209,-90,-1.3,-0.4,7.1,146.1,0,0,1
+2007,seccion_urbana,1606,Sección 16-06,José Alberto Zapata Guerrero,Enrique Chapman Baca,5727,1715,4012,45.5,19.8,9.0,115.0,1,0,0
+2007,seccion_urbana,1303,Sección 13-03,José Alberto Zapata Guerrero,Enrique Chapman Baca,7488,4957,2531,16.8,12.5,15.4,67.4,1,0,0
+2007,seccion_urbana,3405,Sección 34-05,José Alberto Zapata Guerrero,Enrique Chapman Baca,3380,946,2434,44.0,12.0,5.7,183.0,1,0,0
+2007,seccion_urbana,408,Sección 04-08,José Alberto Zapata Guerrero,Enrique Chapman Baca,8270,5898,2372,14.7,11.7,16.5,62.7,1,0,0
+2007,seccion_urbana,2201,Sección 22-01,José Alberto Zapata Guerrero,Enrique Chapman Baca,2855,1077,1778,38.5,8.8,4.7,219.3,1,0,0
+2007,seccion_urbana,3806,Sección 38-06,José Alberto Zapata Guerrero,Enrique Chapman Baca,2976,1363,1613,28.3,8.0,5.8,177.8,1,0,0
+2007,seccion_urbana,401,Sección 04-01,José Alberto Zapata Guerrero,Enrique Chapman Baca,3769,2195,1574,23.1,7.8,7.0,148.6,1,0,0
+2007,seccion_urbana,306,Sección 03-06,José Alberto Zapata Guerrero,Enrique Chapman Baca,2403,883,1520,41.0,7.5,3.8,273.3,1,0,0
+2007,seccion_urbana,106,Sección 01-06,José Alberto Zapata Guerrero,Enrique Chapman Baca,1621,585,1036,40.8,5.1,2.6,399.4,1,0,0
+2007,seccion_urbana,1706,Sección 17-06,José Alberto Zapata Guerrero,Enrique Chapman Baca,1135,313,822,43.5,4.1,1.9,536.7,1,0,0
+2007,seccion_urbana,1316,Sección 13-16,José Alberto Zapata Guerrero,Enrique Chapman Baca,1026,335,691,41.5,3.4,1.7,609.0,1,0,0
+2007,seccion_urbana,802,Sección 08-02,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,0,0,0
+2007,seccion_urbana,203,Sección 02-03,José Alberto Zapata Guerrero,Enrique Chapman Baca,2741,2632,109,1.8,0.5,6.1,171.2,0,0,1
+2007,seccion_urbana,607,Sección 06-07,José Alberto Zapata Guerrero,Enrique Chapman Baca,1052,943,109,4.8,0.5,2.3,442.9,0,0,1
+2007,seccion_urbana,402,Sección 04-02,José Alberto Zapata Guerrero,Enrique Chapman Baca,881,813,68,3.7,0.3,1.9,557.7,0,0,1
+2007,seccion_urbana,204,Sección 02-04,José Alberto Zapata Guerrero,Enrique Chapman Baca,378,577,-199,-19.6,-1.0,1.0,997.4,0,0,0
+2007,seccion_urbana,303,Sección 03-03,José Alberto Zapata Guerrero,Enrique Chapman Baca,2646,3383,-737,-11.0,-3.6,6.9,150.7,0,0,0
+2007,barrio,43,Soledad Dos Mil,José Alberto Zapata Guerrero,Enrique Chapman Baca,5727,1715,4012,45.5,19.8,9.0,115.0,1,0,0
+2007,barrio,194,Urb. Elparque,José Alberto Zapata Guerrero,Enrique Chapman Baca,7488,4957,2531,16.8,12.5,15.4,67.4,1,0,0
+2007,barrio,141,Los Robles,José Alberto Zapata Guerrero,Enrique Chapman Baca,3380,946,2434,44.0,12.0,5.7,183.0,1,0,0
+2007,barrio,220,Cruz de Mayo,José Alberto Zapata Guerrero,Enrique Chapman Baca,8270,5898,2372,14.7,11.7,16.5,62.7,1,0,0
+2007,barrio,63,El Oasis,José Alberto Zapata Guerrero,Enrique Chapman Baca,2855,1077,1778,38.5,8.8,4.7,219.3,1,0,0
+2007,barrio,203,El Ferrocarril,José Alberto Zapata Guerrero,Enrique Chapman Baca,4650,3008,1642,19.0,8.1,8.8,117.3,1,0,0
+2007,barrio,106,Ciudadela Metropolitana,José Alberto Zapata Guerrero,Enrique Chapman Baca,2976,1363,1613,28.3,8.0,5.8,177.8,1,0,0
+2007,barrio,211,7 de Agosto,José Alberto Zapata Guerrero,Enrique Chapman Baca,2403,883,1520,41.0,7.5,3.8,273.3,1,0,0
+2007,barrio,47,Manuela Beltran,José Alberto Zapata Guerrero,Enrique Chapman Baca,1621,585,1036,40.8,5.1,2.6,399.4,1,0,0
+2007,barrio,150,Urb. Terranova,José Alberto Zapata Guerrero,Enrique Chapman Baca,1135,313,822,43.5,4.1,1.9,536.7,1,0,0
+2007,barrio,171,Las Gaviotas,José Alberto Zapata Guerrero,Enrique Chapman Baca,1026,335,691,41.5,3.4,1.7,609.0,1,0,0
+2007,barrio,176,El Triunfo,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,0,0,0
+2007,barrio,65,La Floresta I,José Alberto Zapata Guerrero,Enrique Chapman Baca,2741,2632,109,1.8,0.5,6.1,171.2,0,0,1
+2007,barrio,190,El Porvenir (114),José Alberto Zapata Guerrero,Enrique Chapman Baca,1052,943,109,4.8,0.5,2.3,442.9,0,0,1
+2007,barrio,57,Pumarejo,José Alberto Zapata Guerrero,Enrique Chapman Baca,378,577,-199,-19.6,-1.0,1.0,997.4,0,0,0
+2007,barrio,212,Barrio Centro,José Alberto Zapata Guerrero,Enrique Chapman Baca,2646,3383,-737,-11.0,-3.6,6.9,150.7,0,0,0
+2007,puesto,08758-02-03,Colegio Metropolitano,José Alberto Zapata Guerrero,Enrique Chapman Baca,5028,1480,3548,46.6,17.5,7.8,133.0,1,0,0
+2007,puesto,08758-05-02,Inst. Tec. Indust. y Comercia,José Alberto Zapata Guerrero,Enrique Chapman Baca,4079,1312,2767,41.5,13.7,6.8,151.8,1,0,0
+2007,puesto,08758-05-01,Colegio San Pancracio,José Alberto Zapata Guerrero,Enrique Chapman Baca,3380,946,2434,44.0,12.0,5.7,183.0,1,0,0
+2007,puesto,08758-03-05,Gran Abastos,José Alberto Zapata Guerrero,Enrique Chapman Baca,2855,1077,1778,38.5,8.8,4.7,219.3,1,0,0
+2007,puesto,08758-03-02,Colegio Jesus Maestro,José Alberto Zapata Guerrero,Enrique Chapman Baca,2976,1363,1613,28.3,8.0,5.8,177.8,1,0,0
+2007,puesto,08758-02-01,Ins.educ.basica no 8.,José Alberto Zapata Guerrero,Enrique Chapman Baca,3769,2195,1574,23.1,7.8,7.0,148.6,1,0,0
+2007,puesto,08758-04-02,Colegio Inem,José Alberto Zapata Guerrero,Enrique Chapman Baca,2713,1165,1548,31.7,7.6,5.0,207.5,1,0,0
+2007,puesto,08758-03-04,Inst. Educ. Villa Maria,José Alberto Zapata Guerrero,Enrique Chapman Baca,1427,217,1210,63.0,6.0,2.0,527.5,1,0,0
+2007,puesto,08758-03-03,Inst.educ.tec. Manuela Beltra,José Alberto Zapata Guerrero,Enrique Chapman Baca,1621,585,1036,40.8,5.1,2.6,399.4,1,0,0
+2007,puesto,08758-04-03,Ins. Educ. Basica 1,José Alberto Zapata Guerrero,Enrique Chapman Baca,2140,1263,877,20.5,4.3,4.4,237.2,1,0,0
+2007,puesto,08758-05-04,Col.olga Castellanos de Lebol,José Alberto Zapata Guerrero,Enrique Chapman Baca,1135,313,822,43.5,4.1,1.9,536.7,1,0,0
+2007,puesto,08758-05-03,Inst. Educ. Noroccidental Sol,José Alberto Zapata Guerrero,Enrique Chapman Baca,1026,335,691,41.5,3.4,1.7,609.0,1,0,0
+2007,puesto,08758-02-02,Ins. Educ. Sagrado Corazon,José Alberto Zapata Guerrero,Enrique Chapman Baca,2012,1397,615,15.8,3.0,4.0,260.9,1,0,0
+2007,puesto,08758-05-05,Colegio Villa Estadio,José Alberto Zapata Guerrero,Enrique Chapman Baca,699,235,464,38.8,2.3,1.2,848.0,0,0,0
+2007,puesto,08758-03-06,Inst. Educ. Basica no 32,José Alberto Zapata Guerrero,Enrique Chapman Baca,976,666,310,17.3,1.5,1.8,567.1,0,0,0
+2007,puesto,08758-01-04,Inst.educ.antonio Ramon Moren,José Alberto Zapata Guerrero,Enrique Chapman Baca,1052,943,109,4.8,0.5,2.3,442.9,0,0,1
+2007,puesto,08758-03-01,Colegio Jhon f. Kennedy,José Alberto Zapata Guerrero,Enrique Chapman Baca,2741,2632,109,1.8,0.5,6.1,171.2,0,0,1
+2007,puesto,08758-04-01,Ins. Educ. Basica 5,José Alberto Zapata Guerrero,Enrique Chapman Baca,2635,2529,106,1.8,0.5,6.0,172.5,0,0,1
+2007,puesto,08758-02-04,Inst. Educ. Policarpa Salavar,José Alberto Zapata Guerrero,Enrique Chapman Baca,881,813,68,3.7,0.3,1.9,557.7,0,0,1
+2007,puesto,08758-90-01,Bto Fem. Dolores Maria Ucros,José Alberto Zapata Guerrero,Enrique Chapman Baca,1530,1611,-81,-2.2,-0.4,3.7,277.9,0,0,1
+2007,puesto,08758-01-01,Colegio Eufemia Benedetti,José Alberto Zapata Guerrero,Enrique Chapman Baca,2783,2973,-190,-3.1,-0.9,6.4,163.0,0,0,1
+2007,puesto,08758-03-07,Inst.educ.alberto Pumarejo,José Alberto Zapata Guerrero,Enrique Chapman Baca,378,577,-199,-19.6,-1.0,1.0,997.4,0,0,0
+2007,puesto,08758-01-02,Institucion Educativa No. 18,José Alberto Zapata Guerrero,Enrique Chapman Baca,1408,1613,-205,-6.2,-1.0,3.4,308.9,0,0,0
+2007,puesto,08758-01-03,Inobasol,José Alberto Zapata Guerrero,Enrique Chapman Baca,2646,3383,-737,-11.0,-3.6,6.9,150.7,0,0,0
+2011,zona,4,Suroriente,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,32247,15078,17169,32.7,80.9,43.6,20.2,0,0,0
+2011,zona,5,Sur,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,12665,10800,1865,6.8,8.8,22.7,38.8,0,0,0
+2011,zona,3,Nororiente,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,0,0,0
+2011,zona,1,Norte,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,8355,8263,92,0.4,0.4,17.0,51.8,0,0,1
+2011,zona,2,Noroccidente,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,zona,6,Suroccidente,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2011,zona_registral,1,Zona registral 1,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,14730,7633,7097,28.8,33.4,20.5,43.0,1,0,0
+2011,zona_registral,3,Zona registral 3,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,11147,4924,6223,34.3,29.3,15.1,58.4,1,0,0
+2011,zona_registral,11,Zona registral 11,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,6370,2521,3849,40.0,18.1,8.0,110.3,1,0,0
+2011,zona_registral,9,Zona registral 9,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,5943,3834,2109,18.7,9.9,9.4,94.2,1,0,0
+2011,zona_registral,4,Zona registral 4,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,1,0,0
+2011,zona_registral,13,Zona registral 13,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2253,1789,464,9.3,2.2,4.1,212.8,1,0,0
+2011,zona_registral,5,Zona registral 5,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4791,4842,-51,-0.4,-0.2,9.8,90.0,0,0,1
+2011,zona_registral,7,Zona registral 7,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,zona_registral,10,Zona registral 10,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,6722,6966,-244,-1.5,-1.1,13.4,65.9,0,0,1
+2011,zona_registral,6,Zona registral 6,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1311,1632,-321,-8.6,-1.5,3.1,285.9,0,0,0
+2011,zona_registral,8,Zona registral 8,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2011,sector_urbano,6,Sector 06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,11147,4924,6223,34.3,29.3,15.1,58.4,1,0,0
+2011,sector_urbano,3,Sector 03,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,10324,4775,5549,34.0,26.1,13.6,65.0,1,0,0
+2011,sector_urbano,2,Sector 02,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,6370,2521,3849,40.0,18.1,8.0,110.3,1,0,0
+2011,sector_urbano,38,Sector 38,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2960,1220,1740,38.9,8.2,3.7,237.2,1,0,0
+2011,sector_urbano,8,Sector 08,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,1,0,0
+2011,sector_urbano,4,Sector 04,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4406,2858,1548,18.5,7.3,6.9,127.1,1,0,0
+2011,sector_urbano,23,Sector 23,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2253,1789,464,9.3,2.2,4.1,212.8,1,0,0
+2011,sector_urbano,1,Sector 01,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2110,1702,408,9.3,1.9,3.6,243.1,1,0,0
+2011,sector_urbano,29,Sector 29,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2983,2614,369,5.4,1.7,5.6,156.2,0,0,0
+2011,sector_urbano,13,Sector 13,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4791,4842,-51,-0.4,-0.2,9.8,90.0,0,0,1
+2011,sector_urbano,34,Sector 34,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,sector_urbano,21,Sector 21,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1311,1632,-321,-8.6,-1.5,3.1,285.9,0,0,0
+2011,sector_urbano,27,Sector 27,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2011,sector_urbano,16,Sector 16,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4612,5264,-652,-5.6,-3.1,9.7,90.4,0,0,0
+2011,seccion_urbana,604,Sección 06-04,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,9434,4225,5209,33.7,24.5,12.8,68.7,1,0,0
+2011,seccion_urbana,304,Sección 03-04,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4541,1685,2856,43.4,13.5,5.5,161.4,1,0,0
+2011,seccion_urbana,204,Sección 02-04,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4070,1673,2397,38.5,11.3,5.2,170.5,1,0,0
+2011,seccion_urbana,303,Sección 03-03,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3184,985,2199,50.2,10.4,3.6,242.0,1,0,0
+2011,seccion_urbana,3806,Sección 38-06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2960,1220,1740,38.9,8.2,3.7,237.2,1,0,0
+2011,seccion_urbana,802,Sección 08-02,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,1,0,0
+2011,seccion_urbana,408,Sección 04-08,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4406,2858,1548,18.5,7.3,6.9,127.1,1,0,0
+2011,seccion_urbana,206,Sección 02-06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2300,848,1452,42.8,6.8,2.8,312.7,1,0,0
+2011,seccion_urbana,607,Sección 06-07,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1713,699,1014,37.4,4.8,2.3,391.5,1,0,0
+2011,seccion_urbana,306,Sección 03-06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2599,2105,494,9.2,2.3,4.5,197.7,1,0,0
+2011,seccion_urbana,2303,Sección 23-03,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2253,1789,464,9.3,2.2,4.1,212.8,1,0,0
+2011,seccion_urbana,106,Sección 01-06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2110,1702,408,9.3,1.9,3.6,243.1,1,0,0
+2011,seccion_urbana,2907,Sección 29-07,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2983,2614,369,5.4,1.7,5.6,156.2,0,0,0
+2011,seccion_urbana,1303,Sección 13-03,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3854,3599,255,2.8,1.2,7.6,116.6,0,0,1
+2011,seccion_urbana,3405,Sección 34-05,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,seccion_urbana,1316,Sección 13-16,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,937,1243,-306,-11.4,-1.4,2.2,393.8,0,0,0
+2011,seccion_urbana,2108,Sección 21-08,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1311,1632,-321,-8.6,-1.5,3.1,285.9,0,0,0
+2011,seccion_urbana,2704,Sección 27-04,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2011,seccion_urbana,1606,Sección 16-06,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4612,5264,-652,-5.6,-3.1,9.7,90.4,0,0,0
+2011,barrio,190,El Porvenir (114),Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,11147,4924,6223,34.3,29.3,15.1,58.4,1,0,0
+2011,barrio,212,Barrio Centro,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,7725,2670,5055,46.1,23.8,9.1,96.8,1,0,0
+2011,barrio,61,San Antonio,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4070,1673,2397,38.5,11.3,5.2,170.5,1,0,0
+2011,barrio,106,Ciudadela Metropolitana,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2960,1220,1740,38.9,8.2,3.7,237.2,1,0,0
+2011,barrio,176,El Triunfo,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,1,0,0
+2011,barrio,220,Cruz de Mayo,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4406,2858,1548,18.5,7.3,6.9,127.1,1,0,0
+2011,barrio,56,Juan Dominguez Romero,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2300,848,1452,42.8,6.8,2.8,312.7,1,0,0
+2011,barrio,211,7 de Agosto,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2599,2105,494,9.2,2.3,4.5,197.7,1,0,0
+2011,barrio,80,Villa Estefany,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2253,1789,464,9.3,2.2,4.1,212.8,1,0,0
+2011,barrio,47,Manuela Beltran,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2110,1702,408,9.3,1.9,3.6,243.1,1,0,0
+2011,barrio,104,Los Cusules,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2983,2614,369,5.4,1.7,5.6,156.2,0,0,0
+2011,barrio,194,Urb. Elparque,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3854,3599,255,2.8,1.2,7.6,116.6,0,0,1
+2011,barrio,141,Los Robles,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,barrio,171,Las Gaviotas,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,937,1243,-306,-11.4,-1.4,2.2,393.8,0,0,0
+2011,barrio,158,Villa Zambrano,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1311,1632,-321,-8.6,-1.5,3.1,285.9,0,0,0
+2011,barrio,12,La Central,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2011,barrio,43,Soledad Dos Mil,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4612,5264,-652,-5.6,-3.1,9.7,90.4,0,0,0
+2011,puesto,08758-02-01,Ins.educ.basica no 8.,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,5550,2254,3296,37.5,15.5,7.3,120.7,1,0,0
+2011,puesto,08758-01-01,Colegio Eufemia Benedetti,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4541,1685,2856,43.4,13.5,5.5,161.4,1,0,0
+2011,puesto,08758-03-01,I.e. Ntra. Sra. de Las Miseri,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,4070,1673,2397,38.5,11.3,5.2,170.5,1,0,0
+2011,puesto,08758-01-03,Inobasol,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3184,985,2199,50.2,10.4,3.6,242.0,1,0,0
+2011,puesto,08758-02-03,Ins. Basica No. 5,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3884,1971,1913,28.7,9.0,5.5,159.3,1,0,0
+2011,puesto,08758-04-01,John f. Kennedy,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2960,1220,1740,38.9,8.2,3.7,237.2,1,0,0
+2011,puesto,08758-02-02,Ins. Educ. Sagrado Corazon,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3111,1487,1624,31.5,7.7,4.3,205.8,1,0,0
+2011,puesto,08758-01-02,Institucion Educativa No. 18,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2569,988,1581,41.5,7.5,3.2,278.6,1,0,0
+2011,puesto,08758-01-04,Colegio Josefa Donado,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2300,848,1452,42.8,6.8,2.8,312.7,1,0,0
+2011,puesto,08758-02-04,Inst.educ.antonio Ramon Moren,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1713,699,1014,37.4,4.8,2.3,391.5,1,0,0
+2011,puesto,08758-90-01,Bto Fem. Dolores Maria Ucros,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1799,804,995,33.3,4.7,2.5,355.4,1,0,0
+2011,puesto,08758-01-05,I.e. Basica No. 32,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1119,481,638,35.9,3.0,1.5,596.4,1,0,0
+2011,puesto,08758-04-02,Colegio Inem,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2607,2096,511,8.9,2.4,4.7,185.6,0,0,0
+2011,puesto,08758-04-03,Colegio Francisco Jose de Cal,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2253,1789,464,9.3,2.2,4.1,212.8,0,0,0
+2011,puesto,08758-03-03,Inst.educ.tec. Manuela Beltra,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2110,1702,408,9.3,1.9,3.6,243.1,0,0,0
+2011,puesto,08758-03-02,Liceo Mixto San Jose,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2983,2614,369,5.4,1.7,5.6,156.2,0,0,0
+2011,puesto,08758-05-02,Inst. Tec. Indust. y Comercia,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1837,1870,-33,-0.7,-0.2,3.8,233.8,0,0,1
+2011,puesto,08758-05-01,Colegio San Pancracio,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2177,2232,-55,-0.9,-0.3,4.8,182.7,0,0,1
+2011,puesto,08758-03-04,Inst. Educ. Villa Maria,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1480,1624,-144,-4.0,-0.7,3.0,295.7,0,0,1
+2011,puesto,08758-05-05,Colegio Villa Estadio,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1024,1239,-215,-7.7,-1.0,2.3,380.4,0,0,0
+2011,puesto,08758-05-04,Colegio Sagrada Sabiduria,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1247,1503,-256,-7.6,-1.2,2.8,313.5,0,0,0
+2011,puesto,08758-05-03,Inst. Educ. Noroccidental Sol,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,937,1243,-306,-11.4,-1.4,2.2,393.8,0,0,0
+2011,puesto,08758-05-06,Inst.monsalve Newlove,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,1311,1632,-321,-8.6,-1.5,3.1,285.9,0,0,0
+2011,puesto,08758-04-04,Colegio Metropolitano,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,3588,4025,-437,-4.9,-2.1,7.4,118.6,0,0,1
+2011,puesto,08758-03-05,Jose Castillo Bolivar,Franco Asís Castellanos Niebles,Cristian Manuel Sanjuan Bonilla,2432,2902,-470,-7.6,-2.2,5.1,172.5,0,0,0
+2015,zona,5,Sur,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,19612,12297,7315,18.5,49.6,27.3,18.6,1,0,0
+2015,zona,1,Norte,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,10394,5361,5033,25.6,34.1,13.6,37.5,1,0,0
+2015,zona,3,Nororiente,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,14114,11416,2698,8.7,18.3,21.4,23.8,1,0,0
+2015,zona,2,Noroccidente,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3726,2063,1663,22.5,11.3,5.1,99.6,0,0,0
+2015,zona,6,Suroccidente,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,0,0,0
+2015,zona,4,Suroriente,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,14403,17555,-3152,-8.6,-21.4,25.4,20.1,0,0,0
+2015,zona_registral,5,Zona registral 5,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,8732,4878,3854,22.6,26.1,11.7,43.3,1,0,0
+2015,zona_registral,10,Zona registral 10,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,8754,5031,3723,22.2,25.2,11.6,43.9,1,0,0
+2015,zona_registral,9,Zona registral 9,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,9393,5847,3546,18.8,24.0,13.0,39.2,1,0,0
+2015,zona_registral,7,Zona registral 7,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3726,2063,1663,22.5,11.3,5.1,99.6,1,0,0
+2015,zona_registral,13,Zona registral 13,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2967,1652,1315,22.9,8.9,4.0,128.1,1,0,0
+2015,zona_registral,6,Zona registral 6,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2717,1570,1147,21.2,7.8,3.7,136.4,1,0,0
+2015,zona_registral,8,Zona registral 8,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,0,0,0
+2015,zona_registral,4,Zona registral 4,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4978,4460,518,4.5,3.5,7.9,64.6,0,0,1
+2015,zona_registral,12,Zona registral 12,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2359,1915,444,8.0,3.0,3.8,132.5,0,0,0
+2015,zona_registral,3,Zona registral 3,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,7165,6798,367,2.2,2.5,11.4,44.7,0,0,1
+2015,zona_registral,1,Zona registral 1,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3843,5079,-1236,-12.2,-8.4,7.0,72.6,0,0,0
+2015,zona_registral,11,Zona registral 11,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,7615,9399,-1784,-9.1,-12.1,13.5,37.8,0,0,0
+2015,sector_urbano,29,Sector 29,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,9081,6243,2838,14.8,19.2,13.2,38.5,1,0,0
+2015,sector_urbano,13,Sector 13,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3816,1643,2173,31.7,14.7,4.7,107.4,1,0,0
+2015,sector_urbano,38,Sector 38,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4400,2335,2065,24.7,14.0,5.8,88.3,1,0,0
+2015,sector_urbano,9,Sector 09,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,6073,4248,1825,14.2,12.4,8.9,57.3,1,0,0
+2015,sector_urbano,18,Sector 18,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2717,1570,1147,21.2,7.8,3.7,136.4,1,0,0
+2015,sector_urbano,39,Sector 39,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2056,1044,1012,26.3,6.9,2.6,191.8,1,0,0
+2015,sector_urbano,27,Sector 27,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,1,0,0
+2015,sector_urbano,23,Sector 23,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1630,784,846,28.8,5.7,2.0,251.4,1,0,0
+2015,sector_urbano,16,Sector 16,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2443,1640,803,15.4,5.4,3.6,141.3,1,0,0
+2015,sector_urbano,33,Sector 33,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1394,718,676,24.2,4.6,1.9,263.5,1,0,0
+2015,sector_urbano,1,Sector 01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1951,1294,657,16.8,4.5,2.7,189.0,1,0,0
+2015,sector_urbano,34,Sector 34,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1535,898,637,20.7,4.3,2.1,239.4,0,0,0
+2015,sector_urbano,5,Sector 05,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4220,3721,499,5.3,3.4,6.5,78.5,0,0,0
+2015,sector_urbano,35,Sector 35,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1018,609,409,21.7,2.8,1.3,390.7,0,0,0
+2015,sector_urbano,25,Sector 25,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,894,496,398,24.1,2.7,1.1,446.6,0,0,0
+2015,sector_urbano,31,Sector 31,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,797,447,350,23.0,2.4,1.0,484.1,0,0,0
+2015,sector_urbano,8,Sector 08,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3638,3337,301,3.6,2.0,5.7,88.5,0,0,1
+2015,sector_urbano,10,Sector 10,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,183,110,73,19.5,0.5,0.3,1966.1,0,0,0
+2015,sector_urbano,6,Sector 06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2945,3077,-132,-1.9,-0.9,4.9,103.9,0,0,1
+2015,sector_urbano,2,Sector 02,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,6001,7472,-1471,-9.6,-10.0,10.6,47.9,0,0,0
+2015,sector_urbano,3,Sector 03,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,5457,7006,-1549,-10.8,-10.5,9.8,51.6,0,0,0
+2015,seccion_urbana,905,Sección 09-05,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4916,3235,1681,16.5,11.4,7.0,72.6,1,0,0
+2015,seccion_urbana,2909,Sección 29-09,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4867,3415,1452,14.3,9.8,7.0,72.5,1,0,0
+2015,seccion_urbana,1303,Sección 13-03,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2348,920,1428,35.2,9.7,2.8,181.6,1,0,0
+2015,seccion_urbana,3802,Sección 38-02,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2623,1312,1311,27.4,8.9,3.3,154.4,1,0,0
+2015,seccion_urbana,1802,Sección 18-02,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2717,1570,1147,21.2,7.8,3.7,136.4,1,0,0
+2015,seccion_urbana,3902,Sección 39-02,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2056,1044,1012,26.3,6.9,2.6,191.8,1,0,0
+2015,seccion_urbana,2704,Sección 27-04,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,1,0,0
+2015,seccion_urbana,2907,Sección 29-07,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1855,913,942,27.5,6.4,2.4,215.0,1,0,0
+2015,seccion_urbana,2307,Sección 23-07,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1630,784,846,28.8,5.7,2.0,251.4,1,0,0
+2015,seccion_urbana,3806,Sección 38-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1777,1023,754,21.1,5.1,2.5,206.4,1,0,0
+2015,seccion_urbana,1316,Sección 13-16,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1468,723,745,26.6,5.1,1.9,262.9,1,0,0
+2015,seccion_urbana,3305,Sección 33-05,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1394,718,676,24.2,4.6,1.9,263.5,1,0,0
+2015,seccion_urbana,106,Sección 01-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1951,1294,657,16.8,4.5,2.7,189.0,1,0,0
+2015,seccion_urbana,3405,Sección 34-05,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1535,898,637,20.7,4.3,2.1,239.4,1,0,0
+2015,seccion_urbana,505,Sección 05-05,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4220,3721,499,5.3,3.4,6.5,78.5,1,0,0
+2015,seccion_urbana,1601,Sección 16-01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1337,868,469,16.6,3.2,1.9,261.4,0,0,0
+2015,seccion_urbana,2908,Sección 29-08,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2359,1915,444,8.0,3.0,3.8,132.5,0,0,0
+2015,seccion_urbana,3501,Sección 35-01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1018,609,409,21.7,2.8,1.3,390.7,0,0,0
+2015,seccion_urbana,2511,Sección 25-11,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,894,496,398,24.1,2.7,1.1,446.6,0,0,0
+2015,seccion_urbana,3106,Sección 31-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,797,447,350,23.0,2.4,1.0,484.1,0,0,0
+2015,seccion_urbana,1606,Sección 16-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1106,772,334,13.9,2.3,1.7,307.6,0,0,0
+2015,seccion_urbana,802,Sección 08-02,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3638,3337,301,3.6,2.0,5.7,88.5,0,0,1
+2015,seccion_urbana,901,Sección 09-01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1157,1013,144,5.3,1.0,1.9,272.9,0,0,0
+2015,seccion_urbana,1003,Sección 10-03,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,183,110,73,19.5,0.5,0.3,1966.1,0,0,0
+2015,seccion_urbana,607,Sección 06-07,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1723,1682,41,1.0,0.3,2.7,185.5,0,0,1
+2015,seccion_urbana,203,Sección 02-03,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2206,2309,-103,-2.0,-0.7,3.6,141.7,0,0,1
+2015,seccion_urbana,601,Sección 06-01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1222,1395,-173,-5.5,-1.2,2.2,236.2,0,0,0
+2015,seccion_urbana,301,Sección 03-01,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1614,1927,-313,-7.6,-2.1,2.8,178.4,0,0,0
+2015,seccion_urbana,306,Sección 03-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1243,1727,-484,-14.6,-3.3,2.3,221.9,0,0,0
+2015,seccion_urbana,206,Sección 02-06,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1393,2051,-658,-16.9,-4.5,2.7,189.6,0,0,0
+2015,seccion_urbana,204,Sección 02-04,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2402,3112,-710,-11.3,-4.8,4.3,117.0,0,0,0
+2015,seccion_urbana,303,Sección 03-03,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2600,3352,-752,-11.0,-5.1,4.7,108.0,0,0,0
+2015,barrio,193,El Tucan,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4916,3235,1681,16.5,11.4,7.0,72.6,1,0,0
+2015,barrio,43,Soledad Dos Mil,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3729,2084,1645,22.9,11.2,4.9,102.8,1,0,0
+2015,barrio,113,Bello Horizonte,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4867,3415,1452,14.3,9.8,7.0,72.5,1,0,0
+2015,barrio,194,Urb. Elparque,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2348,920,1428,35.2,9.7,2.8,181.6,1,0,0
+2015,barrio,162,Urb. las Moras,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2717,1570,1147,21.2,7.8,3.7,136.4,1,0,0
+2015,barrio,42,Ciudad Bolivar,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2056,1044,1012,26.3,6.9,2.6,191.8,1,0,0
+2015,barrio,12,La Central,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,1,0,0
+2015,barrio,104,Los Cusules,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1855,913,942,27.5,6.4,2.4,215.0,1,0,0
+2015,barrio,83,Las Colonias Ii,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1630,784,846,28.8,5.7,2.0,251.4,1,0,0
+2015,barrio,106,Ciudadela Metropolitana,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1777,1023,754,21.1,5.1,2.5,206.4,1,0,0
+2015,barrio,171,Las Gaviotas,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1468,723,745,26.6,5.1,1.9,262.9,1,0,0
+2015,barrio,145,Los Cedros,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1394,718,676,24.2,4.6,1.9,263.5,1,0,0
+2015,barrio,47,Manuela Beltran,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1951,1294,657,16.8,4.5,2.7,189.0,1,0,0
+2015,barrio,141,Los Robles,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1535,898,637,20.7,4.3,2.1,239.4,1,0,0
+2015,barrio,202,El Hipodromo,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4220,3721,499,5.3,3.4,6.5,78.5,1,0,0
+2015,barrio,76,Tajamar Ii,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1337,868,469,16.6,3.2,1.9,261.4,0,0,0
+2015,barrio,16,Las Cometas,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2359,1915,444,8.0,3.0,3.8,132.5,0,0,0
+2015,barrio,28,El Esfuerzo,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1018,609,409,21.7,2.8,1.3,390.7,0,0,0
+2015,barrio,100,La Inmaculada,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,894,496,398,24.1,2.7,1.1,446.6,0,0,0
+2015,barrio,138,Los Almendros Ii,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,797,447,350,23.0,2.4,1.0,484.1,0,0,0
+2015,barrio,176,El Triunfo,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3638,3337,301,3.6,2.0,5.7,88.5,0,0,1
+2015,barrio,179,Sitio Hermoso,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1157,1013,144,5.3,1.0,1.9,272.9,0,0,0
+2015,barrio,183,Vista Hermosa,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,183,110,73,19.5,0.5,0.3,1966.1,0,0,0
+2015,barrio,190,El Porvenir (114),José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1723,1682,41,1.0,0.3,2.7,185.5,0,0,1
+2015,barrio,65,La Floresta I,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2206,2309,-103,-2.0,-0.7,3.6,141.7,0,0,1
+2015,barrio,217,El Cabrera,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1222,1395,-173,-5.5,-1.2,2.2,236.2,0,0,0
+2015,barrio,209,El Carnero,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1614,1927,-313,-7.6,-2.1,2.8,178.4,0,0,0
+2015,barrio,211,7 de Agosto,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1243,1727,-484,-14.6,-3.3,2.3,221.9,0,0,0
+2015,barrio,56,Juan Dominguez Romero,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1393,2051,-658,-16.9,-4.5,2.7,189.6,0,0,0
+2015,barrio,61,San Antonio,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2402,3112,-710,-11.3,-4.8,4.3,117.0,0,0,0
+2015,barrio,212,Barrio Centro,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2600,3352,-752,-11.0,-5.1,4.7,108.0,0,0,0
+2015,puesto,08758-05-01,Colegio Sagrada Sabiduria,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2348,920,1428,35.2,9.7,2.8,181.6,1,0,0
+2015,puesto,08758-09-05,Col.metropolit.de Soledad 200,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2623,1312,1311,27.4,8.9,3.3,154.4,1,0,0
+2015,puesto,08758-06-03,Instituto Monsalve Newlove,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2628,1389,1239,23.8,8.4,3.6,141.4,1,0,0
+2015,puesto,08758-06-02,I.e.tec.i.ycomercial Sedes 1y,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2717,1570,1147,21.2,7.8,3.7,136.4,1,0,0
+2015,puesto,08758-05-02,I.e.inem Miguel Antonio Caro,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2702,1680,1022,18.5,6.9,3.8,133.5,1,0,0
+2015,puesto,08758-07-04,I.e.villa Estadio,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2056,1044,1012,26.3,6.9,2.6,191.8,1,0,0
+2015,puesto,08758-08-02,I.e.tec.jose Castillo Bolivar,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,3548,2554,994,12.8,6.7,5.4,94.7,1,0,0
+2015,puesto,08758-09-02,Liceo Mixto San Jose,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1855,913,942,27.5,6.4,2.4,215.0,1,0,0
+2015,puesto,08758-06-04,I.e.continental Del Caribe,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1630,784,846,28.8,5.7,2.0,251.4,1,0,0
+2015,puesto,08758-09-04,I.e.jesus Maestro F.m.s.d,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1777,1023,754,21.1,5.1,2.5,206.4,1,0,0
+2015,puesto,08758-06-01,I.e.noroccidental de Soledad,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1468,723,745,26.6,5.1,1.9,262.9,1,0,0
+2015,puesto,08758-07-03,I.e.maria Montessori,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1394,718,676,24.2,4.6,1.9,263.5,1,0,0
+2015,puesto,08758-05-03,I.e.francisco Jose de Caldas,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2214,1555,659,14.2,4.5,3.2,158.9,1,0,0
+2015,puesto,08758-10-03,I.e.tecnica Manuela Beltran,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1951,1294,657,16.8,4.5,2.7,189.0,1,0,0
+2015,puesto,08758-07-02,C.arquidiocesano San Pancraci,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1535,898,637,20.7,4.3,2.1,239.4,1,0,0
+2015,puesto,08758-09-03,Instituto Tecnico Edgar Morin,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1189,689,500,22.3,3.4,1.5,329.2,1,0,0
+2015,puesto,08758-04-03,I.e.tec.microempres.de Soleda,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,4220,3721,499,5.3,3.4,6.5,78.5,1,0,0
+2015,puesto,08758-10-01,I.e.tajamar,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1337,868,469,16.6,3.2,1.9,261.4,0,0,0
+2015,puesto,08758-08-03,I.e.bicentenario de Soledad,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2359,1915,444,8.0,3.0,3.8,132.5,0,0,0
+2015,puesto,08758-10-04,I.e.nuestra Señora Del Carmen,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1018,609,409,21.7,2.8,1.3,390.7,0,0,0
+2015,puesto,08758-09-01,Colegio Liceo Nacional,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,894,496,398,24.1,2.7,1.1,446.6,0,0,0
+2015,puesto,08758-07-01,Liceo San Gabriel,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,797,447,350,23.0,2.4,1.0,484.1,0,0,0
+2015,puesto,08758-10-02,Nuevo Colegio Maria Montessor,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1106,772,334,13.9,2.3,1.7,307.6,0,0,0
+2015,puesto,08758-03-01,I.e.sagrado Corazon S.margari,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2111,1867,244,5.1,1.7,3.3,154.9,0,0,0
+2015,puesto,08758-90-01,I.e.luis R.caparroso,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1314,1119,195,6.7,1.3,2.0,253.9,0,0,0
+2015,puesto,08758-04-02,I.e.fco.jose Caldas - Costa h,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1157,1013,144,5.3,1.0,1.9,272.9,0,0,0
+2015,puesto,08758-08-01,C.e.don Bosco iv,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,260,164,96,17.7,0.7,0.4,1360.3,0,0,0
+2015,puesto,08758-04-01,I.e.vista Hermosa,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,183,110,73,19.5,0.5,0.3,1966.1,0,0,0
+2015,puesto,08758-03-02,I.e.sagrado Corazon,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1527,1470,57,1.6,0.4,2.5,206.2,0,0,1
+2015,puesto,08758-03-03,I.e.antonio Ramon Moreno,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1723,1682,41,1.0,0.3,2.7,185.5,0,0,1
+2015,puesto,08758-02-03,I.e.jhon f. Kennedy,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2206,2309,-103,-2.0,-0.7,3.6,141.7,0,0,1
+2015,puesto,08758-03-04,I.e.tec.maria Auxiliadora,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1222,1395,-173,-5.5,-1.2,2.2,236.2,0,0,0
+2015,puesto,08758-01-01,Ins.tec.gimnasio Pablo vi,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1050,1337,-287,-10.5,-1.9,1.9,270.9,0,0,0
+2015,puesto,08758-02-01,I.e.dolores Maria Ucros,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1614,1927,-313,-7.6,-2.1,2.8,178.4,0,0,0
+2015,puesto,08758-01-04,I.e. Inobasol,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,834,1166,-332,-14.6,-2.3,1.6,325.2,0,0,0
+2015,puesto,08758-01-03,I.e. Dolores Ma.ucros - Sede,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1243,1727,-484,-14.6,-3.3,2.3,221.9,0,0,0
+2015,puesto,08758-01-02,I.e.inobasol - Sede 2,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1506,2022,-516,-12.8,-3.5,2.8,183.5,0,0,0
+2015,puesto,08758-01-05,I.e.josefa Donado,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,1393,2051,-658,-16.9,-4.5,2.7,189.6,0,0,0
+2015,puesto,08758-02-02,I.e.ntra.sra Las Misericordia,José Joao Herrera Iranzo,Rodolfo Ucrós Rosales,2402,3112,-710,-11.3,-4.8,4.3,117.0,0,0,0
+2019,zona,4,Suroriente,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,22322,8476,13846,31.0,158.1,25.4,9.8,1,1,0
+2019,zona,3,Nororiente,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,10265,8385,1880,5.6,21.5,19.0,13.1,0,0,0
+2019,zona,6,Suroccidente,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3421,2723,698,6.7,8.0,6.0,41.8,0,0,0
+2019,zona,2,Noroccidente,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3870,4174,-304,-2.0,-3.5,8.6,28.8,0,0,1
+2019,zona,1,Norte,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,5089,8078,-2989,-12.5,-34.1,13.6,18.3,0,0,0
+2019,zona,5,Sur,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,11366,16169,-4803,-10.6,-54.9,25.8,9.6,0,0,0
+2019,zona_registral,11,Zona registral 11,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,11229,4540,6689,28.9,76.4,13.1,18.9,1,0,0
+2019,zona_registral,1,Zona registral 1,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,7480,2059,5421,40.3,61.9,7.7,32.5,1,0,0
+2019,zona_registral,3,Zona registral 3,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,6957,4162,2795,15.9,31.9,10.0,25.0,0,0,0
+2019,zona_registral,4,Zona registral 4,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,4403,3526,877,6.1,10.0,8.2,30.4,0,0,0
+2019,zona_registral,8,Zona registral 8,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3421,2723,698,6.7,8.0,6.0,41.8,0,0,0
+2019,zona_registral,12,Zona registral 12,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2553,2407,146,1.9,1.7,4.4,57.1,0,0,1
+2019,zona_registral,7,Zona registral 7,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3870,4174,-304,-2.0,-3.5,8.6,28.8,0,0,1
+2019,zona_registral,6,Zona registral 6,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1439,1863,-424,-7.2,-4.8,3.4,73.9,0,0,0
+2019,zona_registral,13,Zona registral 13,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1792,2944,-1152,-14.5,-13.2,4.5,55.0,0,0,0
+2019,zona_registral,5,Zona registral 5,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3999,5158,-1159,-6.4,-13.2,10.2,24.4,0,0,0
+2019,zona_registral,10,Zona registral 10,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,4311,6550,-2239,-13.1,-25.6,9.7,25.6,0,0,0
+2019,zona_registral,9,Zona registral 9,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,4879,7899,-3020,-13.5,-34.5,12.7,19.6,0,0,0
+2019,sector_urbano,3,Sector 03,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,8327,2809,5518,34.2,63.0,9.2,27.1,1,0,0
+2019,sector_urbano,2,Sector 02,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,8422,3281,5141,30.2,58.7,9.7,25.7,1,0,0
+2019,sector_urbano,6,Sector 06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3613,1877,1736,21.6,19.8,4.6,54.4,0,0,0
+2019,sector_urbano,4,Sector 04,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1960,509,1451,41.9,16.6,2.0,126.5,0,0,0
+2019,sector_urbano,5,Sector 05,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3344,2285,1059,11.1,12.1,5.4,46.1,0,0,0
+2019,sector_urbano,8,Sector 08,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3171,2430,741,7.4,8.5,5.7,43.8,0,0,0
+2019,sector_urbano,27,Sector 27,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2944,2422,522,5.8,6.0,5.1,48.5,0,0,0
+2019,sector_urbano,1,Sector 01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1496,1379,117,2.4,1.3,2.8,88.7,0,0,1
+2019,sector_urbano,36,Sector 36,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1856,1788,68,1.0,0.8,3.7,66.6,0,0,1
+2019,sector_urbano,9,Sector 09,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3483,3416,67,0.5,0.8,7.4,33.6,0,0,1
+2019,sector_urbano,33,Sector 33,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,967,927,40,1.1,0.5,2.0,122.8,0,0,1
+2019,sector_urbano,10,Sector 10,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,267,254,13,1.3,0.1,0.6,442.2,0,0,1
+2019,sector_urbano,31,Sector 31,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,536,523,13,0.6,0.1,1.2,215.1,0,0,1
+2019,sector_urbano,35,Sector 35,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,680,777,-97,-4.9,-1.1,1.1,219.4,0,0,1
+2019,sector_urbano,34,Sector 34,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,988,1237,-249,-5.6,-2.8,2.5,98.3,0,0,0
+2019,sector_urbano,25,Sector 25,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,377,687,-310,-18.0,-3.5,1.0,254.5,0,0,0
+2019,sector_urbano,18,Sector 18,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1439,1863,-424,-7.2,-4.8,3.4,73.9,0,0,0
+2019,sector_urbano,16,Sector 16,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2033,2621,-588,-7.1,-6.7,4.7,53.1,0,0,0
+2019,sector_urbano,23,Sector 23,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,759,1436,-677,-20.3,-7.7,1.9,131.6,0,0,0
+2019,sector_urbano,13,Sector 13,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1481,2584,-1103,-13.2,-12.6,4.8,52.3,0,0,0
+2019,sector_urbano,29,Sector 29,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,5847,7488,-1641,-7.3,-18.7,12.8,19.5,0,0,0
+2019,sector_urbano,38,Sector 38,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2343,5412,-3069,-24.7,-35.1,7.0,35.3,0,0,0
+2019,seccion_urbana,303,Sección 03-03,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3697,1026,2671,39.4,30.5,3.9,64.5,1,0,0
+2019,seccion_urbana,204,Sección 02-04,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3420,1519,1901,25.9,21.7,4.2,59.7,1,0,0
+2019,seccion_urbana,206,Sección 02-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2425,531,1894,46.6,21.6,2.3,107.7,1,0,0
+2019,seccion_urbana,301,Sección 03-01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2807,1259,1548,25.3,17.7,3.5,71.5,1,0,0
+2019,seccion_urbana,408,Sección 04-08,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1960,509,1451,41.9,16.6,2.0,126.5,1,0,0
+2019,seccion_urbana,203,Sección 02-03,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2577,1231,1346,24.0,15.4,3.2,78.1,0,0,0
+2019,seccion_urbana,306,Sección 03-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1823,524,1299,40.4,14.8,1.8,136.1,0,0,0
+2019,seccion_urbana,505,Sección 05-05,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3344,2285,1059,11.1,12.1,5.4,46.1,0,0,0
+2019,seccion_urbana,607,Sección 06-07,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1944,1018,926,22.5,10.6,2.3,106.6,0,0,0
+2019,seccion_urbana,601,Sección 06-01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1669,859,810,20.6,9.3,2.2,111.3,0,0,0
+2019,seccion_urbana,802,Sección 08-02,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3171,2430,741,7.4,8.5,5.7,43.8,0,0,0
+2019,seccion_urbana,2704,Sección 27-04,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2944,2422,522,5.8,6.0,5.1,48.5,0,0,0
+2019,seccion_urbana,3613,Sección 36-13,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,477,301,176,12.2,2.0,0.8,303.2,0,0,0
+2019,seccion_urbana,2908,Sección 29-08,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2553,2407,146,1.9,1.7,4.4,57.1,0,0,1
+2019,seccion_urbana,901,Sección 09-01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,965,842,123,3.6,1.4,1.9,128.2,0,0,1
+2019,seccion_urbana,106,Sección 01-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1496,1379,117,2.4,1.3,2.8,88.7,0,0,1
+2019,seccion_urbana,3305,Sección 33-05,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,967,927,40,1.1,0.5,2.0,122.8,0,0,1
+2019,seccion_urbana,1003,Sección 10-03,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,267,254,13,1.3,0.1,0.6,442.2,0,0,1
+2019,seccion_urbana,3106,Sección 31-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,536,523,13,0.6,0.1,1.2,215.1,0,0,1
+2019,seccion_urbana,905,Sección 09-05,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2518,2574,-56,-0.6,-0.6,5.5,45.6,0,0,1
+2019,seccion_urbana,3501,Sección 35-01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,680,777,-97,-4.9,-1.1,1.1,219.4,0,0,1
+2019,seccion_urbana,3609,Sección 36-09,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1379,1487,-108,-2.1,-1.2,2.9,85.4,0,0,1
+2019,seccion_urbana,1606,Sección 16-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1000,1113,-113,-3.1,-1.3,2.1,121.0,0,0,1
+2019,seccion_urbana,1316,Sección 13-16,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,770,893,-123,-3.5,-1.4,2.0,124.7,0,0,1
+2019,seccion_urbana,3405,Sección 34-05,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,988,1237,-249,-5.6,-2.8,2.5,98.3,0,0,0
+2019,seccion_urbana,2511,Sección 25-11,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,377,687,-310,-18.0,-3.5,1.0,254.5,0,0,0
+2019,seccion_urbana,1802,Sección 18-02,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1439,1863,-424,-7.2,-4.8,3.4,73.9,0,0,0
+2019,seccion_urbana,1601,Sección 16-01,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1033,1508,-475,-10.3,-5.4,2.6,94.6,0,0,0
+2019,seccion_urbana,2307,Sección 23-07,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,759,1436,-677,-20.3,-7.7,1.9,131.6,0,0,0
+2019,seccion_urbana,2909,Sección 29-09,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2209,3046,-837,-8.9,-9.6,5.3,46.7,0,0,0
+2019,seccion_urbana,3806,Sección 38-06,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1208,2131,-923,-15.9,-10.5,3.3,75.2,0,0,0
+2019,seccion_urbana,2907,Sección 29-07,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1085,2035,-950,-17.4,-10.8,3.1,80.2,0,0,0
+2019,seccion_urbana,1303,Sección 13-03,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,711,1691,-980,-20.2,-11.2,2.8,90.1,0,0,0
+2019,seccion_urbana,3802,Sección 38-02,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1135,3281,-2146,-32.6,-24.5,3.7,66.5,0,0,0
+2019,barrio,212,Barrio Centro,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3697,1026,2671,39.4,30.5,3.9,64.5,1,0,0
+2019,barrio,61,San Antonio,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3420,1519,1901,25.9,21.7,4.2,59.7,1,0,0
+2019,barrio,56,Juan Dominguez Romero,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2425,531,1894,46.6,21.6,2.3,107.7,1,0,0
+2019,barrio,209,El Carnero,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2807,1259,1548,25.3,17.7,3.5,71.5,1,0,0
+2019,barrio,220,Cruz de Mayo,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1960,509,1451,41.9,16.6,2.0,126.5,1,0,0
+2019,barrio,65,La Floresta I,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2577,1231,1346,24.0,15.4,3.2,78.1,0,0,0
+2019,barrio,211,7 de Agosto,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1823,524,1299,40.4,14.8,1.8,136.1,0,0,0
+2019,barrio,202,El Hipodromo,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3344,2285,1059,11.1,12.1,5.4,46.1,0,0,0
+2019,barrio,190,El Porvenir (114),Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1944,1018,926,22.5,10.6,2.3,106.6,0,0,0
+2019,barrio,217,El Cabrera,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1669,859,810,20.6,9.3,2.2,111.3,0,0,0
+2019,barrio,176,El Triunfo,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3171,2430,741,7.4,8.5,5.7,43.8,0,0,0
+2019,barrio,12,La Central,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2944,2422,522,5.8,6.0,5.1,48.5,0,0,0
+2019,barrio,7,Nueva Esperanza (168),Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,477,301,176,12.2,2.0,0.8,303.2,0,0,0
+2019,barrio,16,Las Cometas,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2553,2407,146,1.9,1.7,4.4,57.1,0,0,1
+2019,barrio,179,Sitio Hermoso,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,965,842,123,3.6,1.4,1.9,128.2,0,0,1
+2019,barrio,47,Manuela Beltran,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1496,1379,117,2.4,1.3,2.8,88.7,0,0,1
+2019,barrio,145,Los Cedros,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,967,927,40,1.1,0.5,2.0,122.8,0,0,1
+2019,barrio,138,Los Almendros Ii,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,536,523,13,0.6,0.1,1.2,215.1,0,0,1
+2019,barrio,183,Vista Hermosa,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,267,254,13,1.3,0.1,0.6,442.2,0,0,1
+2019,barrio,193,El Tucan,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2518,2574,-56,-0.6,-0.6,5.5,45.6,0,0,1
+2019,barrio,28,El Esfuerzo,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,680,777,-97,-4.9,-1.1,1.1,219.4,0,0,1
+2019,barrio,224,Transmetro,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1379,1487,-108,-2.1,-1.2,2.9,85.4,0,0,1
+2019,barrio,171,Las Gaviotas,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,770,893,-123,-3.5,-1.4,2.0,124.7,0,0,1
+2019,barrio,141,Los Robles,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,988,1237,-249,-5.6,-2.8,2.5,98.3,0,0,0
+2019,barrio,100,La Inmaculada,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,377,687,-310,-18.0,-3.5,1.0,254.5,0,0,0
+2019,barrio,162,Urb. las Moras,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1439,1863,-424,-7.2,-4.8,3.4,73.9,0,0,0
+2019,barrio,76,Tajamar Ii,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1033,1508,-475,-10.3,-5.4,2.6,94.6,0,0,0
+2019,barrio,83,Las Colonias Ii,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,759,1436,-677,-20.3,-7.7,1.9,131.6,0,0,0
+2019,barrio,113,Bello Horizonte,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2209,3046,-837,-8.9,-9.6,5.3,46.7,0,0,0
+2019,barrio,106,Ciudadela Metropolitana,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1208,2131,-923,-15.9,-10.5,3.3,75.2,0,0,0
+2019,barrio,104,Los Cusules,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1085,2035,-950,-17.4,-10.8,3.1,80.2,0,0,0
+2019,barrio,194,Urb. Elparque,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,711,1691,-980,-20.2,-11.2,2.8,90.1,0,0,0
+2019,barrio,43,Soledad Dos Mil,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2135,4394,-2259,-22.1,-25.8,5.8,42.9,0,0,0
+2019,puesto,08758-02-02,I.e.ntra.sra Las Misericordias,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,3420,1519,1901,25.9,21.7,4.2,59.7,1,0,0
+2019,puesto,08758-01-05,I.e.josefa Donado,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2425,531,1894,46.6,21.6,2.3,107.7,1,0,0
+2019,puesto,08758-01-02,I.e.inobasol - Sede 2,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2267,680,1587,37.4,18.1,2.4,103.3,1,0,0
+2019,puesto,08758-02-01,I.e.dolores Maria Ucros,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2807,1259,1548,25.3,17.7,3.5,71.5,1,0,0
+2019,puesto,08758-01-01,ie Tecnico la Enseñanza,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1960,509,1451,41.9,16.6,2.0,126.5,1,0,0
+2019,puesto,08758-02-03,I.e.jhon f. Kennedy,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2577,1231,1346,24.0,15.4,3.2,78.1,1,0,0
+2019,puesto,08758-01-03,I.e. Dolores Ma.ucros - Sede 3,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1823,524,1299,40.4,14.8,1.8,136.1,0,0,0
+2019,puesto,08758-01-04,I.e. Inobasol,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1430,346,1084,42.6,12.4,1.4,171.9,0,0,0
+2019,puesto,08758-03-03,I.e.antonio Ramon Moreno,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1944,1018,926,22.5,10.6,2.3,106.6,0,0,0
+2019,puesto,08758-03-04,I.e.tec.maria Auxiliadora,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1669,859,810,20.6,9.3,2.2,111.3,0,0,0
+2019,puesto,08758-04-04,Ieind.de Soledad sd 2 - Itisol,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1679,1133,546,11.7,6.2,2.7,93.6,0,0,0
+2019,puesto,08758-08-02,I.e.tec.jose Castillo Bolivar,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2944,2422,522,5.8,6.0,5.1,48.5,0,0,0
+2019,puesto,08758-04-03,I.e.tec.microempres.de Soledad,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1665,1152,513,10.6,5.9,2.7,90.8,0,0,0
+2019,puesto,08758-03-01,I.e.sagrado Corazon S.margarit,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1817,1369,448,7.6,5.1,3.3,74.3,0,0,0
+2019,puesto,08758-90-01,I.e.luis R.caparroso,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1097,669,428,15.7,4.9,1.6,160.4,0,0,0
+2019,puesto,08758-03-02,I.e.sagrado Corazon,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1354,1061,293,7.1,3.3,2.3,106.8,0,0,0
+2019,puesto,08758-08-01,ie Nobel Juan Manuel Santos,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,477,301,176,12.2,2.0,0.8,303.2,0,0,0
+2019,puesto,08758-08-03,I.e.bicentenario de Soledad,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,2553,2407,146,1.9,1.7,4.4,57.1,0,0,1
+2019,puesto,08758-04-02,I.e.fco.jose Caldas - Costa h.,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,965,842,123,3.6,1.4,1.9,128.2,0,0,1
+2019,puesto,08758-10-03,I.e.tecnica Manuela Beltran,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1496,1379,117,2.4,1.3,2.8,88.7,0,0,1
+2019,puesto,08758-07-03,I.e.maria Montessori,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,967,927,40,1.1,0.5,2.0,122.8,0,0,1
+2019,puesto,08758-04-01,I.e.vista Hermosa,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,267,254,13,1.3,0.1,0.6,442.2,0,0,1
+2019,puesto,08758-07-01,Liceo San Gabriel,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,536,523,13,0.6,0.1,1.2,215.1,0,0,1
+2019,puesto,08758-05-02,I.e.inem Miguel Antonio Caro,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1443,1460,-17,-0.3,-0.2,3.0,83.2,0,0,1
+2019,puesto,08758-05-03,I.e.francisco Jose de Caldas,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1075,1114,-39,-0.9,-0.4,2.5,100.9,0,0,1
+2019,puesto,08758-10-04,I.e.nuestra Señora Del Carmen,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,680,777,-97,-4.9,-1.1,1.1,219.4,0,0,1
+2019,puesto,08758-07-04,I.e.liceo Mayor de Soledad,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1379,1487,-108,-2.1,-1.2,2.9,85.4,0,0,1
+2019,puesto,08758-10-02,Nuevo Colegio Maria Montessori,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1000,1113,-113,-3.1,-1.3,2.1,121.0,0,0,1
+2019,puesto,08758-06-01,I.e.noroccidental de Soledad,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,770,893,-123,-3.5,-1.4,2.0,124.7,0,0,1
+2019,puesto,08758-07-02,C.arquidiocesano San Pancracio,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,988,1237,-249,-5.6,-2.8,2.5,98.3,0,0,0
+2019,puesto,08758-09-01,Colegio Liceo Nacional,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,377,687,-310,-18.0,-3.5,1.0,254.5,0,0,0
+2019,puesto,08758-06-03,Instituto Monsalve Newlove,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1664,2029,-365,-5.4,-4.2,3.8,65.1,0,0,0
+2019,puesto,08758-06-02,I.e.tec.i.ycomercial Sedes 1y2,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1439,1863,-424,-7.2,-4.8,3.4,73.9,0,0,0
+2019,puesto,08758-09-03,Instituto Tecnico Edgar Morin,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,545,1017,-472,-17.8,-5.4,1.5,165.1,0,0,0
+2019,puesto,08758-10-01,I.e.tajamar,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1033,1508,-475,-10.3,-5.4,2.6,94.6,0,0,0
+2019,puesto,08758-06-04,I.e.continental Del Caribe,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,759,1436,-677,-20.3,-7.7,1.9,131.6,0,0,0
+2019,puesto,08758-09-04,I.e.jesus Maestro F.m.s.d,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1208,2131,-923,-15.9,-10.5,3.3,75.2,0,0,0
+2019,puesto,08758-09-02,Liceo Mixto San Jose,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1085,2035,-950,-17.4,-10.8,3.1,80.2,0,0,0
+2019,puesto,08758-05-01,Colegio Sagrada Sabiduria,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,711,1691,-980,-20.2,-11.2,2.8,90.1,0,0,0
+2019,puesto,08758-09-05,Col.metropolit.de Soledad 2000,Rodolfo Ucrós Rosales,William Leonardo Torres Arcila,1135,3281,-2146,-32.6,-24.5,3.7,66.5,0,0,0
+2023,zona,4,Suroriente,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,19462,9980,9482,19.7,30.7,25.2,32.1,0,0,0
+2023,zona,3,Nororiente,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,15694,9859,5835,16.7,18.9,18.3,44.2,0,0,0
+2023,zona,5,Sur,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,21791,15972,5819,11.8,18.8,25.8,31.3,0,0,0
+2023,zona,2,Noroccidente,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,10357,6360,3997,19.1,12.9,11.0,73.8,0,0,0
+2023,zona,1,Norte,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,12234,8588,3646,13.9,11.8,13.7,58.9,0,0,0
+2023,zona,6,Suroccidente,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,5607,3462,2145,18.5,6.9,6.1,133.3,0,0,0
+2023,zona_registral,11,Zona registral 11,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,9789,5270,4519,18.0,14.6,13.1,61.5,0,0,0
+2023,zona_registral,7,Zona registral 7,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,9264,5522,3742,20.3,12.1,9.6,83.8,0,0,0
+2023,zona_registral,3,Zona registral 3,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,7443,4132,3311,19.2,10.7,9.0,89.8,0,0,0
+2023,zona_registral,4,Zona registral 4,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,7338,4428,2910,18.2,9.4,8.4,96.5,0,0,0
+2023,zona_registral,1,Zona registral 1,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,5718,2829,2889,20.9,9.3,7.2,111.7,0,0,0
+2023,zona_registral,5,Zona registral 5,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,8722,6110,2612,13.6,8.4,10.1,80.3,0,0,0
+2023,zona_registral,9,Zona registral 9,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,9651,7142,2509,11.7,8.1,11.2,72.3,0,0,0
+2023,zona_registral,8,Zona registral 8,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,5607,3462,2145,18.5,6.9,6.1,133.3,0,0,0
+2023,zona_registral,10,Zona registral 10,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,8229,6424,1805,9.4,5.8,10.1,80.3,0,0,0
+2023,zona_registral,13,Zona registral 13,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4572,2984,1588,16.5,5.1,5.0,160.2,0,0,0
+2023,zona_registral,12,Zona registral 12,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4220,2650,1570,16.7,5.1,4.9,164.7,0,0,0
+2023,zona_registral,6,Zona registral 6,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4206,3064,1142,12.4,3.7,4.8,168.0,0,0,0
+2023,zona_registral,2,Zona registral 2,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,386,204,182,21.5,0.6,0.4,1827.7,0,0,0
+2023,sector_urbano,3,Sector 03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,7669,4147,3522,18.5,11.4,9.9,81.4,0,0,0
+2023,sector_urbano,29,Sector 29,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,9893,6743,3150,14.5,10.2,11.4,71.1,0,0,0
+2023,sector_urbano,2,Sector 02,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,6365,3267,3098,18.9,10.0,8.6,94.3,0,0,0
+2023,sector_urbano,9,Sector 09,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,6219,4035,2184,15.8,7.1,7.2,112.1,0,0,0
+2023,sector_urbano,8,Sector 08,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4933,2940,1993,18.6,6.4,5.6,144.1,0,0,0
+2023,sector_urbano,6,Sector 06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3569,1677,1892,22.8,6.1,4.3,186.2,0,0,0
+2023,sector_urbano,27,Sector 27,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4089,2320,1769,21.5,5.7,4.3,188.3,0,0,0
+2023,sector_urbano,36,Sector 36,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4602,3104,1498,15.4,4.8,5.1,159.4,0,0,0
+2023,sector_urbano,5,Sector 05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3874,2455,1419,15.9,4.6,4.7,173.5,0,0,0
+2023,sector_urbano,13,Sector 13,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4240,3134,1106,12.0,3.6,4.8,167.4,0,0,0
+2023,sector_urbano,34,Sector 34,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2735,1655,1080,19.6,3.5,2.9,280.7,0,0,0
+2023,sector_urbano,16,Sector 16,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3966,2894,1072,11.7,3.5,4.8,168.9,0,0,0
+2023,sector_urbano,38,Sector 38,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,6492,5443,1049,6.9,3.4,8.0,101.1,0,0,0
+2023,sector_urbano,33,Sector 33,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2101,1127,974,23.9,3.1,2.1,380.1,0,0,0
+2023,sector_urbano,4,Sector 04,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1859,889,970,21.9,3.1,2.3,348.9,0,0,0
+2023,sector_urbano,23,Sector 23,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1754,1093,661,19.1,2.1,1.8,447.4,0,0,0
+2023,sector_urbano,1,Sector 01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2546,1919,627,10.7,2.0,3.1,262.8,0,0,0
+2023,sector_urbano,31,Sector 31,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1344,778,566,22.1,1.8,1.3,604.9,0,0,0
+2023,sector_urbano,21,Sector 21,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1239,747,492,18.7,1.6,1.4,587.0,0,0,0
+2023,sector_urbano,18,Sector 18,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1874,1479,395,9.7,1.3,2.1,380.3,0,0,0
+2023,sector_urbano,35,Sector 35,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,833,443,390,21.9,1.3,0.9,869.1,0,0,0
+2023,sector_urbano,22,Sector 22,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,529,242,287,28.7,0.9,0.5,1547.7,0,0,0
+2023,sector_urbano,17,Sector 17,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1093,838,255,10.2,0.8,1.3,617.2,0,0,0
+2023,sector_urbano,10,Sector 10,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,668,429,239,15.7,0.8,0.8,1018.6,0,0,0
+2023,sector_urbano,30,Sector 30,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,350,179,171,25.3,0.6,0.4,2287.3,0,0,0
+2023,sector_urbano,25,Sector 25,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,309,244,65,9.7,0.2,0.3,2311.2,0,0,0
+2023,seccion_urbana,802,Sección 08-02,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4933,2940,1993,18.6,6.4,5.6,144.1,0,0,0
+2023,seccion_urbana,2704,Sección 27-04,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4089,2320,1769,21.5,5.7,4.3,188.3,0,0,0
+2023,seccion_urbana,905,Sección 09-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4482,2976,1506,15.0,4.9,5.2,154.4,0,0,0
+2023,seccion_urbana,301,Sección 03-01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3424,2003,1421,16.3,4.6,4.6,177.0,0,0,0
+2023,seccion_urbana,505,Sección 05-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3874,2455,1419,15.9,4.6,4.7,173.5,0,0,0
+2023,seccion_urbana,2908,Sección 29-08,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3870,2471,1399,16.1,4.5,4.6,177.5,0,0,0
+2023,seccion_urbana,303,Sección 03-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2801,1461,1340,19.0,4.3,3.7,218.9,0,0,0
+2023,seccion_urbana,204,Sección 02-04,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2848,1543,1305,18.6,4.2,3.7,220.4,0,0,0
+2023,seccion_urbana,203,Sección 02-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2285,1119,1166,21.0,3.8,2.9,277.8,0,0,0
+2023,seccion_urbana,3609,Sección 36-09,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3084,1962,1122,17.8,3.6,3.3,245.0,0,0,0
+2023,seccion_urbana,2909,Sección 29-09,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3255,2141,1114,16.5,3.6,3.5,229.3,0,0,0
+2023,seccion_urbana,607,Sección 06-07,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1860,753,1107,26.8,3.6,2.2,373.9,0,0,0
+2023,seccion_urbana,3405,Sección 34-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2735,1655,1080,19.6,3.5,2.9,280.7,0,0,0
+2023,seccion_urbana,3305,Sección 33-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2101,1127,974,23.9,3.1,2.1,380.1,0,0,0
+2023,seccion_urbana,1316,Sección 13-16,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2181,1298,883,21.3,2.9,2.2,373.2,0,0,0
+2023,seccion_urbana,408,Sección 04-08,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1473,685,788,22.0,2.5,1.9,431.2,0,0,0
+2023,seccion_urbana,601,Sección 06-01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1709,924,785,18.8,2.5,2.2,370.7,0,0,0
+2023,seccion_urbana,306,Sección 03-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1444,683,761,23.8,2.5,1.7,484.6,0,0,0
+2023,seccion_urbana,901,Sección 09-01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1737,1059,678,17.9,2.2,2.0,408.6,0,0,0
+2023,seccion_urbana,2307,Sección 23-07,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1754,1093,661,19.1,2.1,1.8,447.4,0,0,0
+2023,seccion_urbana,1601,Sección 16-01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2289,1649,640,12.3,2.1,2.7,297.6,0,0,0
+2023,seccion_urbana,2907,Sección 29-07,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2768,2131,637,10.1,2.1,3.3,245.5,0,0,0
+2023,seccion_urbana,106,Sección 01-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2546,1919,627,10.7,2.0,3.1,262.8,0,0,0
+2023,seccion_urbana,206,Sección 02-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1232,605,627,16.4,2.0,2.0,404.6,0,0,0
+2023,seccion_urbana,3106,Sección 31-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1344,778,566,22.1,1.8,1.3,604.9,0,0,0
+2023,seccion_urbana,3806,Sección 38-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2835,2273,562,8.5,1.8,3.5,233.9,0,0,0
+2023,seccion_urbana,2105,Sección 21-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1239,747,492,18.7,1.6,1.4,587.0,0,0,0
+2023,seccion_urbana,1606,Sección 16-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1677,1245,432,10.9,1.4,2.1,390.3,0,0,0
+2023,seccion_urbana,1802,Sección 18-02,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1874,1479,395,9.7,1.3,2.1,380.3,0,0,0
+2023,seccion_urbana,3501,Sección 35-01,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,833,443,390,21.9,1.3,0.9,869.1,0,0,0
+2023,seccion_urbana,3802,Sección 38-02,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3173,2817,356,4.7,1.2,4.0,202.8,0,0,1
+2023,seccion_urbana,3613,Sección 36-13,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1163,858,305,11.8,1.0,1.4,598.8,0,0,0
+2023,seccion_urbana,2203,Sección 22-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,529,242,287,28.7,0.9,0.5,1547.7,0,0,0
+2023,seccion_urbana,1706,Sección 17-06,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1093,838,255,10.2,0.8,1.3,617.2,0,0,0
+2023,seccion_urbana,1003,Sección 10-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,668,429,239,15.7,0.8,0.8,1018.6,0,0,0
+2023,seccion_urbana,1303,Sección 13-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2059,1836,223,4.4,0.7,2.7,303.5,0,0,1
+2023,seccion_urbana,402,Sección 04-02,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,386,204,182,21.5,0.6,0.4,1827.7,0,0,0
+2023,seccion_urbana,3005,Sección 30-05,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,350,179,171,25.3,0.6,0.4,2287.3,0,0,0
+2023,seccion_urbana,3809,Sección 38-09,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,484,353,131,12.4,0.4,0.6,1465.6,0,0,0
+2023,seccion_urbana,3603,Sección 36-03,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,355,284,71,8.8,0.2,0.4,1916.0,0,0,0
+2023,seccion_urbana,2511,Sección 25-11,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,309,244,65,9.7,0.2,0.3,2311.2,0,0,0
+2023,barrio,176,El Triunfo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4933,2940,1993,18.6,6.4,5.6,144.1,0,0,0
+2023,barrio,12,La Central,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4089,2320,1769,21.5,5.7,4.3,188.3,0,0,0
+2023,barrio,193,El Tucan,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4482,2976,1506,15.0,4.9,5.2,154.4,0,0,0
+2023,barrio,209,El Carnero,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3424,2003,1421,16.3,4.6,4.6,177.0,0,0,0
+2023,barrio,202,El Hipodromo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3874,2455,1419,15.9,4.6,4.7,173.5,0,0,0
+2023,barrio,16,Las Cometas,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3870,2471,1399,16.1,4.5,4.6,177.5,0,0,0
+2023,barrio,212,Barrio Centro,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2801,1461,1340,19.0,4.3,3.7,218.9,0,0,0
+2023,barrio,65,La Floresta I,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2285,1119,1166,21.0,3.8,2.9,277.8,0,0,0
+2023,barrio,224,Transmetro,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3084,1962,1122,17.8,3.6,3.3,245.0,0,0,0
+2023,barrio,113,Bello Horizonte,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3255,2141,1114,16.5,3.6,3.5,229.3,0,0,0
+2023,barrio,190,El Porvenir (114),Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1860,753,1107,26.8,3.6,2.2,373.9,0,0,0
+2023,barrio,141,Los Robles,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2735,1655,1080,19.6,3.5,2.9,280.7,0,0,0
+2023,barrio,61,San Antonio,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2270,1247,1023,18.5,3.3,2.9,280.0,0,0,0
+2023,barrio,145,Los Cedros,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2101,1127,974,23.9,3.1,2.1,380.1,0,0,0
+2023,barrio,171,Las Gaviotas,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2181,1298,883,21.3,2.9,2.2,373.2,0,0,0
+2023,barrio,43,Soledad Dos Mil,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4850,4062,788,6.8,2.5,6.1,133.4,0,0,0
+2023,barrio,220,Cruz de Mayo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1473,685,788,22.0,2.5,1.9,431.2,0,0,0
+2023,barrio,217,El Cabrera,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1709,924,785,18.8,2.5,2.2,370.7,0,0,0
+2023,barrio,211,7 de Agosto,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1444,683,761,23.8,2.5,1.7,484.6,0,0,0
+2023,barrio,106,Ciudadela Metropolitana,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3319,2626,693,9.0,2.2,4.0,201.7,0,0,0
+2023,barrio,179,Sitio Hermoso,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1737,1059,678,17.9,2.2,2.0,408.6,0,0,0
+2023,barrio,83,Las Colonias Ii,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1754,1093,661,19.1,2.1,1.8,447.4,0,0,0
+2023,barrio,76,Tajamar Ii,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2289,1649,640,12.3,2.1,2.7,297.6,0,0,0
+2023,barrio,104,Los Cusules,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2768,2131,637,10.1,2.1,3.3,245.5,0,0,0
+2023,barrio,47,Manuela Beltran,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2546,1919,627,10.7,2.0,3.1,262.8,0,0,0
+2023,barrio,56,Juan Dominguez Romero,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1232,605,627,16.4,2.0,2.0,404.6,0,0,0
+2023,barrio,138,Los Almendros Ii,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1344,778,566,22.1,1.8,1.3,604.9,0,0,0
+2023,barrio,163,Urbanizacion Parque Muvdi,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1239,747,492,18.7,1.6,1.4,587.0,0,0,0
+2023,barrio,162,Urb. las Moras,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1874,1479,395,9.7,1.3,2.1,380.3,0,0,0
+2023,barrio,28,El Esfuerzo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,833,443,390,21.9,1.3,0.9,869.1,0,0,0
+2023,barrio,7,Nueva Esperanza (168),Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1163,858,305,11.8,1.0,1.4,598.8,0,0,0
+2023,barrio,206,Ciudad del Puerto,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,529,242,287,28.7,0.9,0.5,1547.7,0,0,0
+2023,barrio,57,Pumarejo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,578,296,282,18.9,0.9,0.8,1034.9,0,0,0
+2023,barrio,150,Urb. Terranova,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1093,838,255,10.2,0.8,1.3,617.2,0,0,0
+2023,barrio,183,Vista Hermosa,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,668,429,239,15.7,0.8,0.8,1018.6,0,0,0
+2023,barrio,194,Urb. Elparque,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2059,1836,223,4.4,0.7,2.7,303.5,0,0,1
+2023,barrio,203,El Ferrocarril,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,386,204,182,21.5,0.6,0.4,1827.7,0,0,0
+2023,barrio,18,La Candelaria,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,350,179,171,25.3,0.6,0.4,2287.3,0,0,0
+2023,barrio,123,Sin nombre (12),Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,355,284,71,8.8,0.2,0.4,1916.0,0,0,0
+2023,barrio,100,La Inmaculada,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,309,244,65,9.7,0.2,0.3,2311.2,0,0,0
+2023,puesto,08758-08-02,I.e.tec.jose Castillo Bolivar,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,4089,2320,1769,21.5,5.7,4.3,188.3,0,0,0
+2023,puesto,08758-04-03,I.e. Sagrado Corazon s. Margarita,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3137,1668,1469,23.0,4.8,3.3,242.2,0,0,0
+2023,puesto,08758-12-01,I.e.bicentenario de Soledad,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3870,2471,1399,16.1,4.5,4.6,177.5,0,0,0
+2023,puesto,08758-11-04,I.e.jhon f. Kennedy,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2285,1119,1166,21.0,3.8,2.9,277.8,0,0,0
+2023,puesto,08758-03-03,I.e.antonio Ramon Moreno,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1860,753,1107,26.8,3.6,2.2,373.9,0,0,0
+2023,puesto,08758-07-02,C.arquidiocesano San Pancracio,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2735,1655,1080,19.6,3.5,2.9,280.7,0,0,0
+2023,puesto,08758-07-04,I.e.liceo Mayor de Soledad,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2931,1860,1071,17.9,3.5,3.1,258.7,0,0,0
+2023,puesto,08758-11-03,I.e.ntra.sra Las Misericordias,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2270,1247,1023,18.5,3.3,2.9,280.0,0,0,0
+2023,puesto,08758-07-03,I.e.maria Montessori,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2101,1127,974,23.9,3.1,2.1,380.1,0,0,0
+2023,puesto,08758-02-01,I.e.dolores Maria Ucros,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2122,1185,937,17.3,3.0,2.8,285.0,0,0,0
+2023,puesto,08758-05-04,I.e.noroccidental de Soledad,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2181,1298,883,21.3,2.9,2.2,373.2,0,0,0
+2023,puesto,08758-03-01,I.e.tec.microempres.de Soledad,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2125,1310,815,17.7,2.6,2.4,335.9,0,0,0
+2023,puesto,08758-01-01,ie Tecnico la Enseñanza,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1473,685,788,22.0,2.5,1.9,431.2,0,0,0
+2023,puesto,08758-03-04,I.e.tec.maria Auxiliadora,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1709,924,785,18.8,2.5,2.2,370.7,0,0,0
+2023,puesto,08758-01-02,I.e.inobasol - Sede 2,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1651,887,764,18.3,2.5,2.2,370.9,0,0,0
+2023,puesto,08758-01-03,I.e. Dolores Ma.ucros - Sede 3,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1444,683,761,23.8,2.5,1.7,484.6,0,0,0
+2023,puesto,08758-05-02,I.e.inem Miguel Antonio Caro,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2359,1606,753,14.0,2.4,2.8,287.2,0,0,0
+2023,puesto,08758-05-03,I.e.francisco Jose de Caldas,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2123,1370,753,16.3,2.4,2.4,333.9,0,0,0
+2023,puesto,08758-04-02,I.e.fco.jose Caldas - Costa h.,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1737,1059,678,17.9,2.2,2.0,408.6,0,0,0
+2023,puesto,08758-06-03,Instituto Monsalve Newlove,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1936,1273,663,16.6,2.1,2.1,386.4,0,0,0
+2023,puesto,08758-13-02,I.e.continental Del Caribe,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1754,1093,661,19.1,2.1,1.8,447.4,0,0,0
+2023,puesto,08758-13-01,I.e.tajamar,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2289,1649,640,12.3,2.1,2.7,297.6,0,0,0
+2023,puesto,08758-09-02,Liceo Mixto San Jose,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2768,2131,637,10.1,2.1,3.3,245.5,0,0,0
+2023,puesto,08758-10-02,I.e.tecnica Manuela Beltran,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2546,1919,627,10.7,2.0,3.1,262.8,0,0,0
+2023,puesto,08758-11-01,I.e.josefa Donado,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1232,605,627,16.4,2.0,2.0,404.6,0,0,0
+2023,puesto,08758-03-05,Ieind.de Soledad sd 2 - Itisol,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1749,1145,604,14.0,2.0,2.3,358.7,0,0,0
+2023,puesto,08758-01-04,I.e. Inobasol,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1150,574,576,19.9,1.9,1.5,534.5,0,0,0
+2023,puesto,08758-07-01,Liceo San Gabriel,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1344,778,566,22.1,1.8,1.3,604.9,0,0,0
+2023,puesto,08758-09-04,I.e.jesus Maestro F.m.s.d,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2835,2273,562,8.5,1.8,3.5,233.9,0,0,0
+2023,puesto,08758-03-02,I.e.sagrado Corazon,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1796,1272,524,12.1,1.7,2.3,355.9,0,0,0
+2023,puesto,08758-06-01,Inst Educativa Noroccidental Sede Muvdi,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1239,747,492,18.7,1.6,1.4,587.0,0,0,0
+2023,puesto,08758-02-03,ie Francisco de Paula Santander,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1302,818,484,14.6,1.6,1.7,466.7,0,0,0
+2023,puesto,08758-09-03,Instituto Tecnico Edgar Morin,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1319,868,451,16.5,1.5,1.4,564.1,0,0,0
+2023,puesto,08758-10-01,Nuevo Colegio Maria Montessori,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1677,1245,432,10.9,1.4,2.1,390.3,0,0,0
+2023,puesto,08758-06-02,I.e.tec.i.ycomercial Sedes 1y2,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1874,1479,395,9.7,1.3,2.1,380.3,0,0,0
+2023,puesto,08758-10-03,I.e.nuestra Señora Del Carmen,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,833,443,390,21.9,1.3,0.9,869.1,0,0,0
+2023,puesto,08758-10-04,Col.metropolit.de Soledad 2000,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,3173,2817,356,4.7,1.2,4.0,202.8,0,0,1
+2023,puesto,08758-08-01,ie Nobel Juan Manuel Santos,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1163,858,305,11.8,1.0,1.4,598.8,0,0,0
+2023,puesto,08758-13-03,c Para el Des. Agroecolo y Agroindust no,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,529,242,287,28.7,0.9,0.5,1547.7,0,0,0
+2023,puesto,08758-11-02,ie Alberto Pumarejo,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,578,296,282,18.9,0.9,0.8,1034.9,0,0,0
+2023,puesto,08758-06-04,Colegio Inetecodecol,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,1093,838,255,10.2,0.8,1.3,617.2,0,0,0
+2023,puesto,08758-04-01,I.e.vista Hermosa,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,668,429,239,15.7,0.8,0.8,1018.6,0,0,0
+2023,puesto,08758-05-01,Colegio Sagrada Sabiduria,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,2059,1836,223,4.4,0.7,2.7,303.5,0,0,1
+2023,puesto,08758-02-02,Inst. Educativa Policarpa Salavarrieta,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,386,204,182,21.5,0.6,0.4,1827.7,0,0,0
+2023,puesto,08758-12-02,Insti. Educativa San Antonio de Padua,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,350,179,171,25.3,0.6,0.4,2287.3,0,0,0
+2023,puesto,08758-09-05,Colegio Agustin Codazzi e u,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,484,353,131,12.4,0.4,0.6,1465.6,0,0,0
+2023,puesto,08758-08-03,Centro Educativo mi Nueva Generacion,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,355,284,71,8.8,0.2,0.4,1916.0,0,0,0
+2023,puesto,08758-09-01,Colegio Liceo Nacional,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,309,244,65,9.7,0.2,0.3,2311.2,0,0,0
+2023,puesto,08758-12-03,Centro Educativo Prado de Soledad,Alcira Paola Sandoval Ibáñez,José Joao Herrera Iranzo,153,102,51,15.3,0.2,0.2,4629.3,0,0,0
