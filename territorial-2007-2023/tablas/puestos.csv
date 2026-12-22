@@ -1,0 +1,178 @@
+anio,id,puesto,zona_registral,especial,zona,sector,seccion,barrio,lat,lon,habilitados,votantes,participacion,pct_censo_municipal,ganador,pct_ganador,ipm_area,residentes_area,edad_mediana_inscritos
+2007,08758-01-01,Colegio Eufemia Benedetti,1,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.92122,-74.762964,11598,6801,58.6,5.46,Enrique Chapman Baca,47.82,16.9,6586.0,
+2007,08758-01-02,Institucion Educativa No. 18,1,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,6190,3488,56.3,2.92,Enrique Chapman Baca,49.18,,,
+2007,08758-01-03,Inobasol,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,14276,7328,51.3,6.73,Enrique Chapman Baca,50.31,11.4,3615.0,
+2007,08758-01-04,Inst.educ.antonio Ramon Moren,1,False,Suroriente,Sector 06,Sección 06-07,El Porvenir (114),10.926466,-74.76125,3219,2606,81.0,1.52,José Alberto Zapata Guerrero,45.98,30.4,7481.0,
+2007,08758-02-01,Ins.educ.basica no 8.,2,False,Suroriente,Sector 04,Sección 04-01,El Ferrocarril,10.919743,-74.774358,14243,7418,52.1,6.71,José Alberto Zapata Guerrero,55.26,14.5,5809.0,
+2007,08758-02-02,Ins. Educ. Sagrado Corazon,2,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,8650,4043,46.7,4.08,José Alberto Zapata Guerrero,51.8,13.2,61203.0,
+2007,08758-02-03,Colegio Metropolitano,2,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,15920,8796,55.3,7.5,José Alberto Zapata Guerrero,66.01,,,
+2007,08758-02-04,Inst. Educ. Policarpa Salavar,2,False,Suroriente,Sector 04,Sección 04-02,El Ferrocarril,10.922445,-74.772769,2800,2004,71.6,1.32,José Alberto Zapata Guerrero,48.49,23.4,15297.0,
+2007,08758-03-01,Colegio Jhon f. Kennedy,3,False,Suroriente,Sector 02,Sección 02-03,La Floresta I,10.913218,-74.771338,12436,6642,53.4,5.86,José Alberto Zapata Guerrero,46.3,19.3,4768.0,
+2007,08758-03-02,Colegio Jesus Maestro,3,False,Sur,Sector 38,Sección 38-06,Ciudadela Metropolitana,10.902216,-74.791019,13336,6471,48.5,6.28,José Alberto Zapata Guerrero,52.23,24.2,133647.0,
+2007,08758-03-03,Inst.educ.tec. Manuela Beltra,3,False,Sur,Sector 01,Sección 01-06,Manuela Beltran,10.903757,-74.777646,3933,3090,78.6,1.85,José Alberto Zapata Guerrero,63.89,28.2,29593.0,
+2007,08758-03-04,Inst. Educ. Villa Maria,3,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,3346,2431,72.7,1.58,José Alberto Zapata Guerrero,74.28,35.6,5804.0,
+2007,08758-03-05,Gran Abastos,3,False,Sur,Sector 22,Sección 22-01,El Oasis,10.91091,-74.772508,9624,5651,58.7,4.53,José Alberto Zapata Guerrero,61.8,12.3,8046.0,
+2007,08758-03-06,Inst. Educ. Basica no 32,3,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,4614,2004,43.4,2.17,José Alberto Zapata Guerrero,54.62,,,
+2007,08758-03-07,Inst.educ.alberto Pumarejo,3,False,Suroriente,Sector 02,Sección 02-04,Pumarejo,10.913868,-74.768069,1392,1097,78.8,0.66,Enrique Chapman Baca,56.79,26.2,7676.0,
+2007,08758-04-01,Ins. Educ. Basica 5,4,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,12971,6343,48.9,6.11,José Alberto Zapata Guerrero,44.87,,,
+2007,08758-04-02,Colegio Inem,4,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,12729,5671,44.6,6.0,José Alberto Zapata Guerrero,55.55,,,
+2007,08758-04-03,Ins. Educ. Basica 1,4,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,9909,4867,49.1,4.67,José Alberto Zapata Guerrero,50.09,9.9,23906.0,
+2007,08758-05-01,Colegio San Pancracio,5,False,Noroccidente,Sector 34,Sección 34-05,Los Robles,10.92141,-74.811434,13832,6350,45.9,6.52,José Alberto Zapata Guerrero,61.05,11.7,50663.0,
+2007,08758-05-02,Inst. Tec. Indust. y Comercia,5,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,15133,7711,51.0,7.13,José Alberto Zapata Guerrero,61.12,40.1,6422.0,
+2007,08758-05-03,Inst. Educ. Noroccidental Sol,5,False,Norte,Sector 13,Sección 13-16,Las Gaviotas,10.926245,-74.792124,2514,1896,75.4,1.18,José Alberto Zapata Guerrero,61.66,15.4,43910.0,
+2007,08758-05-04,Col.olga Castellanos de Lebol,5,False,Noroccidente,Sector 17,Sección 17-06,Urb. Terranova,10.918267,-74.801387,3068,2130,69.4,1.45,José Alberto Zapata Guerrero,60.12,14.2,74116.0,
+2007,08758-05-05,Colegio Villa Estadio,5,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,1791,1408,78.6,0.84,José Alberto Zapata Guerrero,58.49,16.6,46244.0,
+2007,08758-90-01,Bto Fem. Dolores Maria Ucros,90,True,,,,,10.918542,-74.771163,14743,3862,26.2,6.95,Enrique Chapman Baca,44.19,,,
+2011,08758-01-01,Colegio Eufemia Benedetti,1,False,Suroriente,Sector 03,Sección 03-04,Barrio Centro,10.916196,-74.764069,11809,7098,60.1,4.78,Franco Asís Castellanos Niebles,69.06,14.0,985.0,
+2011,08758-01-02,Institucion Educativa No. 18,1,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,6764,4049,59.9,2.74,Franco Asís Castellanos Niebles,67.46,,,
+2011,08758-01-03,Inobasol,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,7934,4808,60.6,3.21,Franco Asís Castellanos Niebles,72.63,18.4,4732.0,
+2011,08758-01-04,Colegio Josefa Donado,1,False,Suroriente,Sector 02,Sección 02-06,Juan Dominguez Romero,10.911389,-74.765146,6626,3617,54.6,2.68,Franco Asís Castellanos Niebles,67.79,31.5,6730.0,
+2011,08758-01-05,I.e. Basica No. 32,1,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,4107,1973,48.0,1.66,Franco Asís Castellanos Niebles,62.9,,,
+2011,08758-02-01,Ins.educ.basica no 8.,2,False,Suroriente,Sector 06,Sección 06-04,El Porvenir (114),10.928321,-74.764552,18144,9589,52.8,7.35,Franco Asís Castellanos Niebles,63.16,,,
+2011,08758-02-02,Ins. Educ. Sagrado Corazon,2,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,11256,5468,48.6,4.56,Franco Asís Castellanos Niebles,60.35,14.2,64923.0,
+2011,08758-02-03,Ins. Basica No. 5,2,False,Suroriente,Sector 06,Sección 06-04,El Porvenir (114),10.928321,-74.764552,13815,7173,51.9,5.59,Franco Asís Castellanos Niebles,58.3,15.7,8429.0,
+2011,08758-02-04,Inst.educ.antonio Ramon Moren,2,False,Suroriente,Sector 06,Sección 06-07,El Porvenir (114),10.926466,-74.76125,4280,3072,71.8,1.73,Franco Asís Castellanos Niebles,63.21,34.5,4428.0,
+2011,08758-03-01,I.e. Ntra. Sra. de Las Miseri,3,False,Suroriente,Sector 02,Sección 02-04,San Antonio,10.91535,-74.770468,11976,6826,57.0,4.85,Franco Asís Castellanos Niebles,65.41,20.4,20371.0,
+2011,08758-03-02,Liceo Mixto San Jose,3,False,Sur,Sector 29,Sección 29-07,Los Cusules,10.904469,-74.795696,14924,7720,51.7,6.04,Franco Asís Castellanos Niebles,43.91,18.9,53408.0,
+2011,08758-03-03,Inst.educ.tec. Manuela Beltra,3,False,Sur,Sector 01,Sección 01-06,Manuela Beltran,10.903757,-74.777646,7530,5192,69.0,3.05,Franco Asís Castellanos Niebles,48.34,25.5,34085.0,
+2011,08758-03-04,Inst. Educ. Villa Maria,3,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,6439,4435,68.9,2.61,Cristian Manuel Sanjuan Bonilla,45.26,39.6,3813.0,
+2011,08758-03-05,Jose Castillo Bolivar,3,False,Suroccidente,Sector 27,Sección 27-04,La Central,10.891242,-74.807822,12680,7334,57.8,5.13,Cristian Manuel Sanjuan Bonilla,47.17,26.1,48551.0,
+2011,08758-04-01,John f. Kennedy,4,False,Sur,Sector 38,Sección 38-06,Ciudadela Metropolitana,10.902216,-74.791019,7110,4894,68.8,2.88,Franco Asís Castellanos Niebles,66.17,24.9,53029.0,
+2011,08758-04-02,Colegio Inem,4,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,13397,6565,49.0,5.42,Franco Asís Castellanos Niebles,45.6,,,
+2011,08758-04-03,Colegio Francisco Jose de Cal,4,False,Norte,Sector 23,Sección 23-03,Villa Estefany,10.912667,-74.787224,11075,5557,50.2,4.48,Franco Asís Castellanos Niebles,45.19,18.9,41363.0,
+2011,08758-04-04,Colegio Metropolitano,4,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,17564,10365,59.0,7.11,Cristian Manuel Sanjuan Bonilla,44.99,12.3,23517.0,
+2011,08758-05-01,Colegio San Pancracio,5,False,Noroccidente,Sector 34,Sección 34-05,Los Robles,10.92141,-74.811434,14214,6808,47.9,5.75,Cristian Manuel Sanjuan Bonilla,38.44,12.0,74555.0,
+2011,08758-05-02,Inst. Tec. Indust. y Comercia,5,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,9560,5361,56.1,3.87,Cristian Manuel Sanjuan Bonilla,41.2,30.0,11893.0,
+2011,08758-05-03,Inst. Educ. Noroccidental Sol,5,False,Norte,Sector 13,Sección 13-16,Las Gaviotas,10.926245,-74.792124,4937,3119,63.2,2.0,Cristian Manuel Sanjuan Bonilla,46.14,12.2,32338.0,
+2011,08758-05-04,Colegio Sagrada Sabiduria,5,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,6076,3823,62.9,2.46,Cristian Manuel Sanjuan Bonilla,44.41,10.3,19758.0,
+2011,08758-05-05,Colegio Villa Estadio,5,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,5232,3211,61.4,2.12,Cristian Manuel Sanjuan Bonilla,44.42,,,
+2011,08758-05-06,Inst.monsalve Newlove,5,False,Norte,Sector 21,Sección 21-08,Villa Zambrano,10.920776,-74.787303,7947,4121,51.9,3.22,Cristian Manuel Sanjuan Bonilla,43.98,14.9,27878.0,
+2011,08758-90-01,Bto Fem. Dolores Maria Ucros,90,True,,,,,10.918542,-74.771163,11622,3173,27.3,4.7,Franco Asís Castellanos Niebles,60.27,,,
+2015,08758-01-01,Ins.tec.gimnasio Pablo vi,1,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,4115,3045,74.0,1.57,Rodolfo Ucrós Rosales,49.12,27.4,17811.0,
+2015,08758-01-02,I.e.inobasol - Sede 2,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,6571,4235,64.4,2.51,Rodolfo Ucrós Rosales,50.31,,,
+2015,08758-01-03,I.e. Dolores Ma.ucros - Sede,1,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,5696,3615,63.5,2.18,Rodolfo Ucrós Rosales,51.97,36.9,8873.0,
+2015,08758-01-04,I.e. Inobasol,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,4145,2537,61.2,1.58,Rodolfo Ucrós Rosales,51.43,14.0,3906.0,
+2015,08758-01-05,I.e.josefa Donado,1,False,Suroriente,Sector 02,Sección 02-06,Juan Dominguez Romero,10.911389,-74.765146,6669,4249,63.7,2.55,Rodolfo Ucrós Rosales,52.75,30.8,6054.0,
+2015,08758-02-01,I.e.dolores Maria Ucros,2,False,Suroriente,Sector 03,Sección 03-01,El Carnero,10.918542,-74.771163,6896,4460,64.7,2.63,Rodolfo Ucrós Rosales,46.62,25.2,11447.0,
+2015,08758-02-02,I.e.ntra.sra Las Misericordia,2,False,Suroriente,Sector 02,Sección 02-04,San Antonio,10.91535,-74.770468,10935,6930,63.4,4.18,Rodolfo Ucrós Rosales,49.4,10.6,2849.0,
+2015,08758-02-03,I.e.jhon f. Kennedy,2,False,Suroriente,Sector 02,Sección 02-03,La Floresta I,10.913218,-74.771338,7532,5717,75.9,2.88,Rodolfo Ucrós Rosales,44.37,22.7,6861.0,
+2015,08758-03-01,I.e.sagrado Corazon S.margari,3,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,8189,5293,64.6,3.13,José Joao Herrera Iranzo,44.36,11.6,12500.0,
+2015,08758-03-02,I.e.sagrado Corazon,3,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,6004,3801,63.3,2.29,José Joao Herrera Iranzo,42.7,,,
+2015,08758-03-03,I.e.antonio Ramon Moreno,3,False,Suroriente,Sector 06,Sección 06-07,El Porvenir (114),10.926466,-74.76125,5643,4428,78.5,2.16,José Joao Herrera Iranzo,43.35,38.0,8114.0,
+2015,08758-03-04,I.e.tec.maria Auxiliadora,3,False,Suroriente,Sector 06,Sección 06-01,El Cabrera,10.924183,-74.765368,6239,3298,52.9,2.38,Rodolfo Ucrós Rosales,44.68,14.8,10687.0,
+2015,08758-04-01,I.e.vista Hermosa,4,False,Nororiente,Sector 10,Sección 10-03,Vista Hermosa,10.941526,-74.775572,406,408,100.5,0.16,José Joao Herrera Iranzo,48.8,19.1,21246.0,
+2015,08758-04-02,I.e.fco.jose Caldas - Costa h,4,False,Nororiente,Sector 09,Sección 09-01,Sitio Hermoso,10.937737,-74.777316,5730,2869,50.1,2.19,José Joao Herrera Iranzo,42.82,8.6,12052.0,
+2015,08758-04-03,I.e.tec.microempres.de Soleda,4,False,Nororiente,Sector 05,Sección 05-05,El Hipodromo,10.929242,-74.769601,18162,10053,55.4,6.94,José Joao Herrera Iranzo,44.9,11.5,14544.0,
+2015,08758-05-01,Colegio Sagrada Sabiduria,5,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,6856,4459,65.0,2.62,José Joao Herrera Iranzo,57.82,10.3,20186.0,
+2015,08758-05-02,I.e.inem Miguel Antonio Caro,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.931827,-74.779084,11687,6159,52.7,4.46,José Joao Herrera Iranzo,48.94,13.0,3812.0,
+2015,08758-05-03,I.e.francisco Jose de Caldas,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.930849,-74.779055,9291,5058,54.4,3.55,José Joao Herrera Iranzo,47.71,12.2,5224.0,
+2015,08758-06-01,I.e.noroccidental de Soledad,6,False,Norte,Sector 13,Sección 13-16,Las Gaviotas,10.926245,-74.792124,4886,3191,65.3,1.87,José Joao Herrera Iranzo,52.35,13.6,27507.0,
+2015,08758-06-02,I.e.tec.i.ycomercial Sedes 1y,6,False,Norte,Sector 18,Sección 18-02,Urb. las Moras,10.919146,-74.796594,10023,6207,61.9,3.83,José Joao Herrera Iranzo,50.25,11.6,37790.0,
+2015,08758-06-03,Instituto Monsalve Newlove,6,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,9305,6000,64.5,3.55,José Joao Herrera Iranzo,50.4,,,
+2015,08758-06-04,I.e.continental Del Caribe,6,False,Norte,Sector 23,Sección 23-07,Las Colonias Ii,10.912974,-74.790223,5050,3308,65.5,1.93,José Joao Herrera Iranzo,55.57,22.1,31580.0,
+2015,08758-07-01,Liceo San Gabriel,7,False,Noroccidente,Sector 31,Sección 31-06,Los Almendros Ii,10.915221,-74.819472,3163,1760,55.6,1.21,José Joao Herrera Iranzo,52.33,10.2,18462.0,
+2015,08758-07-02,C.arquidiocesano San Pancraci,7,False,Noroccidente,Sector 34,Sección 34-05,Los Robles,10.92141,-74.811434,6155,3552,57.7,2.35,José Joao Herrera Iranzo,49.84,8.6,8968.0,
+2015,08758-07-03,I.e.maria Montessori,7,False,Noroccidente,Sector 33,Sección 33-05,Los Cedros,10.917505,-74.809424,5937,3137,52.8,2.27,José Joao Herrera Iranzo,49.82,14.4,43997.0,
+2015,08758-07-04,I.e.villa Estadio,7,False,Sur,Sector 39,Sección 39-02,Ciudad Bolivar,10.902527,-74.783886,6744,4412,65.4,2.58,José Joao Herrera Iranzo,53.49,24.0,24205.0,
+2015,08758-08-01,C.e.don Bosco iv,8,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,709,666,93.9,0.27,José Joao Herrera Iranzo,47.97,,,
+2015,08758-08-02,I.e.tec.jose Castillo Bolivar,8,False,Suroccidente,Sector 27,Sección 27-04,La Central,10.891242,-74.807822,14056,9440,67.2,5.37,José Joao Herrera Iranzo,45.58,25.4,40660.0,
+2015,08758-08-03,I.e.bicentenario de Soledad,8,False,Sur,Sector 29,Sección 29-08,Las Cometas,10.892424,-74.797358,9107,6947,76.3,3.48,José Joao Herrera Iranzo,42.41,34.6,30828.0,
+2015,08758-09-01,Colegio Liceo Nacional,9,False,Norte,Sector 25,Sección 25-11,La Inmaculada,10.906394,-74.795529,2941,1858,63.2,1.12,José Joao Herrera Iranzo,54.15,16.4,14789.0,
+2015,08758-09-02,Liceo Mixto San Jose,9,False,Sur,Sector 29,Sección 29-07,Los Cusules,10.904469,-74.795696,6623,4019,60.7,2.53,José Joao Herrera Iranzo,54.08,13.9,14721.0,
+2015,08758-09-03,Instituto Tecnico Edgar Morin,9,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,3624,2527,69.7,1.38,José Joao Herrera Iranzo,53.08,,,
+2015,08758-09-04,I.e.jesus Maestro F.m.s.d,9,False,Sur,Sector 38,Sección 38-06,Ciudadela Metropolitana,10.902216,-74.791019,6491,3914,60.3,2.48,José Joao Herrera Iranzo,49.73,13.4,11488.0,
+2015,08758-09-05,Col.metropolit.de Soledad 200,9,False,Sur,Sector 38,Sección 38-02,Soledad Dos Mil,10.906417,-74.788507,8293,5593,67.4,3.17,José Joao Herrera Iranzo,54.92,8.7,13480.0,
+2015,08758-10-01,I.e.tajamar,10,False,Norte,Sector 16,Sección 16-01,Tajamar Ii,10.911812,-74.782702,4573,3124,68.3,1.75,José Joao Herrera Iranzo,47.39,12.9,16782.0,
+2015,08758-10-02,Nuevo Colegio Maria Montessor,10,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,3945,2656,67.3,1.51,José Joao Herrera Iranzo,46.14,11.2,9565.0,
+2015,08758-10-03,I.e.tecnica Manuela Beltran,10,False,Sur,Sector 01,Sección 01-06,Manuela Beltran,10.903757,-74.777646,5908,4704,79.6,2.26,José Joao Herrera Iranzo,50.01,24.3,20624.0,
+2015,08758-10-04,I.e.nuestra Señora Del Carmen,10,False,Sur,Sector 35,Sección 35-01,El Esfuerzo,10.881386,-74.771252,3838,2078,54.1,1.47,José Joao Herrera Iranzo,53.95,32.5,3174.0,
+2015,08758-90-01,I.e.luis R.caparroso,90,True,,,,,10.917911,-74.771315,9692,3071,31.7,3.7,José Joao Herrera Iranzo,45.25,,,
+2019,08758-01-01,ie Tecnico la Enseñanza,1,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,5598,3743,66.9,1.85,Rodolfo Ucrós Rosales,56.65,33.5,8533.0,42.5
+2019,08758-01-02,I.e.inobasol - Sede 2,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,6665,4472,67.1,2.2,Rodolfo Ucrós Rosales,53.48,,,45.5
+2019,08758-01-03,I.e. Dolores Ma.ucros - Sede 3,1,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,5363,3452,64.4,1.77,Rodolfo Ucrós Rosales,56.69,36.2,4481.0,63.8
+2019,08758-01-04,I.e. Inobasol,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,4334,2777,64.1,1.43,Rodolfo Ucrós Rosales,56.14,13.6,3316.0,64.3
+2019,08758-01-05,I.e.josefa Donado,1,False,Suroriente,Sector 02,Sección 02-06,Juan Dominguez Romero,10.911389,-74.765146,6427,4358,67.8,2.12,Rodolfo Ucrós Rosales,59.67,30.8,6054.0,44.6
+2019,08758-02-01,I.e.dolores Maria Ucros,2,False,Suroriente,Sector 03,Sección 03-01,El Carnero,10.918542,-74.771163,10896,6558,60.2,3.6,Rodolfo Ucrós Rosales,45.81,24.8,10647.0,30.5
+2019,08758-02-02,I.e.ntra.sra Las Misericordias,2,False,Suroriente,Sector 02,Sección 02-04,San Antonio,10.91535,-74.770468,13074,7867,60.2,4.32,Rodolfo Ucrós Rosales,46.64,10.6,2849.0,41.6
+2019,08758-02-03,I.e.jhon f. Kennedy,2,False,Suroriente,Sector 02,Sección 02-03,La Floresta I,10.913218,-74.771338,7847,6024,76.8,2.59,Rodolfo Ucrós Rosales,45.94,22.7,6861.0,39.5
+2019,08758-03-01,I.e.sagrado Corazon S.margarit,3,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,9546,6368,66.7,3.15,Rodolfo Ucrós Rosales,30.83,,,48.7
+2019,08758-03-02,I.e.sagrado Corazon,3,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,6662,4329,65.0,2.2,Rodolfo Ucrós Rosales,33.02,11.6,12121.0,46.1
+2019,08758-03-03,I.e.antonio Ramon Moreno,3,False,Suroriente,Sector 06,Sección 06-07,El Porvenir (114),10.926466,-74.76125,6163,4543,73.7,2.04,Rodolfo Ucrós Rosales,47.33,35.0,6148.0,39.2
+2019,08758-03-04,I.e.tec.maria Auxiliadora,3,False,Suroriente,Sector 06,Sección 06-01,El Cabrera,10.924183,-74.765368,6625,4140,62.5,2.19,Rodolfo Ucrós Rosales,42.41,15.3,8630.0,30.8
+2019,08758-04-01,I.e.vista Hermosa,4,False,Nororiente,Sector 10,Sección 10-03,Vista Hermosa,10.941526,-74.775572,1576,1095,69.5,0.52,Rodolfo Ucrós Rosales,26.97,19.1,21246.0,36.8
+2019,08758-04-02,I.e.fco.jose Caldas - Costa h.,4,False,Nororiente,Sector 09,Sección 09-01,Sitio Hermoso,10.937737,-74.777316,6640,3584,54.0,2.19,Rodolfo Ucrós Rosales,28.27,8.6,12052.0,36.6
+2019,08758-04-03,I.e.tec.microempres.de Soledad,4,False,Nororiente,Sector 05,Sección 05-05,El Hipodromo,10.929242,-74.769601,8667,5182,59.8,2.86,Rodolfo Ucrós Rosales,34.55,9.2,7529.0,60.3
+2019,08758-04-04,Ieind.de Soledad sd 2 - Itisol,4,False,Nororiente,Sector 05,Sección 05-05,El Hipodromo,10.928451,-74.769444,8281,4901,59.2,2.74,Rodolfo Ucrós Rosales,35.88,15.6,8666.0,30.9
+2019,08758-05-01,Colegio Sagrada Sabiduria,5,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,8106,5192,64.1,2.68,William Leonardo Torres Arcila,34.81,10.3,20186.0,42.2
+2019,08758-05-02,I.e.inem Miguel Antonio Caro,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.931827,-74.779084,11318,5796,51.2,3.74,William Leonardo Torres Arcila,27.74,13.0,3812.0,44.1
+2019,08758-05-03,I.e.francisco Jose de Caldas,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.930849,-74.779055,8681,4646,53.5,2.87,Beatriz Barraza Parra,30.09,12.2,5224.0,45.3
+2019,08758-06-01,I.e.noroccidental de Soledad,6,False,Norte,Sector 13,Sección 13-16,Las Gaviotas,10.926245,-74.792124,5896,3861,65.5,1.95,Beatriz Barraza Parra,32.49,13.6,27507.0,42.0
+2019,08758-06-02,I.e.tec.i.ycomercial Sedes 1y2,6,False,Norte,Sector 18,Sección 18-02,Urb. las Moras,10.919146,-74.796594,10689,6621,61.9,3.53,William Leonardo Torres Arcila,31.46,11.4,33085.0,49.9
+2019,08758-06-03,Instituto Monsalve Newlove,6,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,12036,7484,62.2,3.98,William Leonardo Torres Arcila,30.19,,,40.3
+2019,08758-06-04,I.e.continental Del Caribe,6,False,Norte,Sector 23,Sección 23-07,Las Colonias Ii,10.912974,-74.790223,5611,3680,65.6,1.85,William Leonardo Torres Arcila,43.15,22.8,30259.0,44.7
+2019,08758-07-01,Liceo San Gabriel,7,False,Noroccidente,Sector 31,Sección 31-06,Los Almendros Ii,10.915221,-74.819472,3624,2216,61.1,1.2,Beatriz Barraza Parra,32.97,10.2,18462.0,47.0
+2019,08758-07-02,C.arquidiocesano San Pancracio,7,False,Noroccidente,Sector 34,Sección 34-05,Los Robles,10.92141,-74.811434,8119,4914,60.5,2.68,Beatriz Barraza Parra,29.76,8.6,8968.0,49.6
+2019,08758-07-03,I.e.maria Montessori,7,False,Noroccidente,Sector 33,Sección 33-05,Los Cedros,10.917505,-74.809424,6487,3885,59.9,2.14,Rodolfo Ucrós Rosales,27.12,10.8,32228.0,37.0
+2019,08758-07-04,I.e.liceo Mayor de Soledad,7,False,Noroccidente,Sector 36,Sección 36-09,Transmetro,10.910548,-74.802048,8495,5648,66.5,2.81,William Leonardo Torres Arcila,29.0,16.6,30143.0,41.3
+2019,08758-08-01,ie Nobel Juan Manuel Santos,8,False,Suroccidente,Sector 36,Sección 36-13,Nueva Esperanza (168),10.891832,-74.821897,2204,1648,74.8,0.73,Rodolfo Ucrós Rosales,33.03,31.5,15658.0,35.2
+2019,08758-08-02,I.e.tec.jose Castillo Bolivar,8,False,Suroccidente,Sector 27,Sección 27-04,La Central,10.891242,-74.807822,15324,10404,67.9,5.06,Rodolfo Ucrós Rosales,32.58,23.8,21553.0,43.0
+2019,08758-08-03,I.e.bicentenario de Soledad,8,False,Sur,Sector 29,Sección 29-08,Las Cometas,10.892424,-74.797358,13013,9060,69.6,4.3,Rodolfo Ucrós Rosales,33.29,35.0,31995.0,38.5
+2019,08758-09-01,Colegio Liceo Nacional,9,False,Norte,Sector 25,Sección 25-11,La Inmaculada,10.906394,-74.795529,2984,1860,62.3,0.99,William Leonardo Torres Arcila,39.94,18.8,10749.0,49.2
+2019,08758-09-02,Liceo Mixto San Jose,9,False,Sur,Sector 29,Sección 29-07,Los Cusules,10.904469,-74.795696,9448,6057,64.1,3.12,William Leonardo Torres Arcila,37.27,13.2,9862.0,49.8
+2019,08758-09-03,Instituto Tecnico Edgar Morin,9,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,4245,2873,67.7,1.4,William Leonardo Torres Arcila,38.35,27.4,17811.0,46.8
+2019,08758-09-04,I.e.jesus Maestro F.m.s.d,9,False,Sur,Sector 38,Sección 38-06,Ciudadela Metropolitana,10.902216,-74.791019,9482,6232,65.7,3.13,William Leonardo Torres Arcila,36.6,16.6,17920.0,37.0
+2019,08758-09-05,Col.metropolit.de Soledad 2000,9,False,Sur,Sector 38,Sección 38-02,Soledad Dos Mil,10.906417,-74.788507,10433,7102,68.1,3.45,William Leonardo Torres Arcila,49.86,9.1,14886.0,50.4
+2019,08758-10-01,I.e.tajamar,10,False,Norte,Sector 16,Sección 16-01,Tajamar Ii,10.911812,-74.782702,7262,5004,68.9,2.4,William Leonardo Torres Arcila,32.58,12.9,16782.0,32.0
+2019,08758-10-02,Nuevo Colegio Maria Montessori,10,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,5501,3860,70.2,1.82,William Leonardo Torres Arcila,30.76,14.2,14643.0,32.5
+2019,08758-10-03,I.e.tecnica Manuela Beltran,10,False,Sur,Sector 01,Sección 01-06,Manuela Beltran,10.903757,-74.777646,7717,5724,74.2,2.55,Rodolfo Ucrós Rosales,30.31,24.8,30746.0,44.9
+2019,08758-10-04,I.e.nuestra Señora Del Carmen,10,False,Sur,Sector 35,Sección 35-01,El Esfuerzo,10.881386,-74.771252,3530,2186,61.9,1.17,William Leonardo Torres Arcila,38.95,32.5,3174.0,39.6
+2019,08758-90-01,I.e.luis R.caparroso,90,True,,,,,10.917911,-74.771315,8013,2859,35.7,2.65,Rodolfo Ucrós Rosales,40.2,,,39.4
+2023,08758-01-01,ie Tecnico la Enseñanza,1,False,Suroriente,Sector 04,Sección 04-08,Cruz de Mayo,10.920439,-74.762304,5848,3890,66.5,1.77,Alcira Paola Sandoval Ibáñez,41.08,33.5,8533.0,41.8
+2023,08758-01-02,I.e.inobasol - Sede 2,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,6483,4385,67.6,1.96,Alcira Paola Sandoval Ibáñez,39.6,10.6,2667.0,47.8
+2023,08758-01-03,I.e. Dolores Ma.ucros - Sede 3,1,False,Suroriente,Sector 03,Sección 03-06,7 de Agosto,10.9162,-74.763488,5385,3405,63.2,1.63,Alcira Paola Sandoval Ibáñez,45.25,36.2,4481.0,61.2
+2023,08758-01-04,I.e. Inobasol,1,False,Suroriente,Sector 03,Sección 03-03,Barrio Centro,10.916755,-74.765338,4805,3121,65.0,1.45,Alcira Paola Sandoval Ibáñez,39.75,,,57.9
+2023,08758-02-01,I.e.dolores Maria Ucros,2,False,Suroriente,Sector 03,Sección 03-01,El Carnero,10.918542,-74.771163,10035,5775,57.5,3.03,Alcira Paola Sandoval Ibáñez,39.12,20.3,1371.0,33.0
+2023,08758-02-02,Inst. Educativa Policarpa Salavarrieta,2,False,Suroriente,Sector 04,Sección 04-02,El Ferrocarril,10.922445,-74.772769,1058,914,86.4,0.32,Alcira Paola Sandoval Ibáñez,45.63,29.5,11040.0,37.9
+2023,08758-02-03,ie Francisco de Paula Santander,2,False,Suroriente,Sector 03,Sección 03-01,El Carnero,10.918584,-74.770723,8179,3470,42.4,2.47,Alcira Paola Sandoval Ibáñez,39.3,16.0,3102.0,43.2
+2023,08758-03-01,I.e.tec.microempres.de Soledad,3,False,Nororiente,Sector 05,Sección 05-05,El Hipodromo,10.929242,-74.769601,8467,4939,58.3,2.56,Alcira Paola Sandoval Ibáñez,46.17,9.2,7529.0,60.4
+2023,08758-03-02,I.e.sagrado Corazon,3,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,7371,4605,62.5,2.23,Alcira Paola Sandoval Ibáñez,41.33,,,46.5
+2023,08758-03-03,I.e.antonio Ramon Moreno,3,False,Suroriente,Sector 06,Sección 06-07,El Porvenir (114),10.926466,-74.76125,6408,4540,70.8,1.94,Alcira Paola Sandoval Ibáñez,44.98,35.0,6148.0,40.2
+2023,08758-03-04,I.e.tec.maria Auxiliadora,3,False,Suroriente,Sector 06,Sección 06-01,El Cabrera,10.924183,-74.765368,6993,4378,62.6,2.11,Alcira Paola Sandoval Ibáñez,40.97,14.4,8050.0,34.4
+2023,08758-03-05,Ieind.de Soledad sd 2 - Itisol,3,False,Nororiente,Sector 05,Sección 05-05,El Hipodromo,10.928451,-74.769444,7763,4562,58.8,2.34,Alcira Paola Sandoval Ibáñez,40.57,7.4,4871.0,35.3
+2023,08758-04-01,I.e.vista Hermosa,4,False,Nororiente,Sector 10,Sección 10-03,Vista Hermosa,10.941526,-74.775572,2559,1633,63.8,0.77,Alcira Paola Sandoval Ibáñez,44.01,19.1,21246.0,33.2
+2023,08758-04-02,I.e.fco.jose Caldas - Costa h.,4,False,Nororiente,Sector 09,Sección 09-01,Sitio Hermoso,10.937737,-74.777316,7224,4037,55.9,2.18,Alcira Paola Sandoval Ibáñez,45.9,8.6,12052.0,39.1
+2023,08758-04-03,I.e. Sagrado Corazon s. Margarita,4,False,Nororiente,Sector 08,Sección 08-02,El Triunfo,10.930175,-74.767853,10611,6843,64.5,3.2,Alcira Paola Sandoval Ibáñez,49.15,11.6,12121.0,48.1
+2023,08758-05-01,Colegio Sagrada Sabiduria,5,False,Norte,Sector 13,Sección 13-03,Urb. Elparque,10.929178,-74.7882,8596,5469,63.6,2.6,Alcira Paola Sandoval Ibáñez,40.42,10.4,16841.0,43.7
+2023,08758-05-02,I.e.inem Miguel Antonio Caro,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.931827,-74.779084,11399,5853,51.3,3.44,Alcira Paola Sandoval Ibáñez,43.82,13.0,3812.0,45.4
+2023,08758-05-03,I.e.francisco Jose de Caldas,5,False,Nororiente,Sector 09,Sección 09-05,El Tucan,10.930849,-74.779055,9167,4929,53.8,2.77,Alcira Paola Sandoval Ibáñez,45.84,9.8,3626.0,45.7
+2023,08758-05-04,I.e.noroccidental de Soledad,5,False,Norte,Sector 13,Sección 13-16,Las Gaviotas,10.926245,-74.792124,6800,4470,65.7,2.05,Alcira Paola Sandoval Ibáñez,52.64,13.0,15388.0,42.4
+2023,08758-06-01,Inst Educativa Noroccidental Sede Muvdi,6,False,Norte,Sector 21,Sección 21-05,Urbanizacion Parque Muvdi,10.92235,-74.79146,4604,2794,60.7,1.39,Alcira Paola Sandoval Ibáñez,47.04,15.1,17049.0,32.2
+2023,08758-06-02,I.e.tec.i.ycomercial Sedes 1y2,6,False,Norte,Sector 18,Sección 18-02,Urb. las Moras,10.919146,-74.796594,7270,4599,63.3,2.2,Alcira Paola Sandoval Ibáñez,46.09,11.1,18410.0,58.7
+2023,08758-06-03,Instituto Monsalve Newlove,6,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,7219,4558,63.1,2.18,Alcira Paola Sandoval Ibáñez,48.38,,,49.7
+2023,08758-06-04,Colegio Inetecodecol,6,False,Noroccidente,Sector 17,Sección 17-06,Urb. Terranova,10.918267,-74.801387,4474,2661,59.5,1.35,Alcira Paola Sandoval Ibáñez,43.63,13.3,21087.0,29.7
+2023,08758-07-01,Liceo San Gabriel,7,False,Noroccidente,Sector 31,Sección 31-06,Los Almendros Ii,10.915221,-74.819472,4267,2746,64.4,1.29,Alcira Paola Sandoval Ibáñez,52.58,10.2,18462.0,48.1
+2023,08758-07-02,C.arquidiocesano San Pancracio,7,False,Noroccidente,Sector 34,Sección 34-05,Los Robles,10.92141,-74.811434,10056,6003,59.7,3.04,Alcira Paola Sandoval Ibáñez,49.65,8.5,8887.0,45.9
+2023,08758-07-03,I.e.maria Montessori,7,False,Noroccidente,Sector 33,Sección 33-05,Los Cedros,10.917505,-74.809424,7117,4345,61.1,2.15,Alcira Paola Sandoval Ibáñez,51.65,10.3,24745.0,39.2
+2023,08758-07-04,I.e.liceo Mayor de Soledad,7,False,Noroccidente,Sector 36,Sección 36-09,Transmetro,10.910548,-74.802048,10032,6555,65.3,3.03,Alcira Paola Sandoval Ibáñez,49.05,17.0,20954.0,42.5
+2023,08758-08-01,ie Nobel Juan Manuel Santos,8,False,Suroccidente,Sector 36,Sección 36-13,Nueva Esperanza (168),10.891832,-74.821897,4092,2979,72.8,1.24,Alcira Paola Sandoval Ibáñez,45.04,30.7,14264.0,33.2
+2023,08758-08-02,I.e.tec.jose Castillo Bolivar,8,False,Suroccidente,Sector 27,Sección 27-04,La Central,10.891242,-74.807822,14768,9480,64.2,4.46,Alcira Paola Sandoval Ibáñez,49.79,23.9,20593.0,44.7
+2023,08758-08-03,Centro Educativo mi Nueva Generacion,8,False,Suroccidente,Sector 36,Sección 36-03,Sin nombre (12),10.900705,-74.814393,1208,890,73.7,0.36,Alcira Paola Sandoval Ibáñez,43.99,16.4,7779.0,35.3
+2023,08758-09-01,Colegio Liceo Nacional,9,False,Norte,Sector 25,Sección 25-11,La Inmaculada,10.906394,-74.795529,1223,737,60.3,0.37,Alcira Paola Sandoval Ibáñez,46.19,18.9,10639.0,56.5
+2023,08758-09-02,Liceo Mixto San Jose,9,False,Sur,Sector 29,Sección 29-07,Los Cusules,10.904469,-74.795696,11317,6982,61.7,3.42,Alcira Paola Sandoval Ibáñez,43.95,14.2,8562.0,47.5
+2023,08758-09-03,Instituto Tecnico Edgar Morin,9,False,Sur,Sector 29,Sección 29-09,Bello Horizonte,10.901671,-74.795085,4484,3010,67.1,1.35,Alcira Paola Sandoval Ibáñez,48.12,27.8,17009.0,47.4
+2023,08758-09-04,I.e.jesus Maestro F.m.s.d,9,False,Sur,Sector 38,Sección 38-06,Ciudadela Metropolitana,10.902216,-74.791019,11049,7158,64.8,3.34,Alcira Paola Sandoval Ibáñez,42.88,12.8,12191.0,39.2
+2023,08758-09-05,Colegio Agustin Codazzi e u,9,False,Sur,Sector 38,Sección 38-09,Ciudadela Metropolitana,10.903885,-74.793202,1816,1129,62.2,0.55,Alcira Paola Sandoval Ibáñez,45.88,8.7,4477.0,43.0
+2023,08758-10-01,Nuevo Colegio Maria Montessori,10,False,Sur,Sector 16,Sección 16-06,Soledad Dos Mil,10.906607,-74.782451,6247,4283,68.6,1.89,Alcira Paola Sandoval Ibáñez,42.33,14.2,14643.0,35.5
+2023,08758-10-02,I.e.tecnica Manuela Beltran,10,False,Sur,Sector 01,Sección 01-06,Manuela Beltran,10.903757,-74.777646,9752,6671,68.4,2.95,Alcira Paola Sandoval Ibáñez,43.28,24.4,29703.0,43.5
+2023,08758-10-03,I.e.nuestra Señora Del Carmen,10,False,Sur,Sector 35,Sección 35-01,El Esfuerzo,10.881386,-74.771252,3416,2014,59.0,1.03,Alcira Paola Sandoval Ibáñez,46.82,32.5,3174.0,41.2
+2023,08758-10-04,Col.metropolit.de Soledad 2000,10,False,Sur,Sector 38,Sección 38-02,Soledad Dos Mil,10.906417,-74.788507,12822,8221,64.1,3.87,Alcira Paola Sandoval Ibáñez,41.61,9.3,14361.0,45.2
+2023,08758-11-01,I.e.josefa Donado,11,False,Suroriente,Sector 02,Sección 02-06,Juan Dominguez Romero,10.911389,-74.765146,6061,4099,67.6,1.83,Elvira Patricia Gutiérrez Hernández,42.78,31.6,4968.0,47.6
+2023,08758-11-02,ie Alberto Pumarejo,11,False,Suroriente,Sector 02,Sección 02-04,Pumarejo,10.913868,-74.768069,3075,1587,51.6,0.93,Alcira Paola Sandoval Ibáñez,38.69,23.4,3187.0,25.7
+2023,08758-11-03,I.e.ntra.sra Las Misericordias,11,False,Suroriente,Sector 02,Sección 02-04,San Antonio,10.91535,-74.770468,9183,5903,64.3,2.77,Alcira Paola Sandoval Ibáñez,41.11,9.7,2158.0,50.8
+2023,08758-11-04,I.e.jhon f. Kennedy,11,False,Suroriente,Sector 02,Sección 02-03,La Floresta I,10.913218,-74.771338,8211,5981,72.8,2.48,Alcira Paola Sandoval Ibáñez,41.06,22.6,5927.0,40.0
+2023,08758-12-01,I.e.bicentenario de Soledad,12,False,Sur,Sector 29,Sección 29-08,Las Cometas,10.892424,-74.797358,15299,10119,66.1,4.62,Alcira Paola Sandoval Ibáñez,44.42,27.3,10992.0,38.6
+2023,08758-12-02,Insti. Educativa San Antonio de Padua,12,False,Sur,Sector 30,Sección 30-05,La Candelaria,10.890909,-74.790559,951,775,81.5,0.29,Alcira Paola Sandoval Ibáñez,51.78,37.9,26035.0,32.6
+2023,08758-12-03,Centro Educativo Prado de Soledad,12,False,Noroccidente,Sector 36,Sección 36-09,Transmetro,10.910548,-74.802048,446,366,82.1,0.13,Alcira Paola Sandoval Ibáñez,45.81,,,36.6
+2023,08758-13-01,I.e.tajamar,13,False,Norte,Sector 16,Sección 16-01,Tajamar Ii,10.911812,-74.782702,8418,5618,66.7,2.54,Alcira Paola Sandoval Ibáñez,44.06,12.5,15565.0,35.2
+2023,08758-13-02,I.e.continental Del Caribe,13,False,Norte,Sector 23,Sección 23-07,Las Colonias Ii,10.912974,-74.790223,5799,3761,64.9,1.75,Alcira Paola Sandoval Ibáñez,50.75,23.2,25358.0,46.9
+2023,08758-13-03,c Para el Des. Agroecolo y Agroindust no,13,False,Norte,Sector 22,Sección 22-03,Ciudad del Puerto,10.920511,-74.783658,1285,1068,83.1,0.39,Alcira Paola Sandoval Ibáñez,52.95,14.9,10729.0,36.9

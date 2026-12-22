@@ -1,0 +1,31 @@
+anio,zona,barrios,residentes_2018,puestos,habilitados,pct_censo_electoral,inscritos_por_adulto,votantes,participacion,ganador,pct_ganador,aporte_neto_ganador_municipal,pct_de_la_ventaja,traslado_para_voltear_pp,ipm
+2007,Norte,50,142501,4,38123,17.96,0.381,18777.0,49.3,José Alberto Zapata Guerrero,51.0,3222.0,15.9,60.7,15.0
+2007,Noroccidente,39,92629,2,16900,7.96,0.257,8480.0,50.2,José Alberto Zapata Guerrero,60.82,3256.0,16.1,136.5,12.1
+2007,Nororiente,22,65345,1,8650,4.08,0.181,4043.0,46.7,José Alberto Zapata Guerrero,51.8,615.0,3.0,260.9,12.8
+2007,Suroriente,36,58590,11,89247,42.04,2.138,49530.0,55.5,José Alberto Zapata Guerrero,49.79,4816.0,23.8,22.8,26.9
+2007,Sur,58,135559,5,44604,21.01,0.484,25416.0,57.0,José Alberto Zapata Guerrero,60.83,8439.0,41.6,46.8,23.2
+2007,Suroccidente,19,40162,0,0,,,,,,,,,,26.2
+2011,Norte,50,142501,5,43432,17.58,0.434,23185.0,53.4,Franco Asís Castellanos Niebles,40.77,92.0,0.4,51.8,15.0
+2011,Noroccidente,39,92629,1,14214,5.75,0.216,6808.0,47.9,Cristian Manuel Sanjuan Bonilla,38.44,-55.0,-0.3,182.7,12.1
+2011,Nororiente,22,65345,1,11256,4.56,0.235,5468.0,48.6,Franco Asís Castellanos Niebles,60.35,1624.0,7.7,205.8,12.8
+2011,Suroriente,36,58590,11,101454,41.07,2.43,58001.0,57.2,Franco Asís Castellanos Niebles,61.48,17169.0,80.9,20.2,26.9
+2011,Sur,58,135559,5,52360,21.2,0.568,31382.0,59.9,Franco Asís Castellanos Niebles,46.28,1865.0,8.8,38.8,23.2
+2011,Suroccidente,19,40162,1,12680,5.13,0.482,7334.0,57.8,Cristian Manuel Sanjuan Bonilla,47.17,-470.0,-2.2,172.5,26.2
+2015,Norte,50,142501,6,34329,13.11,0.343,22147.0,64.5,José Joao Herrera Iranzo,52.82,5033.0,34.1,37.5,15.0
+2015,Noroccidente,39,92629,3,15255,5.83,0.232,8449.0,55.4,José Joao Herrera Iranzo,50.34,1663.0,11.3,99.6,12.1
+2015,Nororiente,22,65345,7,59469,22.71,1.243,33641.0,56.6,José Joao Herrera Iranzo,45.57,2698.0,18.3,23.8,12.8
+2015,Suroriente,36,58590,10,61035,23.31,1.462,40135.0,65.8,Rodolfo Ucrós Rosales,47.74,-3152.0,-21.4,20.1,26.9
+2015,Sur,58,135559,11,67993,25.97,0.738,45895.0,67.5,José Joao Herrera Iranzo,49.59,7315.0,49.6,18.6,23.2
+2015,Suroccidente,19,40162,1,14056,5.37,0.534,9440.0,67.2,José Joao Herrera Iranzo,45.58,994.0,6.7,94.7,26.2
+2019,Norte,50,142501,6,40548,13.4,0.405,26218.0,64.7,William Leonardo Torres Arcila,33.7,-2989.0,-34.1,18.3,15.0
+2019,Noroccidente,39,92629,4,26725,8.83,0.407,16663.0,62.3,Beatriz Barraza Parra,28.02,-304.0,-3.5,28.8,12.1
+2019,Nororiente,22,65345,8,61371,20.28,1.282,35901.0,58.5,Rodolfo Ucrós Rosales,30.64,1880.0,21.5,13.1,12.8
+2019,Suroriente,36,58590,10,72992,24.12,1.749,47934.0,65.7,Rodolfo Ucrós Rosales,50.01,13846.0,158.1,9.8,26.9
+2019,Sur,58,135559,9,75405,24.92,0.818,50578.0,67.1,William Leonardo Torres Arcila,35.57,-4803.0,-54.9,9.6,23.2
+2019,Suroccidente,19,40162,2,17528,5.79,0.666,12052.0,68.8,Rodolfo Ucrós Rosales,32.65,698.0,8.0,41.8,26.2
+2023,Norte,50,142501,8,43995,13.29,0.44,28516.0,64.8,Alcira Paola Sandoval Ibáñez,46.6,3646.0,11.8,58.9,15.0
+2023,Noroccidente,39,92629,6,36392,10.99,0.554,22676.0,62.3,Alcira Paola Sandoval Ibáñez,49.44,3997.0,12.9,73.8,12.1
+2023,Nororiente,22,65345,8,64561,19.5,1.349,37401.0,57.9,Alcira Paola Sandoval Ibáñez,44.89,5835.0,18.9,44.2,12.8
+2023,Suroriente,36,58590,13,81724,24.68,1.958,51448.0,63.0,Alcira Paola Sandoval Ibáñez,40.43,9482.0,30.7,32.1,26.9
+2023,Sur,58,135559,11,84372,25.48,0.916,54920.0,65.1,Alcira Paola Sandoval Ibáñez,44.16,5819.0,18.8,31.3,23.2
+2023,Suroccidente,19,40162,3,20068,6.06,0.762,13349.0,66.5,Alcira Paola Sandoval Ibáñez,48.33,2145.0,6.9,133.3,26.2

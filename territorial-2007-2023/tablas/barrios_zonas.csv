@@ -1,0 +1,225 @@
+id,barrio,zona,zona_asignada_por,zona_registral,sector_principal,tipologia,manzanas
+1,Pp Ciudad Salitre,Suroccidente,listado en el proyecto de QGIS,8,Sector 27,Popular joven,5
+2,Si Nos Dejan,Suroccidente,listado en el proyecto de QGIS,8,Sector 28,Popular joven,4
+3,San Bernardo,Suroccidente,listado en el proyecto de QGIS,8,Sector 28,Popular joven,24
+4,Don Bosco,Suroccidente,listado en el proyecto de QGIS,8,Sector 28,Popular joven,70
+5,Villa Murillo,Sur,listado en el proyecto de QGIS,8,Sector 29,Popular joven,4
+6,Villa Maria Silena,Suroccidente,listado en el proyecto de QGIS,8,Sector 28,Popular joven,54
+7,Nueva Esperanza (168),Suroccidente,"barrio homónimo: zona más cercana (Sur 1085 m, Suroccidente 0 m)",8,Sector 36,Popular joven,91
+8,Sin nombre (9),Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,0
+9,Villa Santa,Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,23
+10,Salcedo,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,2
+11,Sin nombre (10),Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,3
+12,La Central,Suroccidente,listado en el proyecto de QGIS,8,Sector 27,Popular joven,133
+13,Ciudad Caribe Iv,Suroccidente,listado en el proyecto de QGIS,8,Sector 28,Popular joven,16
+14,Lacandelaria Ii,Sur,listado en el proyecto de QGIS,12,Sector 29,Popular joven,16
+15,Lacandelaria I,Sur,listado en el proyecto de QGIS,12,Sector 29,Popular joven,24
+16,Las Cometas,Sur,listado en el proyecto de QGIS,12,Sector 29,Popular joven,21
+17,Sin nombre (4),Sur,listado en el proyecto de QGIS,12,Sector 40,Popular joven,22
+18,La Candelaria,Sur,listado en el proyecto de QGIS,12,Sector 30,Popular joven,30
+19,Villa Sol,Sur,listado en el proyecto de QGIS,12,Sector 30,Popular joven,55
+20,Villa Maria,Sur,listado en el proyecto de QGIS,12,Sector 30,Popular joven,30
+21,Bella Jerusalen,Sur,listado en el proyecto de QGIS,12,Sector 30,Popular joven,31
+22,Ciudad Paraiso,Sur,listado en el proyecto de QGIS,12,Sector 15,Popular joven,135
+23,Granabastos,Sur,listado en el proyecto de QGIS,8,Sector 29,Popular joven,4
+24,Ciudad Salitre,Suroccidente,listado en el proyecto de QGIS,8,Sector 27,Popular joven,9
+25,Viñas del Rey,Sur,listado en el proyecto de QGIS,10,Sector 19,Popular joven,59
+26,A.S.D,Sur,listado en el proyecto de QGIS,12,Sector 15,Popular joven,2
+27,Villa Gladis,Sur,listado en el proyecto de QGIS,10,Sector 35,Popular joven,20
+28,El Esfuerzo,Sur,listado en el proyecto de QGIS,10,Sector 35,Popular joven,7
+29,Villa Anita,Sur,listado en el proyecto de QGIS,10,Sector 35,Popular joven,12
+30,Sin nombre (21),Sur,listado en el proyecto de QGIS,10,Sector 15,Popular joven,5
+31,San Vicente,Sur,listado en el proyecto de QGIS,12,Sector 30,Popular joven,46
+32,Villa Esther,Sur,listado en el proyecto de QGIS,12,Sector 40,Popular joven,6
+33,Altos de Jesus,Sur,listado en el proyecto de QGIS,12,Sector 40,Popular joven,17
+34,Zarabanda,Sur,listado en el proyecto de QGIS,10,Sector 39,Popular joven,4
+35,Aeropuerto,Sur,listado en el proyecto de QGIS,12,Sector 15,Popular joven,7
+36,Villa del Rey,Sur,listado en el proyecto de QGIS,12,Sector 19,Popular joven,88
+37,Prado de Soledad,Sur,listado en el proyecto de QGIS,9,Sector 19,Popular joven,55
+38,Matha Gisella,Sur,listado en el proyecto de QGIS,9,Sector 40,Medio muy denso,8
+39,Sin nombre (3),Sur,listado en el proyecto de QGIS,9,Sector 40,Medio muy denso,3
+40,Villa Monika,Sur,listado en el proyecto de QGIS,10,Sector 39,Popular joven,7
+41,Villa Adela Ii,Sur,listado en el proyecto de QGIS,10,Sector 39,Popular joven,46
+42,Ciudad Bolivar,Sur,listado en el proyecto de QGIS,10,Sector 39,Medio muy denso,15
+43,Soledad Dos Mil,Sur,listado en el proyecto de QGIS,10,Sector 16,Medio muy denso,135
+44,Montecarmelo,Sur,listado en el proyecto de QGIS,10,Sector 39,Medio muy denso,7
+45,Villa Adela I,Sur,listado en el proyecto de QGIS,10,Sector 39,Popular joven,32
+46,A.H.I,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,10
+47,Manuela Beltran,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,78
+48,Urb. Portal de San Antonio,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,9
+49,Sin nombre (19),Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,9
+50,Renacer,Sur,listado en el proyecto de QGIS,10,Sector 19,Popular joven,34
+51,23 de Noviembre,Sur,listado en el proyecto de QGIS,10,Sector 19,Popular joven,13
+52,Zona Industrial (178),Suroriente,capa Nororiente dibujada (0 % dentro),11,Sector 01,Popular joven,11
+53,Rigoberta Menchu,Suroriente,no estaba en ninguna zona: zona vecina,11,Sector 01,Popular joven,0
+54,La Esperanza,Suroriente,listado en el proyecto de QGIS,11,Sector 01,Popular joven,12
+55,La Loma,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,8
+56,Juan Dominguez Romero,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Popular joven,17
+57,Pumarejo,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,21
+58,La Floresta Plan Ii,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,3
+59,El Pasito,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,23
+60,San Antonio 2,Suroriente,listado en el proyecto de QGIS,11,Sector 03,Medio muy denso,4
+61,San Antonio,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,11
+62,La Ilusion,Norte,listado en el proyecto de QGIS,13,Sector 22,Medio muy denso,21
+63,El Oasis,Sur,listado en el proyecto de QGIS,11,Sector 22,Medio muy denso,32
+64,El Recuerdo,Sur,no estaba en ninguna zona: zona vecina,11,Sector 02,Medio muy denso,5
+65,La Floresta I,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,17
+66,Sin nombre (20),Sur,listado en el proyecto de QGIS,11,Sector 01,Medio muy denso,1
+67,Sin nombre (22),Sur,no estaba en ninguna zona: zona vecina,10,Sector 01,Popular joven,0
+68,Urb. Ciudad del Parque,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,1
+69,Linda Maria Ii,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,0
+70,San Juan Eudes,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,3
+71,Linda Maria,Sur,listado en el proyecto de QGIS,10,Sector 01,Popular joven,16
+72,La Fe,Sur,listado en el proyecto de QGIS,13,Sector 01,Medio muy denso,17
+73,Tajamar,Norte,listado en el proyecto de QGIS,13,Sector 16,Medio muy denso,9
+74,La Bonanza,Sur,listado en el proyecto de QGIS,10,Sector 01,Medio muy denso,21
+75,La Farruca,Norte,listado en el proyecto de QGIS,13,Sector 16,Medio muy denso,7
+76,Tajamar Ii,Norte,listado en el proyecto de QGIS,13,Sector 16,Medio muy denso,43
+77,Las Nubes,Norte,listado en el proyecto de QGIS,13,Sector 16,Medio muy denso,17
+78,Nueva Jerusalen,Norte,listado en el proyecto de QGIS,13,Sector 16,Medio muy denso,2
+79,Urb. Villa Monaco,Norte,listado en el proyecto de QGIS,13,Sector 23,Medio muy denso,28
+80,Villa Estefany,Norte,listado en el proyecto de QGIS,13,Sector 23,Medio muy denso,43
+81,Los Cerezos,Noroccidente,listado en el proyecto de QGIS,7,Sector 31,Medio muy denso,19
+82,Barrio Normandia,Norte,listado en el proyecto de QGIS,13,Sector 41,Medio muy denso,47
+83,Las Colonias Ii,Norte,listado en el proyecto de QGIS,13,Sector 23,Popular joven,19
+84,Villa de Aragon,Norte,listado en el proyecto de QGIS,6,Sector 24,Medio muy denso,6
+85,Las Colonias,Norte,listado en el proyecto de QGIS,13,Sector 24,Popular joven,81
+86,Villa Merly,Norte,listado en el proyecto de QGIS,13,Sector 41,Popular joven,50
+87,Antonio Nariño,Norte,listado en el proyecto de QGIS,13,Sector 23,Popular joven,25
+88,La Puerta de Oro,Norte,listado en el proyecto de QGIS,13,Sector 24,Popular joven,12
+89,Sin nombre (1),Norte,listado en el proyecto de QGIS,7,Sector 24,Medio muy denso,6
+90,El Encanto,Norte,listado en el proyecto de QGIS,6,Sector 24,Medio muy denso,4
+91,Urb. Villa Viola,Norte,listado en el proyecto de QGIS,13,Sector 24,Popular joven,16
+92,Villa las Moras I,Norte,listado en el proyecto de QGIS,6,Sector 24,Medio muy denso,17
+93,Villa Estadio,Noroccidente,listado en el proyecto de QGIS,7,Sector 32,Medio muy denso,89
+94,Bella Murillo,Norte,listado en el proyecto de QGIS,7,Sector 24,Medio muy denso,13
+95,Villa Soledad,Norte,listado en el proyecto de QGIS,13,Sector 23,Popular joven,22
+96,Nuevo Horizonte,Noroccidente,listado en el proyecto de QGIS,7,Sector 26,Medio muy denso,9
+97,Nuevo Horizonte Ii,Noroccidente,listado en el proyecto de QGIS,7,Sector 26,Medio muy denso,21
+98,La Maria,Suroriente,listado en el proyecto de QGIS,2,Sector 04,Consolidado,18
+99,Nuevo Milenio,Norte,listado en el proyecto de QGIS,9,Sector 25,Popular joven,68
+100,La Inmaculada,Norte,listado en el proyecto de QGIS,9,Sector 25,Popular joven,45
+101,Los Rosales,Norte,listado en el proyecto de QGIS,9,Sector 24,Popular joven,23
+102,Terminal de Transporte,Norte,listado en el proyecto de QGIS,9,Sector 24,Popular joven,1
+103,Villa Rosa,Norte,listado en el proyecto de QGIS,10,Sector 24,Medio muy denso,27
+104,Los Cusules,Sur,listado en el proyecto de QGIS,9,Sector 29,Medio muy denso,40
+105,Los Loteros,Suroccidente,listado en el proyecto de QGIS,9,Sector 25,Medio muy denso,8
+106,Ciudadela Metropolitana,Sur,listado en el proyecto de QGIS,9,Sector 38,Medio muy denso,214
+107,Urb. Portal de Jordan,Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,10
+108,Altos de la Metropolitana,Sur,listado en el proyecto de QGIS,9,Sector 40,Medio muy denso,45
+109,Villa Valentina,Sur,listado en el proyecto de QGIS,9,Sector 40,Popular joven,27
+110,Villa Karla I,Sur,listado en el proyecto de QGIS,9,Sector 40,Popular joven,26
+111,Villa Carmen I,Sur,listado en el proyecto de QGIS,9,Sector 29,Popular joven,30
+112,Urb. Santana,Suroriente,listado en el proyecto de QGIS,3,Sector 04,Consolidado,3
+113,Bello Horizonte,Sur,listado en el proyecto de QGIS,9,Sector 29,Popular joven,40
+114,Nueva Esperanza (58),Sur,"barrio homónimo: zona más cercana (Sur 0 m, Suroccidente 428 m)",9,Sector 40,Popular joven,41
+115,Villa Carmen Ii,Sur,listado en el proyecto de QGIS,9,Sector 29,Popular joven,48
+116,Sin nombre (6),Sur,listado en el proyecto de QGIS,12,Sector 29,Popular joven,6
+117,Ciudad Camelot,Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,23
+118,Ciudad Caribe,Suroccidente,listado en el proyecto de QGIS,7,Sector 25,Medio muy denso,4
+119,Urb. Terranova Ii,Sur,listado en el proyecto de QGIS,9,Sector 25,Medio muy denso,27
+120,Ciudad Trasnmetro,Noroccidente,listado en el proyecto de QGIS,7,Sector 25,Medio muy denso,7
+121,El Manantial,Noroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,53
+122,Altos de la Villa,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,7
+123,Sin nombre (12),Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,4
+124,Ciudad Fallace,Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,2
+125,Ciudad Bonita,Suroccidente,listado en el proyecto de QGIS,8,Sector 36,Popular joven,12
+126,Urb. Maria de los Angeles,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,3
+127,Portal de los Nogales,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,15
+128,Villa Campanos Ii,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,6
+129,Urb. los Campanos,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,5
+130,Los Robles X,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,16
+131,Pp Ciudad del Parque,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,11
+132,Villa Angelita,Noroccidente,listado en el proyecto de QGIS,7,Sector 26,Medio muy denso,24
+133,Villa las Moras Ii,Noroccidente,listado en el proyecto de QGIS,7,Sector 26,Medio muy denso,35
+134,Conjunto Residencial los Robles,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,14
+135,Reserva de los Almendros,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,34
+136,Altos de los Almendros,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,12
+137,Los Almendros Iii,Noroccidente,listado en el proyecto de QGIS,7,Sector 31,Medio muy denso,58
+138,Los Almendros Ii,Noroccidente,listado en el proyecto de QGIS,7,Sector 31,Medio muy denso,73
+139,Los Almendros,Noroccidente,listado en el proyecto de QGIS,7,Sector 34,Medio muy denso,54
+140,Los Robles Iv,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,10
+141,Los Robles,Noroccidente,listado en el proyecto de QGIS,7,Sector 34,Medio muy denso,98
+142,Los Robles Viii,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,11
+143,Los Robles Ix,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,12
+144,Altos de los Robles,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,16
+145,Los Cedros,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,87
+146,Villa Estadio Sector N,Noroccidente,listado en el proyecto de QGIS,6,Sector 32,Medio muy denso,45
+147,Costa de Oro,Norte,listado en el proyecto de QGIS,6,Sector 21,Medio muy denso,5
+148,Cuchilla de los Angeles,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,30
+149,Moras Occidente,Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,22
+150,Urb. Terranova,Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,36
+151,Moras Iv Etapa,Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,22
+152,Altos de Sevilla,Noroccidente,listado en el proyecto de QGIS,6,Sector 32,Medio muy denso,8
+153,Moras Norte (175),Noroccidente,listado en el proyecto de QGIS,6,Sector 32,Medio muy denso,20
+154,Los Mangos,Nororiente,listado en el proyecto de QGIS,4,Sector 08,Consolidado,2
+155,Villa Lozano,Norte,listado en el proyecto de QGIS,13,Sector 41,Popular joven,38
+156,Los Fundadores,Norte,listado en el proyecto de QGIS,13,Sector 41,Medio muy denso,15
+157,Jardin de Villa Estadio,Noroccidente,listado en el proyecto de QGIS,7,Sector 33,Medio muy denso,30
+158,Villa Zambrano,Norte,listado en el proyecto de QGIS,6,Sector 21,Medio muy denso,44
+159,Villa Katanga Ii,Norte,listado en el proyecto de QGIS,6,Sector 21,Medio muy denso,23
+160,Las Gaviotas Ii,Norte,listado en el proyecto de QGIS,5,Sector 13,Medio muy denso,25
+161,Villa Katanga,Norte,listado en el proyecto de QGIS,6,Sector 18,Medio muy denso,57
+162,Urb. las Moras,Norte,listado en el proyecto de QGIS,6,Sector 18,Medio muy denso,111
+163,Urbanizacion Parque Muvdi,Norte,listado en el proyecto de QGIS,6,Sector 21,Medio muy denso,32
+164,El Exito,Norte,listado en el proyecto de QGIS,6,Sector 21,Medio muy denso,26
+165,Sin nombre (16),Nororiente,listado en el proyecto de QGIS,4,Sector 14,Consolidado,8
+166,Las Trinitarias,Norte,listado en el proyecto de QGIS,6,Sector 18,Medio muy denso,37
+167,Villa Sevilla,Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,24
+168,Moras Norte (171),Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,0
+169,Villa Estadio Ii,Noroccidente,listado en el proyecto de QGIS,6,Sector 17,Medio muy denso,31
+170,Los Balkanes,Norte,listado en el proyecto de QGIS,5,Sector 13,Medio muy denso,20
+171,Las Gaviotas,Norte,listado en el proyecto de QGIS,5,Sector 13,Medio muy denso,41
+172,Villa del Carmen,Norte,listado en el proyecto de QGIS,5,Sector 13,Medio muy denso,50
+173,Villa Salamar,Nororiente,listado en el proyecto de QGIS,4,Sector 08,Consolidado,13
+174,Villa Cecilia,Norte,listado en el proyecto de QGIS,5,Sector 20,Medio muy denso,30
+175,Villa Severa,Norte,listado en el proyecto de QGIS,5,Sector 20,Medio muy denso,32
+176,El Triunfo,Nororiente,listado en el proyecto de QGIS,4,Sector 06,Consolidado,21
+177,Costa Hermosa,Nororiente,listado en el proyecto de QGIS,4,Sector 10,Consolidado,118
+178,Urb. Salamanca,Nororiente,listado en el proyecto de QGIS,4,Sector 08,Consolidado,30
+179,Sitio Hermoso,Nororiente,listado en el proyecto de QGIS,4,Sector 09,Consolidado,38
+180,La Rivera,Nororiente,listado en el proyecto de QGIS,4,Sector 10,Medio muy denso,17
+181,La Victoria,Nororiente,listado en el proyecto de QGIS,4,Sector 10,Medio muy denso,4
+182,Las Margaritas,Nororiente,listado en el proyecto de QGIS,4,Sector 14,Consolidado,16
+183,Vista Hermosa,Nororiente,listado en el proyecto de QGIS,4,Sector 10,Medio muy denso,33
+184,Las Ferias,Nororiente,listado en el proyecto de QGIS,4,Sector 07,Medio muy denso,24
+185,Primero de Mayo,Nororiente,listado en el proyecto de QGIS,4,Sector 07,Medio muy denso,39
+186,Zona Industrial (169),Nororiente,capa Nororiente dibujada (100 % dentro),4,Sector 07,Medio muy denso,12
+187,Villa Serena/portal de Villa Sofia,Nororiente,listado en el proyecto de QGIS,4,Sector 14,Medio muy denso,3
+188,Villa Sofia,Nororiente,listado en el proyecto de QGIS,4,Sector 14,Consolidado,1
+189,Sin nombre (18),Suroriente,listado en el proyecto de QGIS,1,Sector 06,Popular joven,11
+190,El Porvenir (114),Suroriente,listado en el proyecto de QGIS,3,Sector 06,Popular joven,64
+191,Salamanca,Nororiente,listado en el proyecto de QGIS,4,Sector 08,Consolidado,19
+192,Urb. el Rio,Nororiente,listado en el proyecto de QGIS,3,Sector 11,Consolidado,50
+193,El Tucan,Nororiente,listado en el proyecto de QGIS,5,Sector 09,Consolidado,25
+194,Urb. Elparque,Norte,listado en el proyecto de QGIS,5,Sector 20,Medio muy denso,123
+195,La Arboleda,Norte,listado en el proyecto de QGIS,13,Sector 13,Medio muy denso,59
+196,Rios de Agua Viva,Norte,listado en el proyecto de QGIS,5,Sector 21,Medio muy denso,40
+197,Las Marinas,Suroriente,listado en el proyecto de QGIS,2,Sector 05,Popular joven,3
+198,Zona Industrial (187),Suroriente,capa Nororiente dibujada (1 % dentro),2,Sector 05,Popular joven,6
+199,Sin nombre (5),Nororiente,listado en el proyecto de QGIS,5,Sector 09,Consolidado,10
+200,Los Arayanes,Nororiente,listado en el proyecto de QGIS,5,Sector 09,Consolidado,6
+201,Barrio Normandia Sector Norte,Norte,listado en el proyecto de QGIS,13,Sector 22,Medio muy denso,18
+202,El Hipodromo,Nororiente,listado en el proyecto de QGIS,3,Sector 05,Consolidado,73
+203,El Ferrocarril,Suroriente,listado en el proyecto de QGIS,2,Sector 04,Popular joven,52
+204,Calle de las Flores,Suroriente,listado en el proyecto de QGIS,1,Sector 04,Consolidado,10
+205,Muvdi,Norte,listado en el proyecto de QGIS,13,Sector 21,Medio muy denso,49
+206,Ciudad del Puerto,Norte,listado en el proyecto de QGIS,13,Sector 22,Medio muy denso,21
+207,Portal de las Moras,Norte,listado en el proyecto de QGIS,13,Sector 22,Medio muy denso,26
+208,Urb. Villa Soledad,Norte,listado en el proyecto de QGIS,13,Sector 41,Popular joven,23
+209,El Carnero,Suroriente,listado en el proyecto de QGIS,11,Sector 03,Consolidado,18
+210,Urb. Sol Real,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Consolidado,11
+211,7 de Agosto,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,29
+212,Barrio Centro,Suroriente,listado en el proyecto de QGIS,1,Sector 04,Consolidado,20
+213,Cachimbero,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,14
+214,El Cortijo,Suroriente,listado en el proyecto de QGIS,2,Sector 04,Consolidado,7
+215,20 de Julio,Suroriente,listado en el proyecto de QGIS,2,Sector 04,Popular joven,8
+216,El Centenario,Suroriente,listado en el proyecto de QGIS,3,Sector 06,Consolidado,20
+217,El Cabrera,Suroriente,listado en el proyecto de QGIS,3,Sector 06,Consolidado,13
+218,El Porvenir (131),Suroriente,listado en el proyecto de QGIS,3,Sector 06,Consolidado,9
+219,El Oriental,Suroriente,listado en el proyecto de QGIS,1,Sector 04,Popular joven,9
+220,Cruz de Mayo,Suroriente,listado en el proyecto de QGIS,1,Sector 04,Popular joven,16
+221,Nuevo Triunfo,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,10
+222,12 de Octubre,Suroriente,listado en el proyecto de QGIS,1,Sector 03,Popular joven,12
+223,16 de Junio,Suroriente,listado en el proyecto de QGIS,11,Sector 02,Medio muy denso,2
+224,Transmetro,Noroccidente,listado en el proyecto de QGIS,7,Sector 36,Medio muy denso,3
